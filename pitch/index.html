@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Founder Mode: run an AI startup on your phone</title>
+<meta name="claude:search" content="Pitch page and free playable demo for Founder Mode, a mobile-first startup simulation game. Visitors watch a 42-second vertical trailer, meet the characters, see real game screens and play a full run of an AI startup in the browser, from a kitchen table to a sale, a stock market listing or bankruptcy. Sunlit California illustrations with isometric offices. Also: startup simulator, founder role-play, management game, crowdfunding pitch.">
+<link rel="icon" href="data:,">
+<meta name="description" content="Founder Mode is a phone game about running an AI startup, from your kitchen table to a sale, a stock market listing or a cardboard box. Play the free demo in your browser.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#68C2E6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/pitch.css">
+<script src="media/media.js" defer></script>
+<script src="js/pitch.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<div class="bar" id="bar" aria-hidden="true">
+  <div class="bar-in">
+    <svg class="wm-line" viewBox="0 -2 1133 104" aria-hidden="true" focusable="false"><g fill="currentColor" fill-rule="evenodd"><path d="M0 0H66V15H18V42H58V57H18V100H0Z"/><path transform="translate(79 0)" d="M52 -1A52 51 0 1 1 52 101A52 51 0 1 1 52 -1ZM52 15A34 35 0 1 0 52 85A34 35 0 1 0 52 15Z"/><path transform="translate(196 0)" d="M0 0H18V56A27 29 0 0 0 72 56V0H90V56A45 44 0 0 1 0 56Z"/><path transform="translate(299 0)" d="M0 100V0H21L72 70V0H90V100H69L18 30V100Z"/><path transform="translate(402 0)" d="M0 0H42A50 50 0 0 1 42 100H0ZM18 15V85H42A32 35 0 0 0 42 15Z"/><path transform="translate(507 0)" d="M0 0H68V15H18V42H60V57H18V85H68V100H0Z"/><path transform="translate(588 0)" d="M0 0H48A31 29.5 0 0 1 59.5 57.4L86 100H65L41.5 59H18V100H0ZM18 15V44H48A14 14.5 0 0 0 48 15Z"/><path transform="translate(718 0)" d="M0 100V0H23L56 60L89 0H112V100H94V33L64 88H48L18 33V100Z"/><g transform="translate(843 0)"><clipPath id="wm-sun-bar"><ellipse cx="52" cy="50" rx="52" ry="51"/></clipPath><g clip-path="url(#wm-sun-bar)"><rect x="0" y="-2" width="104" height="63"/><rect x="0" y="69" width="104" height="9"/><rect x="0" y="85" width="104" height="18"/></g></g><path transform="translate(960 0)" d="M0 0H42A50 50 0 0 1 42 100H0ZM18 15V85H42A32 35 0 0 0 42 15Z"/><path transform="translate(1065 0)" d="M0 0H68V15H18V42H60V57H18V85H68V100H0Z"/></g></svg>
+    <a class="btn btn-primary play" href="play/index.html" tabindex="-1">Play the demo<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <picture>
+    <source media="(max-aspect-ratio: 4/5)" srcset="art/hero-tall-720.webp 720w, art/hero-tall.webp 1080w" sizes="100vw" width="1080" height="1920">
+    <img class="hero-img" src="art/hero-wide-1280.webp" srcset="art/hero-wide-1280.webp 1280w, art/hero-wide.webp 1920w" sizes="(min-aspect-ratio: 16/9) 100vw, 178svh" width="1920" height="1080" alt="The founder and Hana at the open door of a pink stucco garage, a folding table and a laptop inside, under a big blue sky." fetchpriority="high">
+  </picture>
+  <div class="hero-in">
+    <h1 class="hero-mark">
+      <svg viewBox="0 -2 674 228" role="img" aria-label="Founder Mode" focusable="false"><g fill="currentColor" fill-rule="evenodd"><path d="M0 0H66V15H18V42H58V57H18V100H0Z"/><path transform="translate(79 0)" d="M52 -1A52 51 0 1 1 52 101A52 51 0 1 1 52 -1ZM52 15A34 35 0 1 0 52 85A34 35 0 1 0 52 15Z"/><path transform="translate(196 0)" d="M0 0H18V56A27 29 0 0 0 72 56V0H90V56A45 44 0 0 1 0 56Z"/><path transform="translate(299 0)" d="M0 100V0H21L72 70V0H90V100H69L18 30V100Z"/><path transform="translate(402 0)" d="M0 0H42A50 50 0 0 1 42 100H0ZM18 15V85H42A32 35 0 0 0 42 15Z"/><path transform="translate(507 0)" d="M0 0H68V15H18V42H60V57H18V85H68V100H0Z"/><path transform="translate(588 0)" d="M0 0H48A31 29.5 0 0 1 59.5 57.4L86 100H65L41.5 59H18V100H0ZM18 15V44H48A14 14.5 0 0 0 48 15Z"/><path transform="translate(0 124)" d="M0 100V0H23L56 60L89 0H112V100H94V33L64 88H48L18 33V100Z"/><g transform="translate(125 124)"><clipPath id="wm-sun-hero"><ellipse cx="52" cy="50" rx="52" ry="51"/></clipPath><g clip-path="url(#wm-sun-hero)"><rect x="0" y="-2" width="104" height="63"/><rect x="0" y="69" width="104" height="9"/><rect x="0" y="85" width="104" height="18"/></g></g><path transform="translate(242 124)" d="M0 0H42A50 50 0 0 1 42 100H0ZM18 15V85H42A32 35 0 0 0 42 15Z"/><path transform="translate(347 124)" d="M0 0H68V15H18V42H60V57H18V85H68V100H0Z"/></g></svg>
+    </h1>
+    <p class="hero-line">Run an AI startup from your kitchen table to a sale, a stock market listing or a cardboard box.</p>
+    <p class="hero-meta">Free to play in your browser, with <span class="nw">no sign-up.</span><br>A run takes about 20&nbsp;minutes.</p>
+    <div class="hero-acts">
+      <a class="btn btn-primary play" href="play/index.html">Play the demo<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-quiet" id="watch" href="#trailer" aria-label="Watch the trailer" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5Z"/></svg><span class="w-long">Watch the trailer</span><span class="w-short">Trailer</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="trailer" id="trailer" aria-labelledby="trailer-h" hidden>
+  <div class="tr-in">
+    <div class="tr-head">
+      <h2 id="trailer-h">Watch one run.<br> Then play your own.</h2>
+    </div>
+    <div class="tr-player">
+      <div class="tr-frame">
+        <video class="tr-video" id="tr-video" playsinline muted preload="none" aria-describedby="tr-note"></video>
+        <button class="tr-big" id="tr-big" type="button" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5Z"/></svg><span>Play the trailer</span></button>
+        <div class="tr-end" id="tr-end" hidden>
+          <a class="btn btn-primary play" id="tr-demo" href="play/index.html">Play the demo<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a>
+          <button class="btn tr-again" id="tr-again" type="button" aria-label="Watch again"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8M3.8 3.6v4.6h4.6"/></svg><span class="tr-again-t">Watch again</span></button>
+        </div>
+      </div>
+      <div class="tr-ctl">
+        <button class="ctl" id="tr-play" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path class="ic-pause" d="M9 6v12M15 6v12"/><path class="ic-play" d="M8 5.5v13l10.5-6.5Z"/></svg><span>Pause</span></button>
+        <button class="ctl" id="tr-sound" type="button" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5l5 4V5.5l-5 4H4Z"/><path class="ic-off" d="m16 9.5 5 5M21 9.5l-5 5"/><path class="ic-on" d="M15.8 9.2a4 4 0 0 1 0 5.6M18.4 6.6a7.6 7.6 0 0 1 0 10.8"/></svg><span>Sound on</span></button>
+        <button class="ctl" id="tr-cc" type="button" aria-pressed="false" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M10.6 10.3a2.1 2.1 0 1 0 0 3.4M16.6 10.3a2.1 2.1 0 1 0 0 3.4"/></svg><span>Captions</span></button>
+      </div>
+    </div>
+    <div class="tr-foot">
+      <p class="tr-note" id="tr-note">Trailer<span id="tr-dur"></span>. The sound stays off until you turn it on.</p>
+      <a class="btn btn-primary play tr-side-play" href="play/index.html">Play the demo<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a>
+      <details class="tr-text" id="tr-text" hidden>
+        <summary>Read the trailer as text</summary>
+        <div id="tr-lines"></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="seasons" id="seasons" data-s="0" aria-labelledby="seasons-h">
+  <div class="ss-intro">
+    <h2 id="seasons-h">Every win sends a bill.</h2>
+    <p>You run one company for four seasons, one week at a time. Here is one possible run, in eight moments from the game.</p>
+  </div>
+
+  <div class="ss-track">
+    <div class="ss-stage" aria-hidden="true">
+      <div class="ss-frame">
+        <img class="ss-img" data-o="0" data-k="win" src="art/office-1-apartment-b-640.webp" srcset="art/office-1-apartment-b-640.webp 640w, art/office-1-apartment-b.webp 1024w" sizes="(min-width: 900px) 50vw, 92vw" width="1024" height="1024" alt="" loading="lazy" decoding="async">
+        <img class="ss-img" data-o="0" data-k="bill" src="art/office-1-apartment-c-640.webp" srcset="art/office-1-apartment-c-640.webp 640w, art/office-1-apartment-c.webp 1024w" sizes="(min-width: 900px) 50vw, 92vw" width="1024" height="1024" alt="" loading="lazy" decoding="async">
+        <span class="mk" id="ss-mk"><span class="mk-b"><svg class="i" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4h0A2.5 2.5 0 0 1 4 13.5Z"/><path d="M8.5 10h.01M12 10h.01M15.5 10h.01"/></svg></span></span>
+      </div>
+      <div class="ss-plaque">
+        <div class="pl-season"><b id="pl-name">Kitchen Table</b><span id="pl-n">Season 1 of 4</span></div>
+        <div class="pl-rent"><b class="num" id="pl-rent">$0</b><span class="pl-per">a month</span><span id="pl-office">Rent a month</span></div>
+        <div class="pl-prog"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+
+    <ol class="ss-steps">
+      <li class="ss-step" data-s="0" data-k="win" data-who="cto" data-icon="talk">
+        <div class="st-in">
+          <p class="sr">Season 1 of 4, Kitchen Table. The office is a kitchen table, rent $0 a month.</p>
+          <h3>The launch post</h3>
+          <p class="st-who">Hana, your co-founder</p>
+          <blockquote class="st-say"><p>“Your launch post is on the front page. 4,000 sign-ups since lunch. Our inference spend just hit the monthly budget. It is 3pm.”</p></blockquote>
+          <p class="st-pick">You pick: <b>Keep the doors open.</b></p>
+          <p class="st-res">The graph went up and to the right. So did the other graph.</p>
+        </div>
+      </li>
+      <li class="ss-step is-bill" data-s="0" data-k="bill" data-who="you" data-icon="letter">
+        <div class="st-in">
+          <noscript><img class="ss-static" src="art/office-1-apartment-c-640.webp" width="640" height="640" alt="" decoding="async"></noscript>
+          <h3><span class="dot" aria-hidden="true"></span>Three weeks later, the invoice has a scroll bar.</h3>
+          <p class="st-say">The compute bill this month is 31 times budget. A fine-tuning job looped all weekend.</p>
+          <p class="st-pick">You pick: <b>Pay it and set alerts.</b></p>
+          <p class="st-res">Paid. Alerts set. Three alerts went off during the meeting about alerts.</p>
+        </div>
+      </li>
+      <li class="ss-step" data-s="1" data-k="win" data-who="you" data-icon="letter">
+        <div class="st-in">
+          <p class="sr">Season 2 of 4, Seed. The office is a coworking desk, rent $900 a month.</p>
+          <h3>The generous term sheet</h3>
+          <p class="st-who">Della Strand, Kilnworth Capital</p>
+          <p class="st-say">Della Strand sent a term sheet, the highest anyone has offered you by a lot. It comes with a 2x liquidation preference, a board seat and a growth plan as a PDF.</p>
+          <p class="st-pick">You pick: <b>Sign it.</b></p>
+          <p class="st-res">Signed. The money landed on a Friday. The growth plan landed on Monday.</p>
+        </div>
+      </li>
+      <li class="ss-step is-bill" data-s="1" data-k="bill" data-who="you" data-icon="cash">
+        <div class="st-in">
+          <noscript><img class="ss-static" src="art/office-2-coworking-c-640.webp" width="640" height="640" alt="" decoding="async"></noscript>
+          <h3><span class="dot" aria-hidden="true"></span>This bill arrives at the very end.</h3>
+          <p class="st-say">A 2x liquidation preference means that when the company sells, Della’s fund takes back twice what it put in before anyone else is paid.</p>
+          <p class="st-res">You will not feel it for two seasons.</p>
+        </div>
+      </li>
+      <li class="ss-step" data-s="2" data-k="win" data-who="cto" data-icon="talk">
+        <div class="st-in">
+          <p class="sr">Season 3 of 4, Series A. The office is a brick loft, rent $14,000 a month.</p>
+          <h3>Open or closed</h3>
+          <p class="st-say">Hana wants to open-source the core and win developers. You want enterprise contracts. It came up during a customer call, which is apparently where you both decided to have it.</p>
+          <p class="st-pick">You pick: <b>Go enterprise.</b></p>
+          <p class="st-res">Bigger contracts, longer meetings.</p>
+        </div>
+      </li>
+      <li class="ss-step is-bill" data-s="2" data-k="bill" data-who="cto" data-icon="talk">
+        <div class="st-in">
+          <noscript><img class="ss-static" src="art/office-3-loft-c-640.webp" width="640" height="640" alt="" decoding="async"></noscript>
+          <h3><span class="dot" aria-hidden="true"></span>Hana now wears headphones in the office. They are not on.</h3>
+          <p class="st-say">Not every bill is money. Hana remembers what you chose, and in the last season she brings it up:</p>
+          <blockquote class="st-say"><p>“I went along with it. I would like to talk about whether I still do. Not now. Tonight. With food.”</p></blockquote>
+        </div>
+      </li>
+      <li class="ss-step" data-s="3" data-k="win" data-who="you" data-icon="letter">
+        <div class="st-in">
+          <p class="sr">Season 4 of 4, The Exit. The office is the headquarters, rent $70,000 a month.</p>
+          <h3>The folder</h3>
+          <p class="st-who">Ingrid Halloway, Omnilith</p>
+          <p class="st-say">Ingrid Halloway asked to meet. Across a very long table, she slides you a folder: a price for your company, in cash and Omnilith stock. She would like an answer by Friday.</p>
+          <p class="st-pick">You pick: <b>Sell to Omnilith.</b></p>
+          <p class="st-res">You signed with the pen she offered. She let you keep it.</p>
+        </div>
+      </li>
+      <li class="ss-step is-bill" data-s="3" data-k="bill" data-who="cto" data-icon="talk">
+        <div class="st-in">
+          <noscript><img class="ss-static" src="art/office-4-hq-c-640.webp" width="640" height="640" alt="" decoding="async"></noscript>
+          <h3><span class="dot" aria-hidden="true"></span>A great day for some</h3>
+          <p class="st-say">The board is split. Hana wants to know what “a great day” means for the people who built it.</p>
+          <p class="st-pick">You pick: <b>Show everyone the waterfall.</b></p>
+          <p class="st-res">One slide, every name, every dollar. The room got quiet and fairer.</p>
+          <a class="st-link" href="#money">See the slide<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></a>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="money" id="money" aria-labelledby="money-h">
+  <div class="mo-in">
+    <div class="mo-text">
+      <h2 id="money-h">Who gets paid when it sells.</h2>
+      <p class="lede">This is that slide, with sample numbers. Move the sale price, switch the preference and watch the split change.</p>
+      <p class="mo-note">Sample numbers: investors put in $60M for 40% of the company. You own 30%, and Hana and the team own the other 30%. In the game, every investor makes the same choice at a sale: take back their preference, or take their share, whichever pays more.</p>
+    </div>
+
+    <div class="calc" id="calc">
+      <div class="calc-price">
+        <span class="calc-l" id="price-l">Sale price</span>
+        <output class="num" id="price-out" for="price">$200M</output>
+      </div>
+      <input class="range" id="price" aria-labelledby="price-l" type="range" min="25" max="500" step="5" value="200" aria-valuetext="$200 million">
+      <div class="pref" role="group" aria-label="Investors’ preference">
+        <button type="button" data-pref="1" aria-pressed="false">1x preference</button>
+        <button type="button" data-pref="2" aria-pressed="true">2x preference</button>
+      </div>
+      <div class="split-bar" aria-hidden="true"><i class="sb-inv"></i><i class="sb-you"></i><i class="sb-team"></i></div>
+      <dl class="split">
+        <div><dt><i class="key k-inv" aria-hidden="true"></i>Investors</dt><dd class="num" id="out-inv">$120M</dd></div>
+        <div><dt><i class="key k-you" aria-hidden="true"></i>You</dt><dd class="num" id="out-you">$40M</dd></div>
+        <div><dt><i class="key k-team" aria-hidden="true"></i>Hana and the team</dt><dd class="num" id="out-team">$40M</dd></div>
+      </dl>
+      <p class="why" id="why" aria-live="polite">At $200M, investors take their 2x preference ($120M) before anyone else. Your 30% stake becomes 20% of the price.</p>
+    </div>
+
+    <div class="mo-foot">
+    <p class="mo-real">A real one: in January 2026 Capital One agreed to buy Brex for $5.15 billion, nearly 60% below Brex’s 2021 valuation of $12.3 billion.  When a sale comes in under an old price, the preference terms decide the split.</p>
+    <p class="mo-src"><a href="https://www.bankingdive.com/news/capital-one-acquire-brex-5-billion-fintech/810335/" target="_blank" rel="noopener noreferrer">Source: Banking Dive<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4.5h6v6M19.5 4.5 11 13M18 14v4.5A1.5 1.5 0 0 1 16.5 20h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></a></p>
+    </div>
+  </div>
+
+  <div class="shots" id="shots" hidden>
+    <div class="sh-head">
+      <h3 class="shots-h">Screens from the demo</h3>
+      <div class="pp-nav">
+        <button class="round" type="button" id="sh-prev" aria-label="Previous screen" aria-controls="shots-row"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+        <span class="pp-count num" id="sh-count" aria-hidden="true"></span>
+        <button class="round" type="button" id="sh-next" aria-label="Next screen" aria-controls="shots-row"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
+      </div>
+    </div>
+    <ul class="strip shots-row" id="shots-row" tabindex="0" aria-label="Screens from the demo. Scroll sideways for more."></ul>
+  </div>
+</section>
+
+<section class="people" id="people" aria-labelledby="people-h">
+  <div class="pp-head">
+    <div class="pp-title">
+      <h2 id="people-h">Everyone wants something.</h2>
+      <p>Eleven of the people in the game, each with plans of their own. They remember what you said.</p>
+    </div>
+    <div class="pp-nav">
+      <button class="round" type="button" id="pp-prev" aria-label="Previous person" aria-controls="strip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+      <span class="pp-count num" id="pp-count" aria-hidden="true">1 of 11</span>
+      <button class="round" type="button" id="pp-next" aria-label="Next person" aria-controls="strip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
+    </div>
+  </div>
+  <ul class="strip" id="strip" tabindex="0" aria-label="People in the game. Scroll sideways for more.">
+    <li class="slide" data-edge=".63" data-gr="#F1EBE2">
+      <div class="sl-pic"><img src="art/cofounder-cto-full-720.webp" srcset="art/cofounder-cto-full-720.webp 720w, art/cofounder-cto-full.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Hana stands on a pool terrace by a pink house, arms folded, in a black rollneck with headphones round her neck." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Hana Vos</b></p>
+        <p class="sl-role">Co-founder and CTO. Wants to build it properly.</p>
+        <blockquote class="sl-line"><p>“I bought a second monitor. It is for the error messages, so they have somewhere to live.”</p></blockquote>
+      </div>
+    </li>
+    <li class="slide" data-edge=".61" data-gr="#EFEBE0">
+      <div class="sl-pic"><img src="art/investor-friendly-720.webp" srcset="art/investor-friendly-720.webp 720w, art/investor-friendly.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Walt, an older man in a cream cable sweater, sits on a wooden bench under an oak, leaning forward kindly." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Walt Pemberly</b></p>
+        <p class="sl-role">Angel investor. Wants to be useful, honestly.</p>
+        <blockquote class="sl-line"><p>“Saw your update. Love the direction. Which direction is it, again?”</p></blockquote>
+      </div>
+    </li>
+    <li class="slide" data-edge=".6" data-gr="#F5EEE6">
+      <div class="sl-pic"><img src="art/investor-shark-720.webp" srcset="art/investor-shark-720.webp 720w, art/investor-shark.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Della, short natural hair, charcoal blazer, sits at a white poolside table with a glass of water and one sheet of paper, unimpressed." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Della Strand</b></p>
+        <p class="sl-role">Partner, Kilnworth Capital. Wants growth at any price.</p>
+        <blockquote class="sl-line"><p>“Quick one. Can you send last week’s numbers? And this week’s? And, ideally, next week’s?”</p></blockquote>
+      </div>
+    </li>
+    <li class="slide" data-edge=".566" data-gr="#EDECE8">
+      <div class="sl-pic"><img src="art/enterprise-customer-720.webp" srcset="art/enterprise-customer-720.webp 720w, art/enterprise-customer.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Gordon, bald with a grey fringe and glasses, in a grey suit and lanyard, stands outside an office park with coffee and a printed agenda." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Gordon Pike</b></p>
+        <p class="sl-role">VP Operations, Pellbrook Group. Wants one small custom feature.</p>
+        <blockquote class="sl-line"><p>“Our legal team has a question about your terms of service. It is question 1 of 41.”</p></blockquote>
+      </div>
+    </li>
+    <li class="slide" data-edge=".555" data-gr="#F0EEE8">
+      <div class="sl-pic"><img src="art/ml-engineer-720.webp" srcset="art/ml-engineer-720.webp 720w, art/ml-engineer.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Ezra, short locs and glasses, in an olive hoodie, holds a mug by an office window with the city behind." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Ezra Okoye</b></p>
+        <p class="sl-role">ML engineer, if you hire him.</p>
+        <blockquote class="sl-line"><p>“The model is fine. The model is always fine. It is the data that has opinions.”</p></blockquote>
+      </div>
+    </li>
+    <li class="slide" data-edge=".505" data-gr="#F2E1D9">
+      <div class="sl-pic"><img src="art/designer-720.webp" srcset="art/designer-720.webp 720w, art/designer.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Noor, in a mustard sweater with pencils tucked behind her ear, sits at a sketchbook on a pink terrace with a lemon tree." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Noor Castell</b></p>
+        <p class="sl-role">Product designer, if you hire her.</p>
+        <p class="sl-line">Noor moved a button four pixels to the left. Sign-ups went up. Nobody can explain it, Noor least of all.</p>
+      </div>
+    </li>
+    <li class="slide" data-edge=".6" data-gr="#EDECE8">
+      <div class="sl-pic"><img src="art/sales-lead-720.webp" srcset="art/sales-lead-720.webp 720w, art/sales-lead.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Callum, red-haired in a navy sweater, talks on the phone mid-sentence outside a glass office, one hand gesturing." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Callum Brodie</b></p>
+        <p class="sl-role">Sales lead, if you hire him.</p>
+        <p class="sl-line">Callum rang a bell when a deal closed. Then a smaller bell for a meeting. Then a tiny bell for a reply.</p>
+      </div>
+    </li>
+    <li class="slide" data-edge=".56" data-gr="#ECEBE5">
+      <div class="sl-pic"><img src="art/intern-720.webp" srcset="art/intern-720.webp 720w, art/intern.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Bea, long black hair, in a white hoodie, sits on a teal bench at a train platform with a laptop, palms and a passing train behind." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Bea Ishikawa</b></p>
+        <p class="sl-role">Intern. Wants a desk.</p>
+        <p class="sl-line">Bea made a one-slide explainer for her grandmother. Her grandmother now explains the product to sales prospects.</p>
+      </div>
+    </li>
+    <li class="slide" data-edge=".62" data-gr="#EDEDEA">
+      <div class="sl-pic"><img src="art/rival-ceo-720.webp" srcset="art/rival-ceo-720.webp 720w, art/rival-ceo.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Tate, a confident man in a grey overshirt, holds a phone on a rooftop parapet against a blue sky, looking off to the side." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Tate Wexler</b></p>
+        <p class="sl-role">CEO, Firstly. Wants to be you, but earlier.</p>
+        <p class="sl-line">Tate posted a photo of Firstly’s new office. It has a slide between floors. There is one floor.</p>
+      </div>
+    </li>
+    <li class="slide" data-edge=".505" data-gr="#EEEDEA">
+      <div class="sl-pic"><img src="art/giant-ceo-720.webp" srcset="art/giant-ceo-720.webp 720w, art/giant-ceo.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Ingrid, silver bob, cream rollneck, sits in a glass pavilion with her hands folded, calm and certain." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Ingrid Halloway</b></p>
+        <p class="sl-role">CEO, Omnilith. Wants to own it or end it.</p>
+        <p class="sl-line">Ingrid Halloway followed your company account. She follows 14 accounts. Three of them were acquired.</p>
+      </div>
+    </li>
+    <li class="slide" data-edge=".555" data-gr="#F5EDD5">
+      <div class="sl-pic"><img src="art/minor-mum-720.webp" srcset="art/minor-mum-720.webp 720w, art/minor-mum.webp 1080w" sizes="(min-width: 900px) 400px, 84vw" width="1080" height="1920" alt="Your mum, in a floral apron, holds a phone to her ear in a sunny kitchen, one hand on her hip." loading="lazy" decoding="async"></div>
+      <div class="sl-text">
+        <p class="sl-name"><b>Mum</b></p>
+        <p class="sl-role">Calls on Sundays.</p>
+        <blockquote class="sl-line"><p>“Your cousin got a promotion. No pressure. He says hello. He says ‘still doing the app?’”</p></blockquote>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<section class="news" id="news" aria-labelledby="news-h">
+  <figure class="nw-art">
+    <img src="art/event-scandal-720.webp" srcset="art/event-scandal-720.webp 720w, art/event-scandal.webp 1080w" sizes="(min-width: 900px) 40vw, 100vw" width="1080" height="1920" alt="Seen through an office window: a journalist on the pavement across the street raises his phone toward you." loading="lazy" decoding="async">
+    <figcaption class="nw-title">
+      <h2 id="news-h">The news is real. The scandals are invented.</h2>
+    </figcaption>
+  </figure>
+  <div class="nw-body">
+    <p class="lede">Twenty-six real headlines from 2025 and 2026 move the market while you play, each one linked to its source. After 16&nbsp;December 2026 the world is made up, and so is every scandal.</p>
+    <ol class="ledger">
+      <li>
+        <p class="lg-date num">28 Jan 2026 · NBC News</p>
+        <a class="lg-h" href="https://www.nbcnews.com/business/business-news/amazon-cuts-16000-jobs-artificial-intelligence-rcna256280" target="_blank" rel="noopener noreferrer">Amazon cuts about 16,000 jobs, its second large round since October<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4.5h6v6M19.5 4.5 11 13M18 14v4.5A1.5 1.5 0 0 1 16.5 20h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></a>
+        <p class="lg-fx"><span>In the game:</span> Better candidates for 6 weeks: hire ratings +2.</p>
+      </li>
+      <li>
+        <p class="lg-date num">16 Jun 2026 · Crunchbase News</p>
+        <a class="lg-h" href="https://news.crunchbase.com/ma/spcx-acquires-ai-coding-cursor-largest-startup-ma-deal-2026/" target="_blank" rel="noopener noreferrer">SpaceX agrees to buy AI coding tool maker Cursor for $60 billion in stock<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4.5h6v6M19.5 4.5 11 13M18 14v4.5A1.5 1.5 0 0 1 16.5 20h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></a>
+        <p class="lg-fx"><span>In the game:</span> Developer tools exits heat up: sale prices +10% in that space.</p>
+      </li>
+      <li>
+        <p class="lg-date num">22 Aug 2026 · Fortune</p>
+        <a class="lg-h" href="https://fortune.com/2026/08/22/nvidia-customers-ai-related-price-hikes-15-percent-vera-rubin-grace-blackwell-chips/" target="_blank" rel="noopener noreferrer">Server makers tell customers that prices of Nvidia AI servers will rise more than 15%<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4.5h6v6M19.5 4.5 11 13M18 14v4.5A1.5 1.5 0 0 1 16.5 20h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></a>
+        <p class="lg-fx"><span>In the game:</span> Compute bills +18% for 8 weeks, and gross margin −2 points.</p>
+      </li>
+      <li>
+        <p class="lg-date num">9 Sep 2026 · Harvey</p>
+        <a class="lg-h" href="https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence" target="_blank" rel="noopener noreferrer">Legal AI company Harvey raises $550 million at a $15.5 billion valuation<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 4.5h6v6M19.5 4.5 11 13M18 14v4.5A1.5 1.5 0 0 1 16.5 20h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg></a>
+        <p class="lg-fx"><span>In the game:</span> Legal now has a leader with $550 million to spend. Legal: growth and valuations −2%.</p>
+      </li>
+      <li class="lg-now" aria-label="16 December 2026">
+        <p><span class="num">16 Dec 2026.</span> From here on, the news is invented.</p>
+      </li>
+      <li class="lg-made">
+        <p class="lg-date num">11 Jan 2027 · Invented</p>
+        <p class="lg-h">Omnilith bundles an AI assistant into every product at no extra cost</p>
+        <p class="lg-fx"><span>In the game:</span> The giant is paying attention: a copycat feature is twice as likely, and thin moats leak customers.</p>
+      </li>
+      <li class="lg-made">
+        <p class="lg-date num">5 Apr 2027 · Invented</p>
+        <p class="lg-h">Firstly announces a “pause to refocus” after a stadium sponsorship</p>
+        <p class="lg-fx"><span>In the game:</span> The rival wobbles: its value drops in the league, and its customers may soon need a home.</p>
+      </li>
+    </ol>
+    <p class="nw-rule">Real companies appear only in real headlines. Every character, every invented company and every scandal is fictional.</p>
+  </div>
+</section>
+
+<section class="today" id="today" aria-labelledby="today-h">
+  <h2 id="today-h">What exists today, and what backing builds.</h2>
+  <div class="td-cols">
+    <div class="td-col">
+      <h3>Today</h3>
+      <ul>
+        <li>A playable demo: one run from the kitchen table to an ending, in your phone’s browser.</li>
+        <li>Six founders to play and eight markets to build in.</li>
+        <li>Thirteen people with plans of their own, four offices and the big moments, all painted in one style.</li>
+        <li>26 real headlines and 25 founder lessons, each with its source.</li>
+      </ul>
+    </div>
+    <div class="td-col">
+      <h3>What backing builds</h3>
+      <ul>
+        <li>The full game, with every week playable and no time skips between seasons.</li>
+        <li>Many more events, with choices that come back later.</li>
+        <li>More markets to build in.</li>
+        <li>Scenarios that start mid-crisis, with a set company and a set problem.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="td-pay">
+    <p class="td-big">Pay once. Own the whole game.</p>
+    <p class="td-fine">There are no in-game purchases and no subscription, no timers or energy, no streak guilt and no hidden odds.</p>
+  </div>
+</section>
+
+<section class="close" id="close" aria-labelledby="close-h">
+  <picture>
+    <source media="(max-aspect-ratio: 4/5)" srcset="art/trailer-a-table-tall.webp" width="608" height="1080">
+    <img class="close-img" src="art/trailer-a-table-1280.webp" srcset="art/trailer-a-table-1280.webp 1280w, art/trailer-a-table.webp 1920w" sizes="100vw" width="1920" height="1080" alt="First light across an empty kitchen table: a steaming mug, a closed laptop, a notebook and a phone." loading="lazy" decoding="async">
+  </picture>
+  <div class="close-in">
+    <h2 id="close-h">Your kitchen table is ready.</h2>
+    <a class="btn btn-primary play" href="play/index.html">Play the demo<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></svg></a>
+    <p>A run takes about 20 minutes, free in your browser.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <svg class="wm-line" viewBox="0 -2 1133 104" aria-hidden="true" focusable="false"><g fill="currentColor" fill-rule="evenodd"><path d="M0 0H66V15H18V42H58V57H18V100H0Z"/><path transform="translate(79 0)" d="M52 -1A52 51 0 1 1 52 101A52 51 0 1 1 52 -1ZM52 15A34 35 0 1 0 52 85A34 35 0 1 0 52 15Z"/><path transform="translate(196 0)" d="M0 0H18V56A27 29 0 0 0 72 56V0H90V56A45 44 0 0 1 0 56Z"/><path transform="translate(299 0)" d="M0 100V0H21L72 70V0H90V100H69L18 30V100Z"/><path transform="translate(402 0)" d="M0 0H42A50 50 0 0 1 42 100H0ZM18 15V85H42A32 35 0 0 0 42 15Z"/><path transform="translate(507 0)" d="M0 0H68V15H18V42H60V57H18V85H68V100H0Z"/><path transform="translate(588 0)" d="M0 0H48A31 29.5 0 0 1 59.5 57.4L86 100H65L41.5 59H18V100H0ZM18 15V44H48A14 14.5 0 0 0 48 15Z"/><path transform="translate(718 0)" d="M0 100V0H23L56 60L89 0H112V100H94V33L64 88H48L18 33V100Z"/><g transform="translate(843 0)"><clipPath id="wm-sun-foot"><ellipse cx="52" cy="50" rx="52" ry="51"/></clipPath><g clip-path="url(#wm-sun-foot)"><rect x="0" y="-2" width="104" height="63"/><rect x="0" y="69" width="104" height="9"/><rect x="0" y="85" width="104" height="18"/></g></g><path transform="translate(960 0)" d="M0 0H42A50 50 0 0 1 42 100H0ZM18 15V85H42A32 35 0 0 0 42 15Z"/><path transform="translate(1065 0)" d="M0 0H68V15H18V42H60V57H18V85H68V100H0Z"/></g></svg>
+  <p>Real headlines link to their sources. Every character, every invented company and every scandal in the game is fictional. Example runs and sample numbers on this page are illustrations, not results. Real companies and authors are named for context only; they are not affiliated with the game and do not endorse it.</p>
+</footer>
+
+<dialog class="demo" id="demo" aria-labelledby="demo-h">
+  <div class="demo-head">
+    <h2 id="demo-h">Founder Mode demo</h2>
+    <a class="btn btn-quiet demo-full" href="play/index.html">Open full screen</a>
+    <button class="round" type="button" id="demo-close" aria-label="Close the demo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="demo-screen" id="demo-screen"></div>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "note": "To swap a track, replace its file and update loop_start_s and loop_end_s here (null plays it once).",
+  "tracks": [
+    {
+      "key": "title",
+      "file": "title.mp3",
+      "loop_start_s": null,
+      "loop_end_s": null,
+      "gain": 1.0,
+      "use": "Title screen and setup. Plays once; repeats after 2 s of silence."
+    },
+    {
+      "key": "weeks-early",
+      "file": "weeks-early.mp3",
+      "loop_start_s": 35.0505,
+      "loop_end_s": 80.5732,
+      "gain": 1.0,
+      "use": "Weeks in the first two seasons. Intro once, then loops."
+    },
+    {
+      "key": "weeks-late",
+      "file": "weeks-late.mp3",
+      "loop_start_s": 34.2378,
+      "loop_end_s": 76.5098,
+      "gain": 1.0,
+      "use": "Weeks in the last two seasons. Intro once, then loops."
+    },
+    {
+      "key": "tension",
+      "file": "tension.mp3",
+      "loop_start_s": 5.178,
+      "loop_end_s": 32.3686,
+      "gain": 1.0,
+      "use": "Cash warnings, lifelines and scandals. Loops."
+    },
+    {
+      "key": "ending-win",
+      "file": "ending-win.mp3",
+      "loop_start_s": null,
+      "loop_end_s": null,
+      "gain": 1.0,
+      "use": "Sale, listing or staying private. Plays once."
+    },
+    {
+      "key": "ending-box",
+      "file": "ending-box.mp3",
+      "loop_start_s": null,
+      "loop_end_s": null,
+      "gain": 1.0,
+      "use": "Bankrupt, walked away, stepped down, removed, sold for parts. Plays once."
+    }
+  ]
+}

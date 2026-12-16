@@ -1,0 +1,224 @@
+{
+  "format": "mp3 (LAME VBR q4), 44.1 kHz; one-shots mono, ambience stereo",
+  "key": "D major (D E F# A B, plus G for colour); A4 = 440 Hz",
+  "levelling": "one-shots normalised by maximum momentary loudness (ITU-R BS.1770 K-weighting, 400 ms); loops by integrated loudness. Play at the suggested gain with master at 1.0.",
+  "listening": "NOT LISTENED TO BY ANY HUMAN. Verified only by measurement (waveform, spectrogram, loudness, edge silence, loop seam).",
+  "sounds": [
+    {
+      "key": "tap",
+      "file": "tap.mp3",
+      "duration_s": 0.3,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -27.0,
+        "integrated_lufs": -27.0,
+        "peak_dbfs": -8.4
+      },
+      "kb": 2.9,
+      "what": "Finger on oak. Any button press.",
+      "origin": "Xayvia sound scene (start_sound_scene), trimmed, spectral-gated, faded and levelled by audio/v2/source/process_xay.py; layered at -9 dB with the synthesised oak knock (synth.py 'tap') for presence on phone speakers",
+      "prompt": "One single fingertip tap on a solid oak tabletop, close microphone, dry quiet room, short soft wooden knock, then silence. Only one tap. No music, no voices.",
+      "xayvia_id": "1d498949-25f2-8320-904c-1ae06d977656"
+    },
+    {
+      "key": "place-day",
+      "file": "place-day.mp3",
+      "duration_s": 0.524,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -25.0,
+        "integrated_lufs": -26.5,
+        "peak_dbfs": -8.7
+      },
+      "kb": 3.8,
+      "what": "Wooden token set down with a muted marimba A4. Placing an action on a day.",
+      "origin": "synthesised in Python, audio/v2/source/synth.py (modal / additive synthesis, D major)"
+    },
+    {
+      "key": "week-advance",
+      "file": "week-advance.mp3",
+      "duration_s": 1.498,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -22.0,
+        "integrated_lufs": -25.3,
+        "peak_dbfs": -12.3
+      },
+      "kb": 9.6,
+      "what": "Soft marimba D4 F#4 A4 D5 roll. Continue / week advance.",
+      "origin": "synthesised in Python, audio/v2/source/synth.py (modal / additive synthesis, D major)"
+    },
+    {
+      "key": "paper",
+      "file": "paper.mp3",
+      "duration_s": 0.661,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -25.3,
+        "integrated_lufs": -26.4,
+        "peak_dbfs": -3.3
+      },
+      "kb": 11.0,
+      "what": "Sheet of paper lifted and laid down. Opening a report, term sheet, ledger.",
+      "origin": "synthesised in Python, audio/v2/source/synth.py (modal / additive synthesis, D major)"
+    },
+    {
+      "key": "message",
+      "file": "message.mp3",
+      "duration_s": 0.96,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -24.0,
+        "integrated_lufs": -27.2,
+        "peak_dbfs": -14.7
+      },
+      "kb": 6.1,
+      "what": "Two soft high marimba notes A5 D6. Someone needs you.",
+      "origin": "synthesised in Python, audio/v2/source/synth.py (modal / additive synthesis, D major)"
+    },
+    {
+      "key": "money-in",
+      "file": "money-in.mp3",
+      "duration_s": 1.543,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -21.0,
+        "integrated_lufs": -26.0,
+        "peak_dbfs": -11.3
+      },
+      "kb": 10.7,
+      "what": "Felt piano D5 + A5 with a marimba F#6. Cash or a customer lands.",
+      "origin": "synthesised in Python, audio/v2/source/synth.py (modal / additive synthesis, D major)"
+    },
+    {
+      "key": "bad-news",
+      "file": "bad-news.mp3",
+      "duration_s": 1.671,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -22.0,
+        "integrated_lufs": -26.1,
+        "peak_dbfs": -11.6
+      },
+      "kb": 9.0,
+      "what": "Low felt piano B2/F#3 then G3 (vi to IV colour, in key). A loss, a warning.",
+      "origin": "synthesised in Python, audio/v2/source/synth.py (modal / additive synthesis, D major)"
+    },
+    {
+      "key": "round-closed",
+      "file": "round-closed.mp3",
+      "duration_s": 2.633,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -19.0,
+        "integrated_lufs": -24.4,
+        "peak_dbfs": -8.5
+      },
+      "kb": 14.3,
+      "what": "Rolled felt piano Dmaj9. A funding round closes.",
+      "origin": "synthesised in Python, audio/v2/source/synth.py (modal / additive synthesis, D major)"
+    },
+    {
+      "key": "hire",
+      "file": "hire.mp3",
+      "duration_s": 1.122,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -22.0,
+        "integrated_lufs": -24.6,
+        "peak_dbfs": -11.9
+      },
+      "kb": 7.3,
+      "what": "Chair knock and marimba E5 to A5. Someone joins.",
+      "origin": "synthesised in Python, audio/v2/source/synth.py (modal / additive synthesis, D major)"
+    },
+    {
+      "key": "season-turn",
+      "file": "season-turn.mp3",
+      "duration_s": 2.988,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -21.0,
+        "integrated_lufs": -25.6,
+        "peak_dbfs": -9.8
+      },
+      "kb": 19.1,
+      "what": "Felt piano G(add9) to D(add9), IV to I. Season changes, ground colour turns.",
+      "origin": "synthesised in Python, audio/v2/source/synth.py (modal / additive synthesis, D major)"
+    },
+    {
+      "key": "bell",
+      "file": "bell.mp3",
+      "duration_s": 4.692,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -17.0,
+        "integrated_lufs": -24.8,
+        "peak_dbfs": -6.9
+      },
+      "kb": 23.4,
+      "what": "Tuned D bell (church partial series, tierce pulled to a major third), second softer strike at 0.62 s. The IPO closing bell.",
+      "origin": "synthesised in Python, audio/v2/source/synth.py (modal / additive synthesis, D major)"
+    },
+    {
+      "key": "box",
+      "file": "box.mp3",
+      "duration_s": 2.27,
+      "gain": 1.0,
+      "loudness": {
+        "momentary_max_lufs": -23.0,
+        "integrated_lufs": -27.1,
+        "peak_dbfs": -3.5
+      },
+      "kb": 17.7,
+      "what": "Cardboard box set down, things packed, flaps folded. The cardboard-box ending.",
+      "origin": "Xayvia sound scene (start_sound_scene), trimmed, spectral-gated, faded and levelled by audio/v2/source/process_xay.py",
+      "prompt": "Packing up a small office: a cardboard box is set down on a wooden floor, a few books and a ceramic mug are placed inside, the flaps are folded closed. Close microphone, quiet empty room, gentle and unhurried. No music, no voices.",
+      "xayvia_id": "8f504449-3a05-8f00-a872-7ba70499f8f2"
+    },
+    {
+      "key": "ambience-office",
+      "file": "ambience-office.mp3",
+      "duration_s": 9.6,
+      "gain": 0.8,
+      "loudness": {
+        "momentary_max_lufs": -40.4,
+        "integrated_lufs": -42.0,
+        "peak_dbfs": -28.8
+      },
+      "kb": 145.2,
+      "what": "Room tone, distant keys. Home / the model.",
+      "origin": "Xayvia sound scene (start_sound_scene), trimmed, spectral-gated, faded and levelled by audio/v2/source/process_xay.py; 9.6 s circular loop built from shuffled 1.6 s chunks with 0.4 s equal-power crossfades",
+      "prompt": "Quiet small daytime office room tone: soft air, a distant laptop keyboard typing now and then, a chair creak far away, faint muffled street outside a closed window. Very low level, steady, calm, no speech, no music, no phones ringing, nothing sudden.",
+      "xayvia_id": "0e5c184e-bd31-830c-a809-ce64a2bf1432",
+      "loop": {
+        "loop": true,
+        "loop_samples_44100": 423360,
+        "loop_seconds": 9.6,
+        "note": "Loop with Web Audio: AudioBufferSourceNode.loop = true, loopStart = 0, loopEnd = loop_seconds. If a decoder keeps the mp3 encoder delay (buffer longer than loop_samples), skip the extra leading samples: loopStart = (buffer.length - loop_samples) / sampleRate, loopEnd = buffer.duration. Fade in over 1 s on start. Do not use <audio loop>, which gaps."
+      }
+    },
+    {
+      "key": "ambience-daylight",
+      "file": "ambience-daylight.mp3",
+      "duration_s": 9.6,
+      "gain": 0.8,
+      "loudness": {
+        "momentary_max_lufs": -40.0,
+        "integrated_lufs": -42.0,
+        "peak_dbfs": -30.8
+      },
+      "kb": 133.5,
+      "what": "Breeze, pool, far birds. Conversations / the paintings.",
+      "origin": "Xayvia sound scene (start_sound_scene), trimmed, spectral-gated, faded and levelled by audio/v2/source/process_xay.py; 9.6 s circular loop built from shuffled 1.6 s chunks with 0.4 s equal-power crossfades",
+      "prompt": "Calm California afternoon outdoors by a swimming pool: soft warm breeze in cypress trees, very gentle water lapping at a pool edge, a few distant songbirds, faint far traffic hush. Steady and quiet, no speech, no music, no splashes, nothing sudden.",
+      "xayvia_id": "8e92862f-7a6d-8d0e-aced-40cf113faf7b",
+      "loop": {
+        "loop": true,
+        "loop_samples_44100": 423360,
+        "loop_seconds": 9.6,
+        "note": "Loop with Web Audio: AudioBufferSourceNode.loop = true, loopStart = 0, loopEnd = loop_seconds. If a decoder keeps the mp3 encoder delay (buffer longer than loop_samples), skip the extra leading samples: loopStart = (buffer.length - loop_samples) / sampleRate, loopEnd = buffer.duration. Fade in over 1 s on start. Do not use <audio loop>, which gaps."
+      }
+    }
+  ]
+}

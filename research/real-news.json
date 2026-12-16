@@ -1,0 +1,478 @@
+[
+  {
+    "id": "news-2025-01-deepseek-selloff",
+    "date": "2025-01-27",
+    "headline": "Low-cost Chinese model triggers record one-day drop in Nvidia's market value",
+    "summary": "Investor worry over DeepSeek's cheaply trained models sent Nvidia shares down about 17%, erasing roughly $589 billion of market value in one day, the largest on record.",
+    "companies": [
+      "Nvidia",
+      "DeepSeek"
+    ],
+    "people": [],
+    "category": "market",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2025/01/27/nvidia-drops-600bn-off-its-market-cap-amid-the-rise-of-deepseek",
+    "second_source_url": "https://www.bloomberg.com/news/articles/2025-01-27/asml-sinks-as-china-ai-startup-triggers-panic-in-tech-stocks",
+    "game_effect_idea": "'Efficiency shock' event: model API prices fall 30% (good for app builders' margins) while GPU-heavy and model-training startups lose 20% valuation for 4 weeks."
+  },
+  {
+    "id": "news-2025-03-coreweave-ipo",
+    "date": "2025-03-27",
+    "headline": "GPU cloud provider CoreWeave prices a downsized IPO below its range",
+    "summary": "CoreWeave priced at $40 a share, under its $47-$55 range, raising about $1.5 billion. Shares opened at $39 and closed flat on debut, then rallied sharply weeks later.",
+    "companies": [
+      "CoreWeave",
+      "Nvidia"
+    ],
+    "people": [],
+    "category": "ipo",
+    "source_name": "CoreWeave (company release)",
+    "source_url": "https://coreweave.com/news/coreweave-announces-pricing-of-initial-public-offering",
+    "second_source_url": "https://www.renaissancecapital.com/IPO-Center/News/110124/ai-focused-cloud-computing-provider-coreweave-prices-downsized-ipo-at-40",
+    "game_effect_idea": "Shows that a cold IPO day is not the end: if the player IPOs during a weak window, allow a delayed 'rerating' roll after 8-12 weeks tied to revenue growth."
+  },
+  {
+    "id": "news-2025-06-meta-scale",
+    "date": "2025-06-13",
+    "headline": "Meta takes a 49% stake in data-labelling firm Scale AI for $14.3 billion",
+    "summary": "Meta invested $14.3 billion for 49% of Scale AI, valuing it above $29 billion, and hired its chief executive. Some Scale customers then said they would seek other suppliers.",
+    "companies": [
+      "Meta",
+      "Scale AI",
+      "Google",
+      "OpenAI"
+    ],
+    "people": [],
+    "category": "acquisition",
+    "source_name": "Bloomberg",
+    "source_url": "https://www.bloomberg.com/news/articles/2025-06-13/meta-announces-scale-ai-investment-recruits-ceo-to-ai-unit",
+    "second_source_url": "https://fortune.com/2025/06/13/meta-scale-ai-alexandr-wang-superintelligence-team/",
+    "game_effect_idea": "'Acqui-hire offer' exit: a Big Tech buyer offers a big cheque for part of the company plus the founder; accepting risks losing your other customers who compete with the buyer."
+  },
+  {
+    "id": "news-2025-09-california-sb53",
+    "date": "2025-09-29",
+    "headline": "California enacts transparency law for developers of the largest AI models",
+    "summary": "California's SB 53 requires developers of frontier models trained above 10^26 operations to publish safety frameworks and report critical safety incidents. It took effect 1 January 2026.",
+    "companies": [],
+    "people": [],
+    "category": "regulation",
+    "source_name": "Office of the Governor of California",
+    "source_url": "https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/",
+    "second_source_url": "https://www.nbcnews.com/tech/tech-news/ai-law-california-ca-companies-regulation-newsom-rcna234562",
+    "game_effect_idea": "Compliance card: players who chose to train their own large model pay a one-off legal/compliance cost and lose one week; app-layer players are unaffected."
+  },
+  {
+    "id": "news-2025-12-us-executive-order-state-ai-laws",
+    "date": "2025-12-11",
+    "headline": "US executive order moves to challenge state AI laws and push a national framework",
+    "summary": "A presidential order directed the Justice Department to form an AI Litigation Task Force against state AI laws and tied some federal broadband funds to states' AI rules.",
+    "companies": [],
+    "people": [],
+    "category": "regulation",
+    "source_name": "The White House (fact sheet)",
+    "source_url": "https://www.whitehouse.gov/fact-sheets/2025/12/fact-sheet-president-donald-j-trump-ensures-a-national-policy-framework-for-artificial-intelligence/",
+    "second_source_url": "https://www.npr.org/2025/12/11/nx-s1-5638562/trump-ai-david-sacks-executive-order",
+    "game_effect_idea": "Regulatory uncertainty meter rises: enterprise sales cycles in healthcare, legal and HR lengthen by 1-2 weeks until a later 'ruling' event resolves it."
+  },
+  {
+    "id": "news-2025-12-nvidia-groq-license",
+    "date": "2025-12-24",
+    "headline": "Nvidia licenses Groq's inference chip technology and hires its leaders",
+    "summary": "Groq announced a non-exclusive licence of its inference technology to Nvidia, with key staff joining Nvidia. CNBC reported the price at $20 billion; terms were not officially disclosed.",
+    "companies": [
+      "Nvidia",
+      "Groq"
+    ],
+    "people": [],
+    "category": "acquisition",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2025/12/24/nvidia-acquires-ai-chip-challenger-groq-for-20b-report-says/",
+    "second_source_url": "https://www.techrepublic.com/article/news-nvidia-licenses-groq-ai-inference-technology-in-20b-deal/",
+    "game_effect_idea": "Unlock a 'licence-and-hire' exit type: founders and key staff get paid and leave, the shell company keeps running; scores lower than a full acquisition for the team."
+  },
+  {
+    "id": "news-2026-01-capital-one-brex",
+    "date": "2026-01-22",
+    "headline": "Capital One agrees to buy corporate card startup Brex for $5.15 billion",
+    "summary": "Capital One agreed to acquire Brex for about $5.15 billion in cash and stock, roughly 58% below the $12.3 billion valuation Brex reached in 2022.",
+    "companies": [
+      "Capital One",
+      "Brex"
+    ],
+    "people": [],
+    "category": "acquisition",
+    "source_name": "Capital One (company release)",
+    "source_url": "https://www.capitalone.com/about/newsroom/capital-one-to-acquire-brex/",
+    "second_source_url": "https://www.bankingdive.com/news/capital-one-acquire-brex-5-billion-fintech/810335/",
+    "game_effect_idea": "Teaches liquidation preferences: an exit below the last private valuation pays investors first, so founder payout can be far smaller than the headline price."
+  },
+  {
+    "id": "news-2026-01-amazon-layoffs",
+    "date": "2026-01-28",
+    "headline": "Amazon cuts about 16,000 corporate jobs in its second large round in three months",
+    "summary": "Amazon said it would cut roughly 16,000 corporate roles worldwide to reduce management layers, following about 14,000 cuts in October 2025.",
+    "companies": [
+      "Amazon"
+    ],
+    "people": [],
+    "category": "layoffs",
+    "source_name": "NBC News",
+    "source_url": "https://www.nbcnews.com/business/business-news/amazon-cuts-16000-jobs-artificial-intelligence-rcna256280",
+    "second_source_url": "https://www.aljazeera.com/economy/2026/1/28/amazon-cuts-thousands-of-jobs-amid-ai-push",
+    "game_effect_idea": "Hiring pool event: senior engineer and PM salaries in the hire market drop 10% for 6 weeks and candidate quality rises; enterprise buyers also freeze some budgets."
+  },
+  {
+    "id": "news-2026-02-spacex-xai-merger",
+    "date": "2026-02-02",
+    "headline": "SpaceX acquires xAI in an all-stock deal ahead of a planned listing",
+    "summary": "SpaceX acquired AI developer xAI, with Reuters reporting values of $1 trillion for SpaceX and $250 billion for xAI. Bloomberg put the combined company at $1.25 trillion.",
+    "companies": [
+      "SpaceX",
+      "xAI",
+      "X"
+    ],
+    "people": [],
+    "category": "acquisition",
+    "source_name": "Fortune",
+    "source_url": "https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion/",
+    "second_source_url": "https://www.dawn.com/news/1970823",
+    "game_effect_idea": "Consolidation wave: rival model labs get deeper pockets; small foundation-model startups face higher compute prices and fewer independent buyers."
+  },
+  {
+    "id": "news-2026-02-claude-opus-4-6",
+    "date": "2026-02-05",
+    "headline": "Anthropic releases Claude Opus 4.6 with a 1M-token context window in beta",
+    "summary": "Anthropic launched Claude Opus 4.6, priced at $5 per million input and $25 per million output tokens, with a one-million-token context window in beta.",
+    "companies": [
+      "Anthropic"
+    ],
+    "people": [],
+    "category": "model_launch",
+    "source_name": "Anthropic (company announcement)",
+    "source_url": "https://www.anthropic.com/news/claude-opus-4-6",
+    "second_source_url": "https://siliconangle.com/2026/02/05/anthropic-rolls-claude-opus-4-6-1-million-token-context-support/",
+    "game_effect_idea": "New model event: player chooses to switch model provider (one week of product work) for a quality boost; skipping it lets a rival leapfrog your feature."
+  },
+  {
+    "id": "news-2026-02-anthropic-series-g",
+    "date": "2026-02-12",
+    "headline": "Anthropic raises $30 billion at a $380 billion post-money valuation",
+    "summary": "Anthropic closed a $30 billion Series G led by GIC and Coatue at $380 billion post-money, and reported run-rate revenue of $14 billion.",
+    "companies": [
+      "Anthropic",
+      "GIC",
+      "Coatue",
+      "Microsoft",
+      "Nvidia"
+    ],
+    "people": [],
+    "category": "funding",
+    "source_name": "Anthropic (company announcement)",
+    "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+    "second_source_url": "https://news.crunchbase.com/ai/anthropic-raises-30b-second-largest-deal-all-time/",
+    "game_effect_idea": "Mega-round headline: investor attention concentrates on the biggest labs; small-startup seed rounds in 'model' categories get harder for 4 weeks."
+  },
+  {
+    "id": "news-2026-03-openai-122b",
+    "date": "2026-03-31",
+    "headline": "OpenAI closes a $122 billion round at an $852 billion valuation",
+    "summary": "OpenAI said it closed $122 billion of committed capital at an $852 billion post-money valuation, with Amazon, Nvidia and SoftBank among the largest investors.",
+    "companies": [
+      "OpenAI",
+      "Amazon",
+      "Nvidia",
+      "SoftBank"
+    ],
+    "people": [],
+    "category": "funding",
+    "source_name": "OpenAI (company announcement)",
+    "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+    "second_source_url": "https://finance.yahoo.com/markets/stocks/articles/openai-closes-122bn-funding-round-093126735.html",
+    "game_effect_idea": "Platform risk event: the big lab ships a feature overlapping your product; players in 'thin wrapper' products lose 10-20% of users unless they have proprietary data or workflow."
+  },
+  {
+    "id": "news-2026-04-gpt-5-5",
+    "date": "2026-04-23",
+    "headline": "OpenAI launches GPT-5.5, aimed at agentic coding and computer use",
+    "summary": "OpenAI released GPT-5.5 in ChatGPT and Codex, then in its API at $5 per million input and $30 per million output tokens.",
+    "companies": [
+      "OpenAI"
+    ],
+    "people": [],
+    "category": "model_launch",
+    "source_name": "OpenAI (company announcement)",
+    "source_url": "https://openai.com/index/introducing-gpt-5-5/",
+    "second_source_url": "https://techcrunch.com/2026/04/23/openai-chatgpt-gpt-5-5-ai-model-superapp/",
+    "game_effect_idea": "Developer-tools market shake-up: coding-agent products gain a capability bump but face fiercer direct competition from the lab's own coding tool."
+  },
+  {
+    "id": "news-2026-04-doj-colorado-ai-act",
+    "date": "2026-04-24",
+    "headline": "US Justice Department joins a court challenge to Colorado's AI anti-discrimination law",
+    "summary": "The Justice Department moved to intervene in a lawsuit challenging Colorado's AI Act, its first intervention against a state AI regulation under the new federal task force.",
+    "companies": [
+      "xAI"
+    ],
+    "people": [],
+    "category": "regulation",
+    "source_name": "US Department of Justice",
+    "source_url": "https://www.justice.gov/opa/pr/justice-department-intervenes-xai-lawsuit-challenging-colorados-algorithmic-discrimination",
+    "second_source_url": "https://www.axios.com/2026/04/24/justice-department-joins-xai-challenge-colorado-ai-law",
+    "game_effect_idea": "HR-tech and lending products: compliance roadmap becomes uncertain; player can spend a week on 'policy watch' to avoid a later rework penalty."
+  },
+  {
+    "id": "news-2026-05-eu-ai-act-omnibus",
+    "date": "2026-05-07",
+    "headline": "EU lawmakers agree to delay high-risk AI Act obligations",
+    "summary": "A provisional EU deal moves high-risk AI obligations from August 2026 to December 2027 for standalone systems and August 2028 for AI in regulated products.",
+    "companies": [],
+    "people": [],
+    "category": "regulation",
+    "source_name": "Hogan Lovells (law firm briefing)",
+    "source_url": "https://www.hoganlovells.com/en/publications/eu-legislators-agree-to-delay-for-highrisk-ai-rules",
+    "second_source_url": "https://www.theregister.com/ai-and-ml/2026/05/07/eu-hits-snooze-on-ai-act-rules-after-industry-backlash/5234530",
+    "game_effect_idea": "Europe expansion card becomes cheaper for 2026: healthcare, hiring and education products can sell into the EU with lower compliance cost for now."
+  },
+  {
+    "id": "news-2026-05-cerebras-ipo",
+    "date": "2026-05-13",
+    "headline": "AI chipmaker Cerebras prices an upsized IPO above its range",
+    "summary": "Cerebras priced at $185 a share, above an upwardly revised $150-$160 range, raising about $5.55 billion. Shares closed at $311.07 on their first day.",
+    "companies": [
+      "Cerebras"
+    ],
+    "people": [],
+    "category": "ipo",
+    "source_name": "Renaissance Capital",
+    "source_url": "https://www.renaissancecapital.com/IPO-Center/News/119031/ai-chipmaker-cerebras-systems-prices-upsized-ipo-at-185-above-the-upwardly",
+    "second_source_url": "https://techcrunch.com/2026/05/14/cerebras-raises-5-5b-kicking-off-2026s-ipo-season-with-a-bang",
+    "game_effect_idea": "IPO window opens: for 8 weeks, players with $100M+ revenue can attempt an IPO with a higher first-day pop chance; later events can reverse the gains."
+  },
+  {
+    "id": "news-2026-05-gemini-3-5",
+    "date": "2026-05-19",
+    "headline": "Google introduces the Gemini 3.5 model family at I/O, starting with Flash",
+    "summary": "Google released Gemini 3.5 Flash at its I/O conference and announced Gemini Omni, saying the Gemini app has passed 900 million monthly users.",
+    "companies": [
+      "Google"
+    ],
+    "people": [],
+    "category": "model_launch",
+    "source_name": "Google (company blog)",
+    "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection/",
+    "second_source_url": "https://www.androidauthority.com/google-gemini-3-5-flash-3668559/",
+    "game_effect_idea": "Cheaper fast model arrives: inference cost per user falls 15% for players who spend a week migrating; consumer assistant products face a stronger free rival."
+  },
+  {
+    "id": "news-2026-06-openai-confidential-ipo-filing",
+    "date": "2026-06-08",
+    "headline": "OpenAI confidentially files for an IPO, following Anthropic",
+    "summary": "OpenAI said it had confidentially submitted a draft registration statement to the SEC, about a week after Anthropic did, without committing to a listing date.",
+    "companies": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "people": [],
+    "category": "ipo",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/06/08/following-anthropic-openai-files-confidentially-for-ipo/",
+    "second_source_url": "https://www.cbsnews.com/news/openai-files-confidential-initial-public-offering/",
+    "game_effect_idea": "Teaches IPO steps: a confidential filing is a visible early milestone; in-game it starts a 3-6 month countdown during which bad news can still cancel the listing."
+  },
+  {
+    "id": "news-2026-06-spacex-ipo",
+    "date": "2026-06-11",
+    "headline": "SpaceX prices a record $75 billion IPO",
+    "summary": "SpaceX priced its Nasdaq IPO at $135 a share, raising about $75 billion at a valuation of roughly $1.77-1.78 trillion. Shares rose 19% on the first day.",
+    "companies": [
+      "SpaceX",
+      "xAI"
+    ],
+    "people": [],
+    "category": "ipo",
+    "source_name": "NPR",
+    "source_url": "https://www.npr.org/2026/06/11/nx-s1-5853199/spacex-is-poised-for-blastoff-with-an-ipo-likely-to-break-records",
+    "second_source_url": "https://www.renaissancecapital.com/IPO-Center/News/119775/SpaceX-prices-record-setting-$75-billion-IPO-at-$135-as-expected",
+    "game_effect_idea": "Public-market appetite for AI peaks: late-stage valuations in the game rise 15% for a quarter, then an 'IPO hangover' check can pull them back."
+  },
+  {
+    "id": "news-2026-06-spacex-cursor",
+    "date": "2026-06-16",
+    "headline": "SpaceX agrees to buy AI coding tool maker Cursor for $60 billion in stock",
+    "summary": "SpaceX signed an all-stock deal to acquire Anysphere, maker of Cursor, for $60 billion, the largest acquisition of a venture-backed startup reported by Crunchbase.",
+    "companies": [
+      "SpaceX",
+      "Anysphere",
+      "Cursor"
+    ],
+    "people": [],
+    "category": "acquisition",
+    "source_name": "Crunchbase News",
+    "source_url": "https://news.crunchbase.com/ma/spcx-acquires-ai-coding-cursor-largest-startup-ma-deal-2026/",
+    "second_source_url": "https://builtin.com/articles/spacex-acquires-cursor-60b-20260616",
+    "game_effect_idea": "Developer-tools exits heat up: buyers appear for coding tools with fast revenue growth; acquisition offers in this space come in at higher revenue multiples."
+  },
+  {
+    "id": "news-2026-08-stripe-openrouter",
+    "date": "2026-08-19",
+    "headline": "Stripe agrees to acquire AI model router OpenRouter",
+    "summary": "Stripe agreed to buy OpenRouter, which routes requests across hundreds of AI models. Terms were not disclosed; Bloomberg reported a value above $7 billion.",
+    "companies": [
+      "Stripe",
+      "OpenRouter"
+    ],
+    "people": [],
+    "category": "acquisition",
+    "source_name": "Stripe (company newsroom)",
+    "source_url": "https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter",
+    "second_source_url": "https://fortune.com/2026/08/16/stripe-7-billion-deal-ai-firm-openrouter-acquisition/",
+    "game_effect_idea": "Infrastructure buyers are shopping: a 'strategic acquirer' NPC from payments appears for players in developer tools or AI infrastructure."
+  },
+  {
+    "id": "news-2026-08-nvidia-server-price-rise",
+    "date": "2026-08-22",
+    "headline": "Nvidia tells customers AI server prices will rise more than 15% as memory costs climb",
+    "summary": "Bloomberg reported that prices of servers with Nvidia AI chips will rise by more than 15% in many cases for systems shipping in early 2027, driven by memory costs.",
+    "companies": [
+      "Nvidia",
+      "Microsoft",
+      "Google",
+      "Oracle"
+    ],
+    "people": [],
+    "category": "gpu_supply",
+    "source_name": "Fortune (Bloomberg report)",
+    "source_url": "https://fortune.com/2026/08/22/nvidia-customers-ai-related-price-hikes-15-percent-vera-rubin-grace-blackwell-chips/",
+    "second_source_url": "https://www.scmp.com/tech/big-tech/article/3364945/nvidia-customers-notified-ai-related-price-rises-above-15",
+    "game_effect_idea": "GPU cost shock: compute line in the budget rises 15-20% for 8 weeks; players with reserved capacity contracts are protected, spot users are not."
+  },
+  {
+    "id": "news-2026-09-nvidia-hugging-face",
+    "date": "2026-09-03",
+    "headline": "Nvidia agrees to acquire Hugging Face for about $12.9 billion",
+    "summary": "Nvidia agreed to buy the open-model platform Hugging Face for about $11.9 billion plus up to $1 billion in retention equity, subject to regulatory approval.",
+    "companies": [
+      "Nvidia",
+      "Hugging Face"
+    ],
+    "people": [],
+    "category": "acquisition",
+    "source_name": "Nvidia (company blog)",
+    "source_url": "https://blogs.nvidia.com/blog/2026/09/03/nvidia-to-acquire-hugging-face/",
+    "second_source_url": "https://www.semafor.com/article/09/03/2026/nvidia-to-buy-hugging-face-for-nearly-13-billion",
+    "game_effect_idea": "Retention packages matter: acquisition offers include a 'stay bonus' that only pays if the founder works 2-3 more in-game years for the buyer."
+  },
+  {
+    "id": "news-2026-09-harvey-550m",
+    "date": "2026-09-09",
+    "headline": "Legal AI company Harvey raises $550 million at a $15.5 billion valuation",
+    "summary": "Harvey raised $550 million at a $15.5 billion valuation, up from $11 billion in its March 2026 round, as law firms and corporate legal teams adopt AI tools.",
+    "companies": [
+      "Harvey"
+    ],
+    "people": [],
+    "category": "funding",
+    "source_name": "Harvey (company blog)",
+    "source_url": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence",
+    "second_source_url": "https://siliconangle.com/2026/09/09/harvey-raises-another-550m-to-develop-ai-tools-for-legal-teams/",
+    "game_effect_idea": "Legal problem space gets a well-funded leader: higher competition score for new legal-AI players, but buyers are now educated and sales cycles shorten slightly."
+  },
+  {
+    "id": "news-2026-09-claude-opus-5-5",
+    "date": "2026-09-22",
+    "headline": "Anthropic releases Claude Opus 5.5 at lower token prices",
+    "summary": "Anthropic launched Claude Opus 5.5 at $4 per million input and $20 per million output tokens, about 20% below Opus 5, saying it costs about 40% less to run.",
+    "companies": [
+      "Anthropic"
+    ],
+    "people": [],
+    "category": "model_launch",
+    "source_name": "BNN Bloomberg (Reuters)",
+    "source_url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/09/22/anthropic-unveils-claude-opus-55/",
+    "second_source_url": "https://www.digitaltrends.com/computing/anthropic-launches-claude-opus-5-5-with-fable-5-1-level-performance-at-a-40-lower-price/",
+    "game_effect_idea": "Price-cut event: gross margin of AI products rises 3-5 points for players who switch; pricing power also falls as rivals pass savings to customers."
+  },
+  {
+    "id": "news-2026-11-anthropic-ipo",
+    "date": "2026-11-19",
+    "headline": "Anthropic lists on Nasdaq in the largest IPO on record",
+    "summary": "Anthropic priced at $83 a share, above its $70-$78 range, valuing it around $1.5 trillion. Shares opened at $111.50 and closed 17% higher at $97.17.",
+    "companies": [
+      "Anthropic"
+    ],
+    "people": [],
+    "category": "ipo",
+    "source_name": "NPR (via KUOW)",
+    "source_url": "https://www.kuow.org/npr-news/2026-11-19/ai-giant-anthropic-raises-more-than-100-billion-in-record-setting-ipo",
+    "second_source_url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time",
+    "game_effect_idea": "IPO chart mechanic: open far above offer, then drift; share price swings 15-30% in the first weeks and a lock-up expiry event follows about a month later."
+  },
+  {
+    "id": "news-2026-12-challenger-november-cuts",
+    "date": "2026-12-03",
+    "headline": "US employers attribute about 21,000 November job cuts to AI",
+    "summary": "Challenger, Gray & Christmas counted 75,321 announced US job cuts in November 2026, with AI cited for 20,992, about 28%. AI-cited cuts total 142,393 this year.",
+    "companies": [
+      "Challenger, Gray & Christmas"
+    ],
+    "people": [],
+    "category": "layoffs",
+    "source_name": "CFO Dive",
+    "source_url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+    "second_source_url": "https://news.bgov.com/daily-labor-report/us-companies-announce-most-november-job-cuts-in-four-years",
+    "game_effect_idea": "Public backlash meter: consumer products marketed as 'replacing workers' get a reputation hit; automation-for-enterprise products sell faster."
+  },
+  {
+    "id": "news-2026-12-cognition-78b",
+    "date": "2026-12-03",
+    "headline": "AI coding company Cognition raises over $3 billion at a $78 billion valuation",
+    "summary": "Cognition said it raised more than $3 billion at a $78 billion valuation, with run-rate revenue rising from nearly $900 million to over $1.4 billion since September.",
+    "companies": [
+      "Cognition",
+      "Founders Fund",
+      "General Catalyst",
+      "Lightspeed",
+      "Khosla Ventures"
+    ],
+    "people": [],
+    "category": "funding",
+    "source_name": "Cognition (company blog)",
+    "source_url": "https://cognition.com/blog/cognition-at-78b",
+    "second_source_url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329",
+    "game_effect_idea": "Developer-tools competition intensifies: well-funded rivals can outspend on marketing; small players must win a niche or get acquired."
+  },
+  {
+    "id": "news-2026-12-baseten-series-g",
+    "date": "2026-12-03",
+    "headline": "AI inference platform Baseten raises $3 billion in a Series G",
+    "summary": "Baseten raised $3 billion across two tranches valued at $26 billion and $30 billion, co-led by Sands Capital and Altimeter Capital.",
+    "companies": [
+      "Baseten",
+      "Sands Capital",
+      "Altimeter Capital"
+    ],
+    "people": [],
+    "category": "funding",
+    "source_name": "Baseten (company blog)",
+    "source_url": "https://www.baseten.co/blog/announcing-our-series-g/",
+    "second_source_url": "https://www.generalatlantic.com/media-article/baseten-raises-3-billion-to-help-companies-build-durable-intelligence/",
+    "game_effect_idea": "Inference becomes a utility: hosted inference options in the game get 10% cheaper and more reliable, lowering the advantage of running your own GPUs."
+  },
+  {
+    "id": "news-2026-12-exa-series-d",
+    "date": "2026-12-09",
+    "headline": "AI search engine for agents Exa raises $500 million at a $7 billion valuation",
+    "summary": "Exa raised a $500 million Series D led by Menlo Ventures at a $7 billion valuation, about seven months after its previous round.",
+    "companies": [
+      "Exa",
+      "Menlo Ventures"
+    ],
+    "people": [],
+    "category": "funding",
+    "source_name": "Dealroom",
+    "source_url": "https://dealroom.co/news/180330-exa-raises-500m-series-d-at-7b-for-its-ai-agent-search-engine/",
+    "second_source_url": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/",
+    "game_effect_idea": "Hot-sector bonus: startups selling to AI agents (APIs, search, payments) get faster fundraising rolls and higher valuations for 6 weeks."
+  }
+]

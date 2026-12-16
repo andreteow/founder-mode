@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Founder Mode</title>
+<meta name="claude:search" content="Launch page for a mobile-first startup management game in which you play the founder of an AI company, from kitchen table to IPO. It has a playable demo in a phone frame, an illustrated example run ending in a share-price chart, a hands-on weekly planner and a sale-price calculator. Dark violet design with an illustrated cast; a startup comedy with the depth of a football management sim.">
+<meta name="description" content="Start an AI company at your kitchen table and steer it to a sale, an IPO or a cardboard box. A startup comedy played straight, with the depth of a football management sim, on your phone.">
+<meta name="theme-color" content="#110b1d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Onest:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;
+--bg:#110b1d;--bg2:#181026;--sf:#21173a;--sf2:#2a1e48;--line:#3b2e5c;
+--ink:#f5f0fd;--mut:#c2b7de;--dim:#9a8fba;
+--vio:#b49bff;--vbtn:#6c3ee6;--vbtn2:#7c52f0;
+--teal:#45dcc6;--coral:#ff8a7a;--amber:#ffc867;
+--disp:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+--body:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+--g:max(5vw,16px);--max:1240px}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+@media(min-width:900px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--vio);text-underline-offset:3px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--disp);font-stretch:125%;font-weight:800;line-height:1.05;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6.2vw,76px)}
+h2{font-size:clamp(30px,4.4vw,52px)}
+h3{font-size:clamp(20px,2vw,24px);font-weight:750;line-height:1.15}
+p{margin:0}
+.num,.hud b,.fig b{font-family:var(--disp);font-stretch:75%;font-variant-numeric:tabular-nums;font-weight:700}
+.wrap{max-width:var(--max);margin-inline:auto}
+.scroll{overflow-x:auto}
+.hero picture{display:block;height:100%}
+.band{padding:clamp(56px,8vw,112px) var(--g)}
+.alt{background:var(--bg2)}
+.lede{font-size:clamp(18px,1.6vw,20px);color:var(--mut);max-width:62ch;margin-top:18px}
+.head{max-width:780px;margin-bottom:clamp(32px,5vw,56px)}
+.note{font-size:14px;color:var(--dim);margin-top:10px}
+.sample{display:inline-block;font-size:14px;color:var(--amber);border:1px solid #6b5520;border-radius:999px;padding:3px 12px;margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:14px;background:var(--vbtn);color:#fff;font:700 18px/1.1 var(--body);text-decoration:none;border:0;cursor:pointer;box-shadow:0 1px 0 #ffffff30 inset,0 10px 30px -10px #6c3ee6aa}
+.btn:hover{background:var(--vbtn2);color:#fff}
+.btn.ghost{background:transparent;border:1.5px solid var(--line);box-shadow:none;color:var(--ink)}
+.btn.ghost:hover{border-color:var(--vio)}
+.btn svg{width:18px;height:18px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--sf);color:var(--ink);font:600 16px var(--body);cursor:pointer}
+.chip:hover{border-color:var(--vio)}
+.chip[aria-pressed=true]{background:var(--vbtn);border-color:var(--vbtn);color:#fff}
+.up{color:var(--teal)}.dn{color:var(--coral)}.warn{color:var(--amber)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;z-index:50}
+.skip:focus{left:8px}
+
+/* header */
+.top{display:flex;align-items:center;gap:20px;padding:10px var(--g);background:#110b1dee;border-bottom:1px solid #2a2045;position:relative;z-index:20}
+@media(min-width:900px){.top{position:sticky;top:0;backdrop-filter:blur(8px)}}
+.mark{display:inline-flex;align-items:center;min-height:44px;font-family:var(--disp);font-stretch:125%;font-weight:900;font-size:20px;color:var(--ink);text-decoration:none;white-space:nowrap;letter-spacing:-.02em}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;color:var(--mut);text-decoration:none;font-size:16px;padding:12px 10px;border-radius:8px}
+.nav a:hover{color:var(--ink);background:var(--sf)}
+.top .btn{min-height:44px;padding:8px 18px;font-size:16px;flex:none;gap:0}
+@media(max-width:400px){.top .btn .xs{display:none}.mark{font-size:18px}}
+@media(max-width:899px){.nav{display:none}.top{justify-content:space-between}}
+
+/* hero */
+.hero{position:relative;background:#100c33;overflow:hidden}
+.hero picture img{width:100%;height:100%;object-fit:cover}
+.hero-txt{position:relative;padding:28px var(--g) 44px}
+.hero-txt .lede{color:#d9d0f0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.small{font-size:15px;color:var(--mut);margin-top:16px}
+.toasts{position:absolute;display:grid;gap:10px}
+.toast{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:start;background:#140d26e8;border:1px solid #4a3a78;border-radius:16px;padding:10px 14px 10px 10px;box-shadow:0 16px 40px -16px #000;max-width:330px}
+.toast img{width:44px;height:44px;border-radius:50%;object-fit:cover;background:#2a1e48}
+.toast b{display:block;font-size:14px;color:var(--vio)}
+.toast span{font-size:15px;line-height:1.35;display:block}
+@media(max-width:899px){
+ .hero-art{position:relative;aspect-ratio:16/11;max-height:56vh;width:100%}
+ .hero-art img{object-position:72% 30%}
+ .hero-art::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(#100c3300,#100c33)}
+ .toasts{right:12px;bottom:-30px;left:12px;justify-items:end;z-index:2}
+ .toast{max-width:min(290px,84vw)}
+ .hero-txt{padding-top:48px}
+ .toast:nth-child(2){display:none}
+}
+@media(min-width:900px){
+ .hero{min-height:min(88vh,760px);display:flex;align-items:center}
+ .hero-art{position:absolute;top:0;bottom:0;right:0;left:22%}
+ .hero-art img{object-position:85% 35%}
+ .hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#100c33 0%,#100c33cc 12%,#100c3300 34%)}
+ .hero-txt{max-width:calc(var(--max) + 2*var(--g));width:100%;margin-inline:auto;padding-block:80px}
+ .hero-txt>*{max-width:480px}
+ .hero-txt h1{max-width:640px}
+ .toasts{right:var(--g);bottom:40px}
+}
+@media (prefers-reduced-motion:no-preference){
+ .toast{animation:pop .6s cubic-bezier(.2,.9,.3,1.2) both}
+ .toast:nth-child(1){animation-delay:.7s}.toast:nth-child(2){animation-delay:1.6s}
+ @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}}
+}
+
+/* play */
+.play{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.play{grid-template-columns:minmax(0,1fr) 400px}}
+.facts{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.facts li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline;font-size:18px}
+.facts b{font-family:var(--disp);font-stretch:75%;font-size:28px;color:var(--teal);min-width:3.4ch}
+.phone{position:relative;margin-inline:auto;width:min(380px,100%);aspect-ratio:9/18.5;max-height:calc(100vh - 120px);min-height:560px;border-radius:44px;background:#06030d;padding:12px;box-shadow:0 0 0 2px #3b2e5c,0 40px 80px -30px #000,0 0 120px -40px #6c3ee6}
+.screen{position:relative;width:100%;height:100%;border-radius:32px;overflow:hidden;background:#110b1d}
+.screen iframe{width:100%;height:100%;border:0;display:block;background:#110b1d}
+.poster{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;gap:14px;text-align:center}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.poster::before{content:"";position:absolute;inset:0;background:linear-gradient(#110b1d00 30%,#110b1df5 72%);z-index:1}
+.poster>*:not(img){position:relative;z-index:2}
+.poster p{color:var(--mut);font-size:15px}
+.mob-only{display:none}
+@media(max-width:899px){.desk-only{display:none}.mob-only{display:block}}
+
+/* run */
+.run-intro{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:24px}
+.who{display:flex;align-items:center;gap:14px}
+.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--vio)}
+.season{position:relative;margin:56px calc(-1*var(--g)) 0;padding:28px var(--g);min-height:170px;display:flex;align-items:flex-end;overflow:hidden}
+.season img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.season::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#110b1df0 0%,#110b1db0 50%,#110b1d40)}
+.season div{position:relative;z-index:1;max-width:var(--max);margin-inline:auto;width:100%}
+.season h3{font-size:clamp(24px,3vw,34px)}
+.season p{color:var(--mut);margin-top:6px}
+.beats{list-style:none;margin:0 auto;padding:0;max-width:var(--max);position:relative}
+.beat{display:grid;gap:20px 40px;padding:40px 0 0;position:relative}
+@media(min-width:800px){
+ .beat{grid-template-columns:minmax(0,1fr) minmax(0,.72fr);align-items:center}
+ .beat:nth-child(even) .bart{order:-1}
+ .beat:nth-child(even){grid-template-columns:minmax(0,.72fr) minmax(0,1fr)}
+}
+.bart{border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:var(--sf)}
+.bart img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+@media(min-width:800px){.bart{aspect-ratio:5/4}}
+.wk{font-size:15px;color:var(--dim)}
+.wl{margin-top:10px;display:grid;gap:0}
+.w,.b{padding:16px 18px;border-radius:16px;font-size:18px}
+.w{background:#123a3a;border:1px solid #1f5a55}
+.b{background:#3a1a24;border:1px solid #6a2b3a}
+.w strong,.b strong{display:block;font-family:var(--disp);font-stretch:100%;font-weight:800;font-size:15px;margin-bottom:2px}
+.w strong{color:var(--teal)}.b strong{color:var(--coral)}
+.so{display:flex;align-items:center;gap:10px;padding:8px 0 8px 22px;color:var(--dim);font-size:15px}
+.so::before{content:"";width:2px;height:24px;background:var(--line)}
+.stats{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:15px;color:var(--mut)}
+.stats b{font-family:var(--disp);font-stretch:75%;color:var(--ink);font-size:17px}
+
+/* IPO chart */
+.ipo{margin-top:56px;display:grid;gap:32px}
+@media(min-width:900px){.ipo{grid-template-columns:minmax(0,1fr) 300px;align-items:start}}
+.chartbox{background:#0c0716;border:1px solid var(--line);border-radius:20px;padding:20px 18px 14px}
+.chartbox h3{font-size:22px}
+#px{width:100%;height:300px;display:block;margin-top:12px}
+@media(max-width:600px){#px{height:224px}}
+#px .ln{fill:none;stroke:var(--teal);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+#px.go .ln{animation:draw 7s linear forwards}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+#px text{font:600 13px var(--body);fill:var(--mut)}
+#px .lab{fill:var(--ink);font-weight:700}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.fig{border-top:2px solid var(--line);padding-top:10px}
+.fig span{display:block;font-size:14px;color:var(--mut)}
+.fig b{font-size:clamp(22px,3vw,30px);display:block}
+.fig i{font-style:normal;font-size:14px;color:var(--dim)}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:20px;padding:22px}
+.score{position:relative;overflow:hidden}
+.score img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%;width:100%;margin-bottom:16px}
+.score dl{margin:0;display:grid;gap:10px}
+.score dt{font-size:14px;color:var(--mut)}
+.score dd{margin:0;font-weight:700}
+.score .big{font-family:var(--disp);font-stretch:75%;font-size:40px;line-height:1;color:var(--teal)}
+.epi{font-style:italic;color:var(--ink);border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.replay{margin-top:8px;background:none;border:0;color:var(--vio);font:600 16px var(--body);min-height:44px;cursor:pointer;padding:0}
+
+/* screenshot slots */
+.shot{margin:0;justify-self:center;width:min(300px,100%)}
+.shot img{width:100%;height:auto;border-radius:28px;border:8px solid #06030d;box-shadow:0 0 0 1.5px var(--line),0 30px 60px -30px #000}
+.shot figcaption{font-size:14px;color:var(--dim);text-align:center;margin-top:10px}
+.shot[hidden]{display:none}
+.split{display:grid;gap:40px}
+@media(min-width:960px){.split:has(> .shot:not([hidden])){grid-template-columns:minmax(0,1fr) 300px;align-items:start}.split:has(> .shot:not([hidden])) .offers{grid-template-columns:minmax(0,1fr)}}
+
+/* week planner */
+.planner{display:grid;gap:28px}
+@media(min-width:960px){.planner{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start}}
+.hud{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px 18px;background:#0c0716;border:1px solid var(--line);border-radius:16px}
+.hud div{display:flex;flex-direction:column;font-size:13px;color:var(--mut)}
+.hud b{font-size:22px;color:var(--ink);line-height:1.15}
+.badge{align-self:center;font:700 14px var(--body);padding:6px 12px;border-radius:999px;border:1.5px solid currentColor}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:22px 0 8px}
+.day{min-height:88px;border-radius:14px;border:1.5px dashed var(--line);background:transparent;color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:10px;cursor:pointer;font:600 15px/1.2 var(--body);text-align:left}
+.day small{font-size:13px;color:var(--dim);font-weight:400}
+.day.f{border-style:solid;background:var(--sf2);border-color:#5a4590}
+.day .pc{font-family:var(--disp);font-stretch:75%;font-size:14px;color:var(--teal)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.go-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;align-items:center}
+.res{min-height:200px}
+.res h3{font-size:20px}
+.res ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:2px}
+.res li{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid #2e2348;font-size:16px}
+.res li b{font-family:var(--disp);font-stretch:75%;font-size:19px;text-align:right}
+.res li span{color:var(--mut)}
+.res li span em{font-style:normal;color:var(--ink)}
+.quote{display:grid;grid-template-columns:52px 1fr;gap:12px;margin-top:18px;align-items:start}
+.quote img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.quote p{background:var(--sf2);border-radius:4px 16px 16px 16px;padding:12px 14px;font-size:16px}
+.quote p b{display:block;font-size:14px;color:var(--vio)}
+.empty{color:var(--dim);margin-top:12px}
+@media(max-width:480px){.days{gap:5px}.day{min-height:78px;padding:8px 6px;font-size:14px}.res li{grid-template-columns:78px 1fr}}
+
+/* cast inbox */
+.inbox{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.msg{display:grid;grid-template-columns:76px minmax(0,1fr);gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.msg>img{width:76px;height:76px;border-radius:50%;object-fit:cover;background:var(--sf)}
+.msg h3{font-size:19px}
+.msg h3 span{font-family:var(--body);font-weight:400;font-size:15px;color:var(--dim);letter-spacing:0}
+.msg .say{margin-top:6px;font-size:18px}
+.msg dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:10px 0 0;font-size:15px;color:var(--mut)}
+.msg dt{color:var(--dim)}
+.msg dd{margin:0}
+@media(max-width:600px){.msg dl{grid-template-columns:1fr;gap:0}.msg dd{margin-bottom:6px;color:var(--ink)}}
+@media(min-width:760px){.msg{grid-template-columns:96px minmax(0,1fr)}.msg>img{width:96px;height:96px}}
+@media(min-width:1100px){.inbox{columns:2;column-gap:48px;border-top:0}.msg{break-inside:avoid;border-top:1px solid var(--line);border-bottom:0}}
+.memory{margin-top:32px;font-size:18px;max-width:60ch}
+.memory b{color:var(--teal)}
+
+/* founders */
+.fl{list-style:none;padding:0;margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.fr{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px 16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
+.fr>img{width:64px;height:64px;border-radius:14px;object-fit:cover;grid-row:span 2}
+.fr h3{font-size:18px}
+.fr p{font-size:15px;color:var(--mut)}
+.fr p b{color:var(--ink)}
+.attrs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;grid-column:1/-1}
+.attrs span{display:flex;flex-direction:column;align-items:center;font-size:13px;color:var(--dim);padding:6px 2px;border-radius:8px;background:#ffffff08}
+.attrs b{font-family:var(--disp);font-stretch:75%;font-size:20px;line-height:1.2}
+.a1 b{color:var(--coral)}.a2 b{color:var(--mut)}.a3 b{color:var(--ink)}.a4 b{color:var(--teal)}
+@media(max-width:420px){.attrs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:900px) and (max-width:1099px){.fr{grid-template-columns:72px minmax(0,1fr) minmax(0,340px)}.fr>img{width:72px;height:72px;grid-row:auto}.attrs{grid-column:auto}}
+.cols{display:grid;gap:56px}
+@media(min-width:1100px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.spaces{width:100%;border-collapse:collapse;font-size:15px}
+.spaces th{font:600 13px var(--body);color:var(--dim);text-align:left;padding:0 6px 10px;vertical-align:bottom}
+.spaces td{padding:12px 6px;border-top:1px solid var(--line);vertical-align:top}
+.spaces td:first-child{font-weight:700;color:var(--ink);font-size:16px}
+.spaces .inc{display:block;font-weight:400;font-size:14px;color:var(--dim);margin-top:2px}
+.spaces .wn{display:block;font-weight:400;font-size:14px;color:var(--amber);margin-top:2px}
+.pips{display:inline-flex;gap:3px;vertical-align:middle}
+.pips i{width:8px;height:14px;border-radius:2px;background:#3b2e5c}
+.pips i.on{background:var(--vio)}
+@media(max-width:600px){.spaces thead{display:none}.spaces tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 8px;padding:14px 0;border-top:1px solid var(--line)}.spaces td{border:0;padding:0}.spaces td:first-child{grid-column:1/-1;margin-bottom:6px}.spaces td[data-l]::before{content:attr(data-l);display:block;font-size:13px;color:var(--dim)}}
+
+/* depth */
+.depth{display:grid;gap:clamp(56px,7vw,88px)}
+.sub{display:grid;gap:28px}
+@media(min-width:960px){.sub{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}}
+.sub h3{font-size:clamp(24px,2.6vw,32px)}
+.sub>div>p{color:var(--mut);margin-top:12px;max-width:52ch}
+.scout{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.scout li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:12px 14px;background:var(--sf);border-radius:14px}
+.scout img{width:56px;height:56px;border-radius:50%;object-fit:cover;grid-row:span 2}
+.scout b{font-size:16px}
+.scout .rg{font-family:var(--disp);font-stretch:75%;font-size:18px;color:var(--teal);white-space:nowrap;text-align:right}
+.scout p{grid-column:2/-1;font-size:15px;color:var(--mut)}
+.lt{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}
+.lt th{font:600 13px var(--body);color:var(--dim);text-align:left;padding:0 8px 8px}
+.lt td{padding:9px 8px;border-top:1px solid #2e2348}
+.lt td:nth-child(n+3),.lt th:nth-child(n+3){text-align:right}
+.lt td:first-child{color:var(--dim);width:2.5em}
+.lt .me td{background:#2c1e55;color:var(--ink);font-weight:700}
+.lt .me td:first-child{border-radius:10px 0 0 10px;color:var(--ink)}.lt .me td:last-child{border-radius:0 10px 10px 0}
+.lt .rv td{background:#3a1a24}
+.lt .rv td:first-child{border-radius:10px 0 0 10px}.lt .rv td:last-child{border-radius:0 10px 10px 0}
+.tag{font-weight:400;font-size:13px;color:var(--mut);margin-left:6px;white-space:nowrap}
+.offers{display:grid;gap:14px}
+@media(min-width:620px){.offers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.offer{border-radius:20px;padding:20px;border:1px solid var(--line);background:var(--sf)}
+.offer header{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.offer header img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.offer h4{margin:0;font:800 18px var(--disp);font-stretch:110%}
+.offer header p{font-size:14px;color:var(--mut)}
+.offer dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:8px 12px;font-size:16px}
+.offer dt{color:var(--mut)}
+.offer dd{margin:0;text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.offer.sh{border-color:#6a2b3a;background:#26132a}
+.calc{background:#0c0716;border:1px solid var(--line);border-radius:20px;padding:22px}
+.calc label{font-weight:700;display:block}
+.price-out{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:clamp(40px,6vw,60px);line-height:1;margin:6px 0 10px}
+input[type=range]{width:100%;height:44px;accent-color:var(--vbtn2);margin:0}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.presets .chip{min-height:40px;font-size:15px;padding:6px 12px}
+.prefs{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.prefs span{font-size:15px;color:var(--mut);margin-right:4px}
+.wf{display:flex;height:44px;border-radius:12px;overflow:hidden;background:#2a2045}
+.wf div{height:100%;transition:width .35s ease}
+.wf .i{background:var(--coral)}.wf .y{background:var(--teal)}.wf .o{background:#8d7ad6}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.legend div{font-size:14px;color:var(--mut);padding-left:12px;border-left:4px solid}
+.legend b{display:block;font-family:var(--disp);font-stretch:75%;font-size:24px;color:var(--ink)}
+.legend .li{border-color:var(--coral)}.legend .ly{border-color:var(--teal)}.legend .lo{border-color:#8d7ad6}
+.why{margin-top:16px;font-size:17px;min-height:3.2em}
+.real{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
+
+/* news */
+.feed{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.item{display:grid;gap:0;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+@media(min-width:860px){.item{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.item>div{padding:20px 22px}
+.rh{background:#f4f1ea;color:#1b1626}
+.rh a{color:#3a20a0}
+.rh h3{font-family:var(--body);font-stretch:100%;font-weight:700;font-size:20px;line-height:1.3;letter-spacing:0;margin:8px 0 6px}
+.rh p{font-size:15px;color:#4a4458}
+.ig{background:var(--sf)}
+.ig p{margin-top:8px;font-size:17px}
+.bdg{display:inline-flex;align-items:center;gap:8px;font:700 13px var(--body);padding:4px 10px;border-radius:999px}
+.bdg.r{background:#1b1626;color:#fff}
+.bdg.g{background:var(--vbtn);color:#fff}
+.bdg.m{background:#3a2d17;color:var(--amber);border:1px solid #6b5520}
+.rules{margin-top:40px;display:grid;gap:18px}
+@media(min-width:860px){.rules{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rules p{font-size:17px;border-left:3px solid var(--vio);padding-left:16px}
+.rules p b{display:block;font-family:var(--disp);font-stretch:110%;font-size:18px;margin-bottom:4px}
+.imagined{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:16px 18px;border:1px dashed #6b5520;border-radius:16px}
+.imagined p{font-size:17px}
+
+/* pull */
+.pull{display:grid;gap:40px}
+@media(min-width:960px){.pull{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.loop{background:#0c0716;border:1px solid var(--line);border-radius:20px;padding:22px}
+.loop h3{font-size:16px;font-family:var(--body);font-stretch:100%;letter-spacing:0;color:var(--mut);font-weight:700;margin-top:16px}
+.loop h3:first-child{margin-top:0}
+.loop ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.loop li{padding:10px 14px;border-radius:12px;font-size:17px}
+.loop .done li{background:#123a3a}
+.loop .open li{background:#2a1e48}
+.goals{display:grid;gap:14px;margin-top:8px}
+.goal span{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mut)}
+.goal span b{color:var(--ink);font-weight:700;white-space:nowrap}
+.bar{height:10px;border-radius:6px;background:#2a2045;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--vio);border-radius:6px}
+.cbtn{margin-top:18px;width:100%;min-height:56px;border-radius:16px;background:var(--vbtn);color:#fff;font:800 19px var(--disp);font-stretch:110%;display:flex;align-items:center;justify-content:center}
+.fine{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.fine li{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:4px}
+.fine b{font-family:var(--disp);font-stretch:110%;font-size:20px}
+.fine span{color:var(--mut)}
+.own{margin-top:28px;padding:24px;border-radius:20px;background:var(--vbtn);color:#fff}
+.own b{display:block;font-family:var(--disp);font-stretch:125%;font-weight:900;font-size:clamp(24px,3vw,32px);line-height:1.1}
+.own p{margin-top:6px;color:#e9e1ff}
+
+/* learn */
+.lessons{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.lessons li{display:grid;gap:8px 40px;padding:22px 0;border-bottom:1px solid var(--line)}
+@media(min-width:860px){.lessons li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.lessons .g{font-size:18px}
+.lessons .g::before{content:"In the game";display:block;font-size:13px;font-weight:700;color:var(--vio);margin-bottom:4px}
+.lessons .l{font-size:17px;color:var(--mut)}
+.lessons .l::before{content:"In real life";display:block;font-size:13px;font-weight:700;color:var(--teal);margin-bottom:4px}
+.lessons .l a{display:inline-block;margin-top:6px;font-size:15px}
+
+/* build */
+.now{display:grid;gap:18px}
+@media(min-width:860px){.now{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.now>div{border-radius:20px;padding:26px}
+.now .t{background:var(--sf);border:1px solid var(--line)}
+.now .n{background:#123a3a;border:1px solid #1f5a55}
+.now h3{font-size:22px}
+.now ul{margin:14px 0 0;padding-left:20px;display:grid;gap:10px}
+.now li::marker{color:var(--teal)}
+.now .t li::marker{color:var(--vio)}
+
+/* end */
+.end{position:relative;overflow:hidden;text-align:center}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;margin:0 auto 40px}
+.trio figure{margin:0}
+.trio img{border-radius:16px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.trio figcaption{font-size:15px;color:var(--mut);margin-top:8px}
+.trio figure:nth-child(2){transform:translateY(-14px)}
+.end h2{max-width:16ch;margin-inline:auto}
+.end .lede{margin-inline:auto}
+.end .ctas{justify-content:center}
+footer{padding:40px var(--g);border-top:1px solid #2a2045;color:var(--dim);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer p{max-width:70ch}
+/* phone layouts: rails, pickers, compact tables */
+.fpick,.sprail,.offt,.ltb,.railnav,.ntabs,.rlb,.dtabs{display:none}
+@media(max-width:959px){
+.shot{width:min(100%,520px);justify-self:start;display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;margin-top:20px}
+.shot img{max-height:286px;object-fit:cover;object-position:top;border-width:5px;border-radius:18px}
+.shot figcaption{text-align:left;margin-top:0;font-size:15px;color:var(--mut)}
+.shot figcaption::after{content:" Tap the picture to see it full size.";color:var(--dim)}
+}
+@media(max-width:759px){
+#px,.replay{display:none}
+ .band{padding-block:44px}
+ .head{margin-bottom:22px}
+ .lede{margin-top:12px}
+ .rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);margin-inline:calc(-1*var(--g));padding:4px var(--g);scrollbar-width:none;overscroll-behavior-x:contain;position:relative;list-style:none}
+ .rail::-webkit-scrollbar{display:none}
+ .rail>*{flex:0 0 88%;scroll-snap-align:start}
+ .railnav{display:flex;align-items:center;gap:10px;margin-top:12px}
+ .railnav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--sf);color:var(--ink);font:700 18px var(--body);cursor:pointer;display:grid;place-items:center;padding:0}
+ .railnav button:disabled{opacity:.35;cursor:default}
+ .railnav span{font-size:14px;color:var(--dim);margin-left:4px}
+ .fine.rail,.lessons.rail{border-top:0;display:flex;gap:12px}
+ .fine.rail>li,.lessons.rail>li,.rules.rail>p{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:16px;align-self:start}
+ .rules.rail{margin-top:28px}
+ .season{min-height:88px;margin-top:28px;padding:14px var(--g)}
+ .beats{margin-top:16px;max-width:none}
+ .beats .beat{display:flex;flex-direction:column;gap:10px;padding:12px;background:var(--sf);border:1px solid var(--line);border-radius:20px}
+ .beats .bart{order:-1;aspect-ratio:2/1;border-radius:14px}
+ .beats .w,.beats .b{padding:12px 14px;font-size:17px}
+ .beats .so{padding:6px 0 6px 18px}
+ .beats .stats{margin-top:0}
+ .run-intro{gap:10px 20px;margin-top:16px}
+ .who img{width:48px;height:48px}
+ .score img{display:none}
+ .ipo{margin-top:32px;gap:16px}
+ .inbox{border-top:0}
+ .inbox .msg{grid-template-columns:52px minmax(0,1fr);gap:12px;padding:16px;background:var(--sf);border:1px solid var(--line);border-radius:20px}
+ .inbox .msg>img{width:52px;height:52px}
+ .memory{margin-top:20px}
+ .cols{gap:36px}
+ .fpick{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
+ .fpick button{width:52px;height:52px;padding:0;border-radius:50%;border:2.5px solid transparent;background:var(--sf);cursor:pointer;overflow:hidden}
+ .fpick button[aria-pressed=true]{border-color:var(--teal)}
+ .fpick img{width:100%;height:100%;object-fit:cover}
+ .fl{border-top:0;margin-top:12px!important}
+ .fl .fr{display:none;background:var(--sf);border:1px solid var(--line);border-radius:20px;padding:14px}
+ .fl .fr.on{display:grid}
+ .spaces{display:none}
+ .sprail{display:flex;margin-top:12px}
+ .sprail>li{flex-basis:66%;background:var(--sf);border:1px solid var(--line);border-radius:18px;padding:14px}
+ .sprail h4{margin:0;font:800 17px var(--disp);font-stretch:110%}
+ .sprail .inc{font-size:14px;color:var(--dim);margin:4px 0 10px}
+ .sprail dl{display:grid;grid-template-columns:auto auto;justify-content:start;align-items:center;gap:6px 12px;margin:0;font-size:14px;color:var(--mut)}
+ .sprail dd{margin:0}
+ .sprail .wn{font-size:14px;color:var(--amber);margin-top:10px}
+ .depth{gap:44px}
+ .sub{gap:18px}
+ .scout li{grid-template-columns:44px minmax(0,1fr) auto;padding:10px 12px}
+ .scout img{width:44px;height:44px}
+ .offers{display:none}
+ .offt{display:table;width:100%;border-collapse:collapse;font-size:15px}
+ .offt th{font:700 14px var(--body);text-align:right;padding:0 0 8px 8px;color:var(--ink);vertical-align:bottom}
+ .offt th:first-child{text-align:left;color:var(--dim);font-weight:600}
+ .offt td{padding:9px 0 9px 8px;border-top:1px solid var(--line);text-align:right;font-weight:700}
+ .offt td:first-child{text-align:left;font-weight:400;color:var(--mut);padding-left:0}
+ .lt:not(.all) tr.far{display:none}
+ .ltb{display:inline-flex;margin-top:12px}
+ .calc{padding:16px}
+ .item>div{padding:16px}
+ .rules{margin-top:24px;gap:14px}
+ .imagined{margin-top:16px}
+ .fine li{padding:12px 0}
+ .own{margin-top:18px;padding:20px}
+ .lessons li{padding:16px 0;gap:10px}
+ .lessons li:not(.open) .l{display:none}
+ .rlb{display:inline-flex;justify-self:start;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:none;color:var(--teal);font:700 15px var(--body);cursor:pointer}
+ .rlb::after{content:"+";font-size:18px;line-height:1}
+ .open .rlb::after{content:"\2212"}
+ .ntabs{display:flex;gap:8px;margin-bottom:14px}
+ .ntabs button{flex:1;min-height:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--sf);color:var(--mut);font:700 15px var(--body);cursor:pointer;padding:4px 6px}
+ .ntabs button[aria-pressed=true]{background:#f1ece2;color:#1a1424;border-color:#f1ece2}
+ .feed>li:not(.on){display:none}
+ .dtabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px;border-radius:16px;background:var(--sf);border:1px solid var(--line);margin-bottom:22px}
+ .dtabs button{min-height:44px;border:0;border-radius:12px;background:none;color:var(--mut);font:700 15px var(--body);cursor:pointer;padding:0 4px}
+ .dtabs button[aria-selected=true]{background:var(--vbtn);color:#fff}
+ .depth.tabbed>.sub:not(.on){display:none}
+ .res{min-height:0}
+ .prefs span{flex-basis:100%}
+ .band{padding-block:40px}
+ .now>div{padding:20px}
+ .trio{margin-bottom:28px}
+ .facts{margin-top:18px;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+ <a class="mark" href="#main">Founder Mode</a>
+ <nav class="nav" aria-label="Sections">
+  <a href="#play">Play</a><a href="#run">A run</a><a href="#week">Your week</a><a href="#cast">Cast</a><a href="#you">Founders</a><a href="#depth">Depth</a><a href="#news">Real news</a><a href="#next">What's next</a>
+ </nav>
+ <a class="btn play-link" href="play/index.html">Play<span class="xs">&nbsp;the demo</span></a>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="h-hero">
+ <div class="hero-art">
+  <picture><img src="art/hero.webp" width="1600" height="900" alt="A first-time founder holds a laptop, with her co-founder, an engineer and two investors behind her and the San Francisco skyline at dusk." fetchpriority="high"></picture>
+  <div class="toasts" aria-hidden="true">
+   <div class="toast"><img src="art/cofounder-cto.webp" alt=""><div><b>Hana, your CTO</b><span>Your launch post is on the front page. 4,000 sign-ups since lunch. Our inference spend just hit the monthly budget. It is 3pm.</span></div></div>
+   <div class="toast"><img src="art/investor-shark.webp" alt=""><div><b>Della Strand, Kilnworth Capital</b><span>Quick one. Can you send last week’s numbers? And this week’s? And, ideally, next week’s?</span></div></div>
+  </div>
+ </div>
+ <div class="hero-txt">
+  <h1 id="h-hero">Every win sends a bill.</h1>
+  <p class="lede">Start an AI company at your kitchen table and steer it to a sale, an IPO or a cardboard box. A startup comedy played completely straight, with the depth of a football management sim, on your phone.</p>
+  <div class="ctas">
+   <a class="btn play-link" href="play/index.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 3.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 5 3.5Z"/></svg>Play the demo</a>
+   <a class="btn ghost" href="#run">See a run, start to finish</a>
+  </div>
+  <p class="small">Free in your browser. No sign-up. A full run takes about 20 minutes.</p>
+ </div>
+</section>
+
+<!-- PLAY -->
+<section class="band alt" id="play" aria-labelledby="h-play">
+ <div class="wrap play">
+  <div>
+   <h2 id="h-play">Play a whole run before your coffee goes cold.</h2>
+   <p class="lede">The demo is the game in miniature. Pick a founder, choose what to build, plan your weeks and answer your inbox, then live with what happens all the way to an ending.</p>
+   <ul class="facts">
+    <li><b class="num">4</b><span>seasons, from kitchen table to the exit, with time skips in between</span></li>
+    <li><b class="num">6</b><span>founders to be, each with their own strengths and weak spots</span></li>
+    <li><b class="num">8</b><span>problem spaces to build in, from fashion to healthcare</span></li>
+   </ul>
+   <div class="ctas mob-only">
+    <a class="btn" href="play/index.html">Play full screen</a>
+   </div>
+   <p class="small desk-only">Prefer it bigger? <a href="play/index.html">Open the demo full screen</a>.</p>
+  </div>
+  <div class="phone desk-only">
+   <div class="screen" id="screen">
+    <div class="poster" id="poster">
+     <img src="art/office-1-apartment.webp" alt="" loading="lazy">
+     <h3>Week 1. A kitchen table.</h3>
+     <p>The demo loads only when you start it.</p>
+     <button class="btn" id="start-demo" type="button">Start the demo</button>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- RUN -->
+<section class="band" id="run" aria-labelledby="h-run">
+ <div class="wrap">
+  <div class="head">
+   <span class="sample">Example run. Written to show the rules; sample numbers. Yours will go differently.</span>
+   <h2 id="h-run">One founder, kitchen table to closing bell.</h2>
+   <p class="lede">Maya is a first-time founder with $125,000 from an accelerator and an idea: Regretly, a refund-decision agent for online shops. Watch what each good week costs her.</p>
+   <div class="run-intro">
+    <div class="who"><img src="art/founder-first-timer.webp" alt="Maya, a first-time founder with a messy bun and a hoodie, smiling over a laptop." loading="lazy"><div><b>Maya</b><br><span class="note">First-timer. Strong on vision and grit, weak on network.</span></div></div>
+    <div class="who"><img src="art/cofounder-cto.webp" alt="Hana Vos, her co-founder and CTO, black bob and turtleneck, looking deadpan." loading="lazy"><div><b>Hana Vos, her CTO</b><br><span class="note">Wants to build it properly. Will mention this.</span></div></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="season"><img src="art/office-1-apartment.webp" alt="" loading="lazy"><div><h3>Season 1: Kitchen Table</h3><p>Find anyone who cares.</p></div></div>
+ <ol class="beats rail" data-rail="Season 1 moments">
+  <li class="beat">
+   <div>
+    <p class="wk">Season 1, week 2</p>
+    <div class="wl">
+     <p class="w"><strong>Win</strong>Three days talking to users. Her fit, shown as a range until she knows better, narrows to 38–52.</p>
+     <p class="so">so, to make the accelerator's demo day</p>
+     <p class="b"><strong>Bill</strong>She builds with "Ship it dirty" switched on: 50% faster, and every build day adds technical debt.</p>
+    </div>
+    <p class="stats"><span>Cash <b>$118,400</b></span><span>Fit <b>38–52</b></span><span>Tech debt <b>41</b></span></p>
+   </div>
+   <div class="bart"><img src="art/event-cofounder-fight.webp" alt="Maya pleads with open hands while Hana, her CTO, stands with arms crossed across a cluttered kitchen table." loading="lazy"></div>
+  </li>
+  <li class="beat">
+   <div>
+    <p class="wk">Season 1, weeks 3 to 6</p>
+    <div class="wl">
+     <p class="w"><strong>Win</strong>The launch post hits the front page. 4,000 sign-ups since lunch. She keeps the doors open.</p>
+     <p class="so">so, three weeks later</p>
+     <p class="b"><strong>Bill</strong>The compute bill comes in at 31 times budget. She moves to a smaller model: cheaper, and customers notice on Thursday.</p>
+    </div>
+    <p class="stats"><span>ARR <b>$61,000</b></span><span>Product <b class="dn">−4</b></span><span>Runway <b class="warn">5 weeks</b></span></p>
+   </div>
+   <div class="bart"><img src="art/event-gpu-bill.webp" alt="The ML engineer holds up an invoice that unrolls out of the door while Maya covers her mouth in horror." loading="lazy"></div>
+  </li>
+ </ol>
+
+ <div class="season"><img src="art/office-2-coworking.webp" alt="" loading="lazy"><div><h3>Season 2: Seed</h3><p>Seven months in, with a small pre-seed round behind her. The win that sends a bill.</p></div></div>
+ <ol class="beats rail" data-rail="Season 2 moments">
+  <li class="beat">
+   <div>
+    <p class="wk">Season 2, week 1</p>
+    <div class="wl">
+     <p class="w"><strong>Win</strong>Two term sheets. She takes Della's $5.1M at a $26M valuation over Walt's $3.9M at $20M.</p>
+     <p class="so">so, in the small print</p>
+     <p class="b"><strong>Bill</strong>A 2x liquidation preference: in a sale, Della is paid twice her money before anyone else sees a dollar.</p>
+    </div>
+    <p class="stats"><span>Cash <b>$4.1M</b></span><span>She owns <b>37%</b></span><span>Board seats <b>1 of 3</b></span></p>
+   </div>
+   <div class="bart"><img src="art/event-boardroom.webp" alt="A tense board meeting: Maya sits between a predatory-smiling investor and a sympathetic one." loading="lazy"></div>
+  </li>
+  <li class="beat">
+   <div>
+    <p class="wk">Season 2, week 4</p>
+    <div class="wl">
+     <p class="w"><strong>Win</strong>Pellbrook Group will sign for $160,000 a year, her biggest contract yet.</p>
+     <p class="so">so, as a condition of signing</p>
+     <p class="b"><strong>Bill</strong>It has to run on their own servers, in a building with no internet. She signs and builds it. Hana goes quiet in stand-up.</p>
+    </div>
+    <p class="stats"><span>ARR <b>$520,000</b></span><span>Co-founder bond <b class="dn">22</b></span></p>
+   </div>
+   <div class="bart"><img src="art/enterprise-customer.webp" alt="Gordon Pike of Pellbrook Group, a bald older man with a white moustache, arms folded and unconvinced." loading="lazy"></div>
+  </li>
+ </ol>
+
+ <div class="season"><img src="art/office-3-loft.webp" alt="" loading="lazy"><div><h3>Season 3: Series A</h3><p>Fourteen months in. Grown-ups arrive, and the giant notices.</p></div></div>
+ <ol class="beats rail" data-rail="Season 3 moments">
+  <li class="beat">
+   <div>
+    <p class="wk">Season 3, week 2</p>
+    <div class="wl">
+     <p class="w"><strong>Win</strong>A $9M Series A closes on a Monday.</p>
+     <p class="so">so, ten minutes before the Pellbrook demo</p>
+     <p class="b"><strong>Bill</strong>The technical debt from season 1 comes due. The app returns an error and a haiku about memory limits. Gordon is early.</p>
+    </div>
+    <p class="stats"><span>Reputation <b class="dn">−6</b></span><span>Tech debt <b class="warn">63</b></span></p>
+   </div>
+   <div class="bart"><img src="art/event-launch-crash.webp" alt="The team pops sparkling wine to celebrate, unaware of the red warning screens behind them." loading="lazy"></div>
+  </li>
+  <li class="beat">
+   <div>
+    <p class="wk">Season 3, week 5</p>
+    <div class="wl">
+     <p class="w"><strong>Win</strong>Omnilith, the giant, copies her product and later offers $400M for the company. She says no.</p>
+     <p class="so">so, now that she is worth writing about</p>
+     <p class="b"><strong>Bill</strong>Dev Raman of The Weekly Burn is writing about the gap between her demo video and the product. "Comment by Thursday?"</p>
+    </div>
+    <p class="stats"><span>Investor trust <b class="dn">41</b></span><span>Hype <b class="warn">88</b></span></p>
+   </div>
+   <div class="bart"><img src="art/event-scandal.webp" alt="Maya stands among a dozen buzzing phones while press photographers flash cameras outside the window." loading="lazy"></div>
+  </li>
+  <li class="beat">
+   <div>
+    <p class="wk">Season 3, week 6</p>
+    <div class="wl">
+     <p class="b"><strong>Bill</strong>Seven-day weeks since the story ran. Her health hits zero and she collapses. The game treats this one straight.</p>
+     <p class="so">so, for the next two weeks</p>
+     <p class="w"><strong>Win</strong>Hana runs the company. Leela, the ops lead, turns out to be "Quiet glue", and things hold together.</p>
+    </div>
+    <p class="stats"><span>Health <b class="dn">0, then 40</b></span><span>Morale <b class="up">+14</b></span></p>
+   </div>
+   <div class="bart"><img src="art/event-burnout.webp" alt="Maya asleep on her folded arms at a desk at 3am under a blanket, beside a laptop and a cold mug." loading="lazy"></div>
+  </li>
+ </ol>
+
+ <div class="season"><img src="art/office-4-hq.webp" alt="" loading="lazy"><div><h3>Season 4: The Exit</h3><p>Three years in, after a Series B and a growth round. Sell, list or collapse.</p></div></div>
+ <div class="wrap">
+  <div class="ipo">
+   <div class="split">
+    <div class="chartbox">
+     <p class="wk">IPO day and the six months after. Sample game numbers.</p>
+     <h3>She rings the bell at $113M ARR. The price does what prices do.</h3>
+     <svg id="px" role="img" aria-labelledby="px-t"><title id="px-t">Sample company value: $2.10B at the offer price, $2.62B at the day-one close, $2.18B when the six-month lock-up ends.</title></svg>
+     <div class="figs">
+      <div class="fig"><span>At the offer</span><b>$2.10B</b><i>Her 16.2%: $340M</i></div>
+      <div class="fig"><span>Day-one close</span><b class="up">$2.62B</b><i>Her 16.2%: $424M</i></div>
+      <div class="fig"><span>Six months on</span><b>$2.18B</b><i>Her 16.2%: $352.4M</i></div>
+     </div>
+     <button class="replay" id="replay" type="button">Replay the chart</button>
+    </div>
+    <figure class="shot" id="shot-ipo-chart"><a class="shotlink" href="shots/ipo-chart.webp"><img src="shots/ipo-chart.webp" width="780" height="1030" loading="lazy" alt="The demo's listing screen for Regretly, dated 29 January 2029: a teal line jumps above the offer price on day one, then slides over six months to end 4% above the offer. Values read $2.10B at the offer, $2.62B at day one and $2.18B at six months, and a line says &quot;Lock-up over: you can finally sell. Your 16.2% is worth $352.4M.&quot;"></a><figcaption>From the demo: the same company on listing day.</figcaption></figure>
+   </div>
+   <aside class="card score" aria-label="Maya's score card, sample">
+    <img src="art/ending-ipo.webp" alt="Maya throws an arm up as confetti rains on a trading floor, with her CTO and ML engineer celebrating beside her." loading="lazy">
+    <dl>
+     <div><dt>Value at day-one close</dt><dd class="big">$2.62B</dd></div>
+     <div><dt>She took home</dt><dd>$352.4M: her 16.2%, counted at the value when the six-month lock-up ended.</dd></div>
+     <div><dt>What it cost</dt><dd>Lowest health 0 out of 100, the week she collapsed. Hana's bond fell to 22; three more points of equity and an apology brought it back to 61.</dd></div>
+    </dl>
+    <p class="epi">The Bell Ringer. "Built a refund-decision agent for online shops, rang a bell, and kept 16.2% of something the market now argues about daily."</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<!-- WEEK -->
+<section class="band alt" id="week" aria-labelledby="h-week">
+ <div class="wrap">
+  <div class="split">
+   <div>
+    <div class="head">
+     <h2 id="h-week">Five days a week. Ten things that need doing.</h2>
+     <p class="lede">Every week you place five days, plus the weekend if you will pay for it in health. The first day on anything is worth the most, the fifth is worth a fifth, and until you hire, nothing gets done by itself. Press Continue and every change comes with its cause. Try it.</p>
+    </div>
+    <div class="planner">
+     <div>
+      <span class="sample">Sample week: seven of the game's ten actions, simplified rules.</span>
+      <div class="hud" id="hud" aria-label="Your company this week">
+       <div>Week<b id="u-wk">9</b></div>
+       <div>Cash<b id="u-cash">$61,200</b></div>
+       <div>Runway<b id="u-run">14 wk</b></div>
+       <div>ARR<b id="u-arr">$52,000</b></div>
+       <div>Health<b id="u-hp">70</b></div>
+       <div>Morale<b id="u-mo">66</b></div>
+       <span class="badge dn" id="u-dd">Default dead</span>
+      </div>
+      <div class="days" id="days" aria-label="Your five days. Select a filled day to clear it."></div>
+      <p class="note" id="days-hint">Tap an action to fill the next empty day. Tap a day to clear it. Last week's plan is already in.</p>
+      <div class="acts" id="acts" aria-label="Actions"></div>
+      <div class="go-row">
+       <button class="btn" id="cont" type="button">Continue</button>
+       <button class="btn ghost" id="reset" type="button">Start over</button>
+      </div>
+     </div>
+     <div class="card res" id="res" aria-live="polite">
+      <h3>Week result</h3>
+      <p class="empty">Plan your five days and press Continue. You can keep going for as many weeks as the cash lasts.</p>
+     </div>
+    </div>
+   </div>
+   <figure class="shot" id="shot-week-plan"><a class="shotlink" href="shots/week-plan.webp"><img src="shots/week-plan.webp" width="780" height="1688" loading="lazy" alt="The demo's day picker for Wednesday, listing actions with the attribute each uses and how well it works: Talk to users at 55%, Build at 80%, Sell at 80%, Market, Raise money, Rest, Network, and Leave it free. A note says Hire, Research and Freelance open as the company grows."></a><figcaption>From the demo: choosing what Wednesday is for.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<!-- CAST -->
+<section class="band" id="cast" aria-labelledby="h-cast">
+ <div class="wrap">
+  <div class="split">
+   <div>
+    <div class="head">
+     <h2 id="h-cast">Everyone has an agenda. Most of them are about you.</h2>
+     <p class="lede">The inbox is home. Every number in the game belongs to someone, and they write to you about it. The lines below are from the demo.</p>
+    </div>
+    <ul class="inbox rail" data-rail="The cast">
+     <li class="msg"><img src="art/cofounder-cto.webp" alt="The co-founder and CTO, black bob, black turtleneck, headphones round her neck, deadpan." loading="lazy"><div><h3>Hana Vos <span>your co-founder and CTO</span></h3><p class="say">“I bought a second monitor. It is for the error messages, so they have somewhere to live.”</p><dl><dt>Wants</dt><dd>To build it properly.</dd><dt>Ruins your week with</dt><dd>Equity, a split over what the company is, and noticing when she's ignored.</dd></dl></div></li>
+     <li class="msg"><img src="art/investor-friendly.webp" alt="The friendly angel investor, silver hair, round glasses, cream cable-knit sweater, smiling warmly." loading="lazy"><div><h3>Walt Pemberly <span>the friendly angel investor</span></h3><p class="say">“Saw your update. Love the direction. Which direction is it, again?”</p><dl><dt>Wants</dt><dd>To be useful, honestly.</dd><dt>Ruins your week with</dt><dd>Going quiet exactly when you need him.</dd></dl></div></li>
+     <li class="msg"><img src="art/investor-shark.webp" alt="The shark investor in a charcoal blazer and gold hoop earrings, with a cool, calculating smile." loading="lazy"><div><h3>Della Strand <span>the shark, partner at Kilnworth Capital</span></h3><p class="say">“Quick one. Can you send last week’s numbers? And this week’s? And, ideally, next week’s?”</p><dl><dt>Wants</dt><dd>Growth at any price.</dd><dt>Ruins your week with</dt><dd>Terms, a board seat, and in the end your job.</dd></dl></div></li>
+     <li class="msg"><img src="art/rival-ceo.webp" alt="The rival CEO with slicked blond hair and a grey overshirt, smirking with his chin raised." loading="lazy"><div><h3>Tate Wexler <span>your rival, CEO of Firstly</span></h3><p class="say">Tate posted a photo of Firstly’s new office. It has a slide between floors. There is one floor.</p><dl><dt>Wants</dt><dd>To be you, but earlier.</dd><dt>Ruins your week with</dt><dd>Poaching your people and launching first.</dd></dl></div></li>
+     <li class="msg"><img src="art/giant-ceo.webp" alt="Ingrid Halloway, chief executive of the giant tech company Omnilith, silver bob, cream high-neck knit, serene and quietly menacing." loading="lazy"><div><h3>Ingrid Halloway <span>CEO of Omnilith, the giant</span></h3><p class="say">Ingrid Halloway followed your company account. She follows 14 accounts. Three of them were acquired.</p><dl><dt>Wants</dt><dd>To own it or end it.</dd><dt>Ruins your week with</dt><dd>Copying you, then offering to buy you.</dd></dl></div></li>
+     <li class="msg"><img src="art/journalist.webp" alt="The tech journalist in a tweed jacket holding a notebook and pen, with a sceptical squint." loading="lazy"><div><h3>Dev Raman <span>the journalist, writes The Weekly Burn</span></h3><p class="say">“Off the record, nobody’s metrics are real. On the record, I’d love to see yours.”</p><dl><dt>Wants</dt><dd>The true story.</dd><dt>Ruins your week with</dt><dd>Press when you want it, and when you don't.</dd></dl></div></li>
+     <li class="msg"><img src="art/enterprise-customer.webp" alt="The enterprise customer, a bald older man with a white moustache in a grey suit, arms folded." loading="lazy"><div><h3>Gordon Pike <span>the enterprise customer, Pellbrook Group</span></h3><p class="say">“Our legal team has a question about your terms of service. It is question 1 of 41.”</p><dl><dt>Wants</dt><dd>One small custom feature.</dd><dt>Ruins your week with</dt><dd>A big cheque attached to a bigger roadmap.</dd></dl></div></li>
+     <li class="msg"><img src="art/intern.webp" alt="The intern with long black hair and a fringe in a white hoodie, smiling knowingly." loading="lazy"><div><h3>Bea Ishikawa <span>the intern: paid, overqualified</span></h3><p class="say">For six weeks Bea has said customers do not want a dashboard, they want a text message. Today a customer said exactly that.</p><dl><dt>Wants</dt><dd>A desk.</dd><dt>Ruins your week with</dt><dd>Being right, slightly too early.</dd></dl></div></li>
+    </ul>
+    <p class="memory"><b>They remember.</b> Characters keep score of how you treat them, and named choices come back in later seasons, quoting what you did.</p>
+   </div>
+   <figure class="shot" id="shot-inbox"><a class="shotlink" href="shots/inbox.webp"><img src="shots/inbox.webp" width="780" height="1440" loading="lazy" alt="The demo's main screen in week 3: cash $119k, runway 41 weeks, ARR $8.5k, health 81, morale 79 and a &quot;Default dead&quot; forecast. Below are the season goal, the run goal, a weekly goal of ARR to $9.7k, a decision from Hana Vos titled &quot;Three days a week&quot;, a real Brex headline, and the week planner with Saturday and Sunday off."></a><figcaption>From the demo: the inbox, the goals and the week ahead.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<!-- FOUNDERS + SPACES -->
+<section class="band alt" id="you" aria-labelledby="h-you">
+ <div class="wrap">
+  <div class="head">
+   <h2 id="h-you">Pick who you were before this. Then pick a fight.</h2>
+   <p class="lede">Six founders, six attributes rated out of 20, and a trait each that bends the rules. Then eight problem spaces, each with real incumbents already in it.</p>
+  </div>
+  <div class="cols">
+   <div>
+    <h3>Founders</h3>
+    <p class="note">Attributes as in the demo; each founder totals 66.</p>
+    <div class="fpick" id="fpick" role="group" aria-label="Choose a founder"></div>
+    <ul class="fl" id="founders" style="margin-top:16px"></ul>
+   </div>
+   <div>
+    <h3>Problem spaces</h3>
+    <p class="note">Ratings are our judgement, 1 to 5. Incumbents are real companies already in the market.</p>
+    <table class="spaces" id="spaces" style="margin-top:16px">
+     <thead><tr><th>Space</th><th>Cost</th><th>Competition</th><th>Speed</th><th>Upside</th></tr></thead>
+     <tbody></tbody>
+    </table>
+    <ul class="sprail rail" id="sprail" data-rail="Problem spaces"></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- DEPTH -->
+<section class="band" id="depth" aria-labelledby="h-depth">
+ <div class="wrap">
+  <div class="head">
+   <h2 id="h-depth">The numbers go all the way down.</h2>
+   <p class="lede">Everything you can see is one tap away from the thing behind it. Some things you can't see at all until you spend time finding out.</p>
+  </div>
+  <div class="depth">
+
+   <div class="sub">
+    <div>
+     <h3>Hires come with ranges and secrets.</h3>
+     <p>A candidate's rating out of 20 starts as a wide range. Hire days and extra interviews narrow it. Everyone also has one hidden trait, which you learn three weeks after they join.</p>
+     <p class="note">Sample candidate reports. What each one does is from the demo.</p>
+    </div>
+    <ul class="scout">
+     <li><img src="art/ml-engineer.webp" alt="ML engineer with twists, glasses and an olive hoodie, holding coffee." loading="lazy"><b>Ezra Okoye, ML engineer</b><span class="rg">Rated 11–19</span><p>Builds every week and lowers inference cost.</p></li>
+     <li><img src="art/sales-lead.webp" alt="Sales lead with a ginger beard and earpiece, giving a thumbs-up." loading="lazy"><b>Callum Brodie, sales</b><span class="rg">Rated 12–16</span><p>Sells every week without you.</p></li>
+     <li><img src="art/designer.webp" alt="Product designer with bleached short hair, mustard sweater and a pencil behind one ear." loading="lazy"><b>Noor Castell, design</b><span class="rg">Rated 8–18</span><p>Raises product and cuts churn.</p></li>
+     <li><img src="art/growth-marketer.webp" alt="Growth marketer with a blonde ponytail and pink jacket, filming on her phone." loading="lazy"><b>Tamsin Gale, growth</b><span class="rg">Rated 13–15</span><p>Adds hype and inbound every week.</p></li>
+     <li><img src="art/ops-lead.webp" alt="Operations lead with salt-and-pepper hair and reading glasses on a beaded chain, calm." loading="lazy"><b>Leela Varma, operations</b><span class="rg">Rated 10–20</span><p>Cuts churn and takes weight off you.</p></li>
+    </ul>
+   </div>
+
+   <div class="sub">
+    <div>
+     <h3>A league table that moves every week.</h3>
+     <p>Eleven invented rivals, plus you, ranked by estimated value. Your rival is usually one place away, and you will check where.</p>
+     <p class="note">Sample table, copied from the demo run shown with it: Series A season, week 2. The weekly changes are samples.</p>
+    </div>
+    <div class="split">
+     <div class="scroll">
+      <table class="lt">
+       <thead><tr><th>#</th><th>Startup</th><th>Value</th><th>Weekly</th></tr></thead>
+       <tbody id="league"></tbody>
+      </table>
+      <button class="chip ltb" id="lt-all" type="button" aria-controls="league" aria-expanded="false">Show all 12</button>
+     </div>
+     <figure class="shot" id="shot-league-table"><a class="shotlink" href="shots/league-table.webp"><img src="shots/league-table.webp" width="780" height="1450" loading="lazy" alt="The demo's league table in the Series A season, week 2: twelve startups ranked by estimated value, from Opaline at $835.4M down to Hallway at $25.6M. Regretly is 10th at $31.7M, one place above its rival Firstly at $28.7M."></a><figcaption>From the demo: the league table, Series A season, week 2.</figcaption></figure>
+    </div>
+   </div>
+
+   <div class="sub">
+    <div>
+     <h3>Term sheets are a trade, not a prize.</h3>
+     <p>Each round brings competing term sheets. The higher price comes with harder terms: who gets paid first in a sale, and who sits on your board. A deal can still collapse in diligence, and each sheet shows its odds of closing.</p>
+     <p class="note">Sample seed offers.</p>
+    </div>
+    <div class="split">
+     <div class="offers">
+      <article class="offer">
+       <header><img src="art/investor-friendly.webp" alt="" loading="lazy"><div><h4>Walt Pemberly</h4><p>Pemberly Fund. Smaller price, softer terms</p></div></header>
+       <dl><dt>You raise</dt><dd>$3.9M</dd><dt>Valuation (after)</dt><dd>$20M</dd><dt>You give away</dt><dd>19.5%</dd><dt>Paid first in a sale</dt><dd>1x their money</dd><dt>Board seat</dt><dd>Yes</dd><dt>Chance it closes</dt><dd>85%</dd></dl>
+      </article>
+      <article class="offer sh">
+       <header><img src="art/investor-shark.webp" alt="" loading="lazy"><div><h4>Della Strand</h4><p>Kilnworth Capital. Bigger number, longer memory</p></div></header>
+       <dl><dt>You raise</dt><dd>$5.1M</dd><dt>Valuation (after)</dt><dd>$26M</dd><dt>You give away</dt><dd>19.5%</dd><dt>Paid first in a sale</dt><dd class="dn">2x their money</dd><dt>Board seat</dt><dd>Yes</dd><dt>Chance it closes</dt><dd>78%</dd></dl>
+      </article>
+     </div>
+     <table class="offt">
+      <thead><tr><th>Sample seed offers</th><th>Walt</th><th>Della, the shark</th></tr></thead>
+      <tbody>
+       <tr><td>You raise</td><td>$3.9M</td><td>$5.1M</td></tr>
+       <tr><td>Valuation (after)</td><td>$20M</td><td>$26M</td></tr>
+       <tr><td>You give away</td><td>19.5%</td><td>19.5%</td></tr>
+       <tr><td>Paid first in a sale</td><td>1x their money</td><td class="dn">2x their money</td></tr>
+       <tr><td>Board seat</td><td>Yes</td><td>Yes</td></tr>
+       <tr><td>Chance it closes</td><td>85%</td><td>78%</td></tr>
+      </tbody>
+     </table>
+     <figure class="shot" id="shot-funding-offer"><a class="shotlink" href="shots/funding-offer.webp"><img src="shots/funding-offer.webp" width="780" height="1688" loading="lazy" alt="The demo's term sheet screen for a pre-seed SAFE: Walt Pemberly and friends invest $1.32M at a $13.2M valuation for 10%, 85% odds of closing; a syndicate of angels invest $673k at $11.2M for 6%, 90% odds. A note explains preference and board seats, with buttons to take either or decline both."></a><figcaption>From the demo: pre-seed term sheets, with their odds.</figcaption></figure>
+    </div>
+   </div>
+
+   <div class="sub" id="payout">
+    <div>
+     <h3>The headline price is not what you take home.</h3>
+     <p>In a sale, each investor takes whichever is bigger: their money back (times the preference) or their share of the price. Founders and staff split what is left. Move the price and watch the founder's slice.</p>
+     <p class="note">Worked example from our research notes: investors put in $60M and own 40%. Our arithmetic. The founder's 30% stake is a sample.</p>
+    </div>
+    <div class="calc">
+     <label for="sale">Sale price</label>
+     <div class="price-out" id="sale-out">$300M</div>
+     <input type="range" id="sale" min="25" max="500" step="5" value="300" aria-describedby="sale-why">
+     <div class="presets" aria-label="Try these prices">
+      <button class="chip" type="button" data-p="50">$50M</button><button class="chip" type="button" data-p="150">$150M</button><button class="chip" type="button" data-p="300">$300M</button>
+     </div>
+     <div class="prefs" role="group" aria-label="Liquidation preference"><span>Investors get paid back first at</span><button class="chip" type="button" id="p1" aria-pressed="true">1x</button><button class="chip" type="button" id="p2" aria-pressed="false">2x</button></div>
+     <div class="wf" aria-hidden="true"><div class="i" id="wf-i"></div><div class="y" id="wf-y"></div><div class="o" id="wf-o"></div></div>
+     <div class="legend">
+      <div class="li">Investors<b id="lg-i">$120M</b></div>
+      <div class="ly">The founder<b id="lg-y">$90M</b></div>
+      <div class="lo">Staff and others<b id="lg-o">$90M</b></div>
+     </div>
+     <p class="why" id="sale-why" aria-live="polite"></p>
+     <p class="real">Real companies sell below their last valuation too. Capital One agreed to buy Brex for $5.15 billion in January 2026, nearly 60% below Brex’s $12.3 billion valuation in 2021. <a href="https://www.bankingdive.com/news/capital-one-acquire-brex-5-billion-fintech/810335/">Banking Dive, Jan 2026</a></p>
+    </div>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- NEWS -->
+<section class="band alt" id="news" aria-labelledby="h-news">
+ <div class="wrap">
+  <div class="head">
+   <h2 id="h-news">The news is real. The scandals are made up.</h2>
+   <p class="lede">Real headlines arrive on their real dates in the game's calendar, with the source one tap away. What they do to your company is shown separately, so you always know which part is the world and which part is the game.</p>
+  </div>
+  <div class="ntabs" id="ntabs" role="group" aria-label="Pick a headline by date"></div>
+  <ul class="feed" id="feed">
+   <li class="item">
+    <div class="rh"><span class="bdg r">Real headline</span> <span class="note" style="color:#4a4458">16 Jun 2026</span><h3>SpaceX agrees to buy AI coding tool maker Cursor for $60 billion in stock</h3><p>Source: <a href="https://news.crunchbase.com/ma/spcx-acquires-ai-coding-cursor-largest-startup-ma-deal-2026/">Crunchbase News</a></p></div>
+    <div class="ig"><span class="bdg g">In the game</span><p>Developer tools exits heat up: sale prices rise 10% in that space.</p></div>
+   </li>
+   <li class="item">
+    <div class="rh"><span class="bdg r">Real headline</span> <span class="note" style="color:#4a4458">22 Aug 2026</span><h3>Server makers tell customers that prices of Nvidia AI servers will rise more than 15%</h3><p>Source: <a href="https://fortune.com/2026/08/22/nvidia-customers-ai-related-price-hikes-15-percent-vera-rubin-grace-blackwell-chips/">Fortune, reporting Bloomberg</a></p></div>
+    <div class="ig"><span class="bdg g">In the game</span><p>Compute bills rise 18% for eight weeks, and gross margin drops 2 points.</p></div>
+   </li>
+   <li class="item">
+    <div class="rh"><span class="bdg r">Real headline</span> <span class="note" style="color:#4a4458">9 Sep 2026</span><h3>Legal AI company Harvey raises $550 million at a $15.5 billion valuation</h3><p>Source: <a href="https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence">Harvey</a></p></div>
+    <div class="ig"><span class="bdg g">In the game</span><p>Legal now has a leader with $550 million to spend. If you build in legal, growth and valuations drop 2%.</p></div>
+   </li>
+  </ul>
+  <div class="imagined"><span class="bdg m">Imagined</span><p>After 16 December 2026 the game's world is invented, and badged so: "Firstly announces a ‘pause to refocus’ after a stadium sponsorship." Imagined news only ever features invented companies.</p></div>
+  <div class="rules rail" data-rail="House rules for the news">
+   <p><b>Real firms stay in the news.</b>Real companies appear as headlines and as incumbents in a market. They never appear as characters, investors, buyers or customers.</p>
+   <p><b>Invented trouble, invented people.</b>No made-up action, quote, deal or scandal is ever attached to a real company or person.</p>
+   <p><b>Your scandals are your own.</b>Every scandal grows out of something you chose earlier. You will usually remember which.</p>
+  </div>
+ </div>
+</section>
+
+<!-- PULL -->
+<section class="band" id="pull" aria-labelledby="h-pull">
+ <div class="wrap">
+  <div class="head">
+   <h2 id="h-pull">Each Continue closes one thing and opens two.</h2>
+   <p class="lede">Every week has a light goal, every season a bigger one, and the run has one of its own. One of them is usually nearly done. That is the whole trick, and it is the only one.</p>
+  </div>
+  <div class="pull">
+   <div class="split">
+    <div class="loop" aria-label="A sample end of week">
+     <h3>Closed this week</h3>
+     <ul class="done"><li>Payroll made, with four days to spare.</li><li>Hana is speaking to you again.</li></ul>
+     <h3>Opened this week</h3>
+     <ul class="open"><li>A term sheet arrives Monday.</li><li>The rival launches Thursday.</li><li>The intern has "a small thing".</li></ul>
+     <h3>Nearly there</h3>
+     <div class="goals">
+      <div class="goal"><span>This week: Pipeline to 64 of 100 <b>58</b></span><div class="bar"><i style="width:91%"></i></div></div>
+      <div class="goal"><span>Season: Close the Seed and reach $400k ARR <b>$310k</b></span><div class="bar"><i style="width:39%"></i></div></div>
+      <div class="goal"><span>Run: List with 15% still yours <b>46% yours</b></span><div class="bar"><i style="width:50%"></i></div></div>
+     </div>
+     <div class="cbtn" aria-hidden="true">Continue</div>
+     <p class="note">Sample end of week. Goal wording from the demo.</p>
+    </div>
+    <figure class="shot" id="shot-event"><a class="shotlink" href="shots/event.webp"><img src="shots/event.webp" width="780" height="1688" loading="lazy" alt="A demo event titled &quot;The invoice has a scroll bar&quot;: an illustration of an engineer holding a very long invoice while Maya covers her mouth, Hana's message that the compute bill is 31 times budget, and three choices: pay it and set alerts, ask the provider for credits at 23% odds, or move to a smaller model."></a><figcaption>From the demo: an event, with its odds.</figcaption></figure>
+   </div>
+   <div>
+    <h3>The fine print, in large print.</h3>
+    <ul class="fine rail" data-rail="The fine print" style="margin-top:16px">
+     <li><b>No timers, no energy.</b><span>Plan a week in under a minute, or stare at a term sheet for as long as you like.</span></li>
+     <li><b>No streak guilt.</b><span>Nothing nags you to come back. Every season review is a natural place to stop.</span></li>
+     <li><b>No paid boxes.</b><span>Nothing to buy inside the game, ever.</span></li>
+     <li><b>No hidden odds.</b><span>When luck is involved you see the odds first ("Odds 62%"), then how it rolled.</span></li>
+     <li><b>Every run leaves something.</b><span>Win or lose, a run unlocks something new. Nothing you need is locked away.</span></li>
+    </ul>
+    <div class="own"><b>Pay once. Own the whole game.</b><p>No in-game purchases and no subscription.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- LEARN -->
+<section class="band alt" id="learn" aria-labelledby="h-learn">
+ <div class="wrap">
+  <div class="head">
+   <h2 id="h-learn">You learn what founders learn, without the rent.</h2>
+   <p class="lede">Nobody lectures you. You make a call, it goes wrong in a specific way, and the game names the cause. The lessons underneath come from founders and investors who wrote them down.</p>
+  </div>
+  <ul class="lessons rail" id="lessons" data-rail="Lessons">
+   <li><p class="g">A badge on your dashboard says Default Alive or Default Dead, every single week.</p><p class="l">Know whether your current growth gets you to profit before the cash runs out, with no new money.<br><a href="https://paulgraham.com/aord.html">Paul Graham, "Default Alive or Default Dead?", Oct 2015</a></p></li>
+   <li><p class="g">Fit shows as a range until you know better. Days spent talking to users narrow it.</p><p class="l">Ask how they deal with the problem today and what they already do about it. "Will you use our product?" gets a yes that means nothing.<br><a href="https://www.ycombinator.com/library/Iq-how-to-talk-to-users">Gustaf Alströmer, Y Combinator, "How to talk to users"</a></p></li>
+   <li><p class="g">A term sheet can collapse after a yes, and you see the odds before it does.</p><p class="l">Assume any deal will fall through, however far along it is. Deals often fall through at the last moment.<br><a href="https://paulgraham.com/fundraising.html">Paul Graham, "A Fundraising Survival Guide", Aug 2008</a></p></li>
+   <li><p class="g">If morale reaches zero you quit, even with cash in the bank.</p><p class="l">Startups rarely die in mid keystroke. The underlying cause is usually that the founders got demoralized, and not dying keeps you in a position to get lucky.<br><a href="https://paulgraham.com/die.html">Paul Graham, "How Not to Die", Aug 2007</a></p></li>
+  </ul>
+ </div>
+</section>
+
+<!-- NEXT -->
+<section class="band" id="next" aria-labelledby="h-next">
+ <div class="wrap">
+  <div class="head">
+   <h2 id="h-next">What exists today, and what backing builds.</h2>
+   <p class="lede">The demo is real and playable now. Backing turns it into the full game.</p>
+  </div>
+  <div class="now">
+   <div class="t">
+    <h3>Today</h3>
+    <ul>
+     <li>A playable demo: one short run from kitchen table to an ending, in your phone's browser.</li>
+     <li>An illustrated cast, four offices and the big moments, all drawn in one style.</li>
+     <li>A research base of sourced numbers on rounds, salaries, margins and listings, so the game's numbers sit where real ones do.</li>
+     <li>A design for every system on this page.</li>
+    </ul>
+   </div>
+   <div class="n">
+    <h3>What backing builds</h3>
+    <ul>
+     <li>The full game, with every week playable. No time skips between seasons.</li>
+     <li>Many more events, with choices that come back to find you later.</li>
+     <li>More problem spaces to build in.</li>
+     <li>Scenarios: start mid-crisis, with a set company and a set problem.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- END -->
+<section class="band alt end" aria-labelledby="h-end">
+ <div class="wrap">
+  <div class="trio">
+   <figure><img src="art/ending-acquired.webp" alt="The founder shakes hands with the giant's chief executive over a signed folder at dusk." loading="lazy"><figcaption>Sell</figcaption></figure>
+   <figure><img src="art/ending-ipo.webp" alt="Confetti on a trading floor as the founder celebrates with her team." loading="lazy"><figcaption>List</figcaption></figure>
+   <figure><img src="art/ending-bankrupt.webp" alt="The founder packs a plant, a mug and hoodies into a box in an empty office, with a rueful half-smile." loading="lazy"><figcaption>Pack a box</figcaption></figure>
+  </div>
+  <h2 id="h-end">Your kitchen table is ready.</h2>
+  <p class="lede">About twenty minutes, one founder, and a company that will find a way to cost you something.</p>
+  <div class="ctas">
+   <a class="btn play-link" href="play/index.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 3.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 5 3.5Z"/></svg>Play the demo</a>
+  </div>
+  <!-- BACKING LINK: add the campaign button here once the campaign page exists (see OWNER_TODO.md). -->
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>Real headlines link to their sources. Every character, every invented company and every scandal in the game is fictional. Example runs and sample numbers on this page are illustrations, not results. Real companies and authors are named for context only; they are not affiliated with the game and do not endorse it.</p>
+  <p><a href="#main">Back to top</a></p>
+ </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const wide=()=>matchMedia('(min-width: 900px)').matches;
+const fmt=n=>'$'+Math.round(n).toLocaleString('en-US');
+const fmtM=n=>n>=1000?'$'+(n/1000).toFixed(2).replace(/\.?0+$/,'')+'B':'$'+Math.round(n)+'M';
+
+/* ---------- demo loader ---------- */
+const DEMO='play/index.html';
+function loadDemo(){
+ const s=$('#screen');
+ if(!s||s.querySelector('iframe'))return;
+ const f=document.createElement('iframe');
+ f.src=DEMO;f.title='Playable demo';f.allow='fullscreen';
+ s.appendChild(f);
+ const p=$('#poster');if(p)p.remove();
+ f.focus();
+}
+$('#start-demo')?.addEventListener('click',loadDemo);
+document.querySelectorAll('.play-link').forEach(a=>a.addEventListener('click',e=>{
+ if(!wide())return;
+ e.preventDefault();
+ $('#play').scrollIntoView({behavior:reduce?'auto':'smooth'});
+ loadDemo();
+}));
+
+
+/* ---------- founders ---------- */
+const AT=['Vision','Coding','Selling','Pitching','Network','Grit'];
+const FOUNDERS=[
+ ['founder-first-timer','First-timer','Naive Optimism','The first failure each season costs no morale.',[15,10,10,10,6,15],'Young woman with a messy bun and a dark hoodie, smiling hopefully over a laptop.'],
+ ['founder-repeat','Second-time founder','Scar Tissue','Spots one choice a season that will come back later.',[11,8,11,15,15,6],'Man in his forties with a greying beard and rolled sleeves, knowing half-smile.'],
+ ['founder-bigtech','Ex big tech','Golden Handcuffs','Living costs $1,500 a month more. Hires come in two points better.',[10,15,6,10,14,11],'Founder in a fleece vest over a button-down shirt, polished and slightly nervous.'],
+ ['founder-researcher','PhD dropout',"Actually, It's Novel",'Research pays double. Explaining it to investors does not.',[16,16,6,6,10,12],'Founder with curly red hair, round glasses and a cardigan, lost in thought.'],
+ ['founder-banker','Ex-banker','Deck Native','Fundraising days are stronger. Building days are weaker.',[10,5,15,16,11,9],'Founder in a blue blazer with wavy brown hair, arms crossed, assessing look.'],
+ ['founder-dropout','College hacker','No Off Switch','Overtime costs less health, until suddenly it costs much more.',[11,16,10,6,6,17],'Shaggy-haired hacker in a flannel shirt with earbuds round his neck, grinning.']
+];
+const tier=v=>v<=5?'a1':v<=10?'a2':v<=15?'a3':'a4';
+$('#founders').innerHTML=FOUNDERS.map(f=>`<li class="fr"><img src="art/${f[0]}.webp" alt="${f[5]}" loading="lazy"><div><h3>${f[1]}</h3><p><b>${f[2]}:</b> ${f[3]}</p></div><div class="attrs" role="list" aria-label="${f[1]} attributes">${f[4].map((v,i)=>`<span role="listitem" class="${tier(v)}"><b>${v}</b>${AT[i]}</span>`).join('')}</div></li>`).join('');
+
+/* ---------- founder picker (phones) ---------- */
+$('#fpick').innerHTML=FOUNDERS.map((f,i)=>`<button type="button" aria-pressed="${i===0}" aria-label="${f[1]}" data-f="${i}"><img src="art/${f[0]}.webp" alt=""></button>`).join('');
+const FRS=[...document.querySelectorAll('#founders .fr')];FRS[0].classList.add('on');
+$('#fpick').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;const i=+b.dataset.f;FRS.forEach((r,j)=>r.classList.toggle('on',j===i));$('#fpick').querySelectorAll('button').forEach((x,j)=>x.setAttribute('aria-pressed',j===i))});
+
+/* ---------- problem spaces ---------- */
+const SPACES=[
+ ['Transportation',5,4,1,5,'Waymo, Tesla, Uber, Lyft','Capital runs out before safety is proven. Fleet software is the realistic path.'],
+ ['Food and drink',3,4,4,2,'DoorDash, Toast, Sysco','Restaurants run on thin margins. Your customers are as broke as you.'],
+ ['Fashion',3,5,4,2,'Shein, Inditex (Zara), H&M, Stitch Fix','Online clothes come back a lot. Returns eat margin.'],
+ ['Games',3,5,2,3,'Roblox, Unity, Epic Games, EA, Tencent','Most launches go unnoticed. Hits are rare.'],
+ ['Healthcare',4,3,1,5,'Epic Systems, Oracle Health, Microsoft (Nuance), Optum','Hospital buying can outlast your runway.'],
+ ['Legal',2,4,3,4,'Thomson Reuters (Westlaw), LexisNexis, Harvey','A well-funded leader and two incumbents bundle the same features.'],
+ ['Developer tools',2,5,5,5,'GitHub Copilot, Cursor, Cognition, Replit','The model labs can ship your feature in a keynote.'],
+ ['Customer support',2,5,4,4,'Salesforce, Zendesk, Intercom, Sierra, Decagon','Crowded, and buyers now want to pay per resolved ticket.']
+];
+const COLS=['Cost','Competition','Speed','Upside'];
+const pips=(n,l)=>`<span class="pips" role="img" aria-label="${l} ${n} of 5">${[1,2,3,4,5].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
+$('#spaces tbody').innerHTML=SPACES.map(s=>`<tr><td>${s[0]}<span class="inc">${s[5]}</span><span class="wn">${s[6]}</span></td>${[1,2,3,4].map(i=>`<td data-l="${COLS[i-1]}">${pips(s[i],COLS[i-1])}</td>`).join('')}</tr>`).join('');
+
+$('#sprail').innerHTML=SPACES.map(x=>`<li><h4>${x[0]}</h4><p class="inc">${x[5]}</p><dl>${COLS.map((c,i)=>`<dt>${c}</dt><dd>${pips(x[i+1],c)}</dd>`).join('')}</dl><p class="wn">${x[6]}</p></li>`).join('');
+
+/* ---------- league ---------- */
+const LEAGUE=[
+ ['Opaline',835.4,2.1],['Mothwing',399.2,-1.4],['Larkspur Health',298.8,-0.8],['Gristmill',283.3,1.6],
+ ['Wickwork',144.3,3.2],['Tinfoil Labs',119.0,-2.5],['Saltmarsh',89.9,-1.1],['Pebblework',80.0,-0.6],
+ ['Quarrylane',52.9,2.4],['Regretly',31.7,5.8,'me'],['Firstly',28.7,1.2,'rv'],['Hallway',25.6,-1.9]
+];
+const MYROW=LEAGUE.findIndex(r=>r[3]==='me');
+$('#league').innerHTML=LEAGUE.map((r,i)=>`<tr class="${r[3]||''}${Math.abs(i-MYROW)>2?' far':''}"><td>${i+1}</td><td>${r[0]}${r[3]==='me'?'<span class="tag">you</span>':r[3]==='rv'?'<span class="tag">your rival</span>':''}</td><td>$${r[1].toFixed(1)}M</td><td class="${r[2]<0?'dn':'up'}">${r[2]<0?'−':'+'}${Math.abs(r[2]).toFixed(1)}%</td></tr>`).join('');
+
+$('#lt-all').addEventListener('click',e=>{const on=$('.lt').classList.toggle('all');e.currentTarget.textContent=on?'Show five':'Show all 12';e.currentTarget.setAttribute('aria-expanded',on)});
+
+/* ---------- depth tabs (phones) ---------- */
+{
+ const box=$('.depth'),subs=[...box.querySelectorAll(':scope>.sub')],names=['Hiring','League','Offers','Payout'];
+ const tl=document.createElement('div');tl.className='dtabs';tl.setAttribute('aria-label','Systems');box.before(tl);
+ tl.innerHTML=subs.map((x,i)=>`<button type="button" id="dt${i}" data-t="${i}">${names[i]}</button>`).join('');
+ const tabs=[...tl.children];let cur=0;
+ const pick=(i,focus)=>{cur=i;subs.forEach((x,j)=>x.classList.toggle('on',j===i));tabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});if(focus)tabs[i].focus()};
+ const mq=matchMedia('(max-width:759px)');
+ const apply=()=>{const on=mq.matches;box.classList.toggle('tabbed',on);
+  if(on){tl.setAttribute('role','tablist');tabs.forEach((t,i)=>{t.setAttribute('role','tab');t.setAttribute('aria-controls','dp'+i)});subs.forEach((x,i)=>{if(!x.id)x.id='dp'+i;else tabs[i].setAttribute('aria-controls',x.id);x.setAttribute('role','tabpanel');x.setAttribute('aria-labelledby','dt'+i)});pick(cur)}
+  else{tl.removeAttribute('role');subs.forEach(x=>{x.removeAttribute('role');x.removeAttribute('aria-labelledby')})}};
+ tl.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b)pick(+b.dataset.t)});
+ tl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();pick((cur+1)%4,1)}else if(e.key==='ArrowLeft'){e.preventDefault();pick((cur+3)%4,1)}});
+ mq.addEventListener('change',apply);apply();
+}
+
+/* ---------- news date tabs and lesson reveals (phones) ---------- */
+{
+ const items=[...document.querySelectorAll('#feed>.item')];items[0].classList.add('on');
+ $('#ntabs').innerHTML=items.map((it,i)=>`<button type="button" aria-pressed="${i===0}" aria-controls="feed" data-n="${i}">${it.querySelector('.note').textContent}</button>`).join('');
+ $('#ntabs').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(!b)return;items.forEach((it,j)=>it.classList.toggle('on',j===+b.dataset.n));$('#ntabs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+ document.querySelectorAll('#lessons>li').forEach((li,i)=>{const l=li.querySelector('.l');l.id='rl'+i;const b=document.createElement('button');b.type='button';b.className='rlb';b.textContent='In real life';b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls',l.id);l.before(b);b.addEventListener('click',()=>{const o=li.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
+}
+
+/* ---------- sideways rails (phones): scroll-snap, Previous/Next, arrow keys ---------- */
+document.querySelectorAll('[data-rail]').forEach(r=>{
+ const nav=document.createElement('div');nav.className='railnav';
+ nav.innerHTML='<button type="button" aria-label="Previous">&larr;</button><button type="button" aria-label="Next">&rarr;</button><span aria-live="polite"></span>';
+ r.after(nav);r.setAttribute('role','region');r.setAttribute('aria-label',r.dataset.rail);
+ const [prev,next,count]=nav.children;
+ const items=()=>[...r.children].filter(c=>c.offsetParent);
+ const at=()=>{const it=items();if(!it.length)return 0;const o=it[0].offsetLeft;let b=0,d=1e9;it.forEach((c,i)=>{const k=Math.abs(c.offsetLeft-o-r.scrollLeft);if(k<d){d=k;b=i}});return b};
+ const go=i=>{const it=items();const c=it[Math.max(0,Math.min(it.length-1,i))];if(c)r.scrollTo({left:c.offsetLeft-it[0].offsetLeft,behavior:reduce?'auto':'smooth'})};
+ prev.addEventListener('click',()=>go(at()-1));next.addEventListener('click',()=>go(at()+1));
+ r.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(at()+1)}else if(e.key==='ArrowLeft'){e.preventDefault();go(at()-1)}});
+ const upd=()=>{const can=r.scrollWidth>r.clientWidth+4;r.tabIndex=can?0:-1;if(!can)return;const i=at();prev.disabled=r.scrollLeft<4;next.disabled=r.scrollLeft+r.clientWidth>=r.scrollWidth-4;count.textContent=`${i+1} of ${items().length}`};
+ let t;r.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,80)},{passive:true});
+ const rro=new ResizeObserver(upd);rro.observe(r);upd();
+});
+
+/* ---------- payout calculator ---------- */
+let pref=1;
+const PAID=60,OWN=.4,ME=.3;
+function payout(){
+ const P=+$('#sale').value;
+ const back=Math.min(P,PAID*pref), conv=OWN*P;
+ const inv=Math.max(back,conv), rest=P-inv;
+ const me=rest*ME/(1-OWN), oth=rest-me;
+ $('#sale-out').textContent=fmtM(P);
+ $('#wf-i').style.width=(inv/P*100)+'%';$('#wf-y').style.width=(me/P*100)+'%';$('#wf-o').style.width=(oth/P*100)+'%';
+ $('#lg-i').textContent=fmtM(inv);$('#lg-y').textContent=fmtM(me);$('#lg-o').textContent=fmtM(oth);
+ let w;
+ if(rest<=0)w=`At ${fmtM(P)}, investors take their ${pref}x preference first: all ${fmtM(P)}. The founder gets nothing, and the headline still says "acquired".`;
+ else if(conv>=back)w=`At ${fmtM(P)}, investors are better off taking their 40% (${fmtM(conv)}) than their money back, so everyone shares in proportion.`;
+ else w=`At ${fmtM(P)}, investors take their ${pref}x preference (${fmtM(back)}) before anyone else. The founder's 30% stake becomes ${Math.round(me/P*100)}% of the price.`;
+ $('#sale-why').textContent=w;
+}
+$('#sale').addEventListener('input',payout);
+document.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{$('#sale').value=b.dataset.p;payout()}));
+[['#p1',1],['#p2',2]].forEach(([id,v])=>$(id).addEventListener('click',()=>{pref=v;$('#p1').setAttribute('aria-pressed',v===1);$('#p2').setAttribute('aria-pressed',v===2);payout()}));
+payout();
+
+/* ---------- weekly planner ---------- */
+const ACTS={talk:'Talk to users',build:'Build',sell:'Sell',raise:'Raise money',hire:'Hire',market:'Market',rest:'Rest'};
+const W=[1,.8,.55,.35,.2];
+const START={wk:9,cash:61200,burn:5200,arr:52000,fitLo:34,fitHi:58,product:44,debt:30,hp:70,mo:66,interest:18};
+const DEFAULT_PLAN=['talk','build','build','sell','rest'];
+let S={...START},plan=[...DEFAULT_PLAN];
+const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+function runway(s){const net=s.burn-s.arr/52;return net<=0?Infinity:s.cash/net}
+function hud(s,animate){
+ const set=(id,v,f)=>{const el=$(id);const from=+el.dataset.v||v;el.dataset.v=v;
+  if(!animate||reduce||from===v){el.textContent=f(v);return}
+  const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/600);el.textContent=f(from+(v-from)*(1-(1-k)**3));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+ $('#u-wk').textContent=s.wk;
+ set('#u-cash',s.cash,fmt);
+ const r=runway(s);$('#u-run').textContent=r===Infinity?'Forever':Math.max(0,Math.floor(r))+' wk';
+ $('#u-run').className=r<8?'dn':r<14?'warn':'';
+ set('#u-arr',s.arr,fmt);
+ set('#u-hp',s.hp,v=>Math.round(v));set('#u-mo',s.mo,v=>Math.round(v));
+ const alive=s.arr/52>=s.burn;const b=$('#u-dd');b.textContent=alive?'Default alive':'Default dead';b.className='badge '+(alive?'up':'dn');
+}
+function drawDays(){
+ const seen={};
+ $('#days').innerHTML=plan.map((a,i)=>{
+  if(!a)return `<button class="day" type="button" data-i="${i}" aria-label="Day ${i+1}, empty"><small>Day ${i+1}</small><span></span></button>`;
+  seen[a]=(seen[a]||0)+1;const pc=Math.round(W[seen[a]-1]*100);
+  return `<button class="day f" type="button" data-i="${i}" aria-label="Day ${i+1}: ${ACTS[a]}, worth ${pc}%. Select to clear."><small>Day ${i+1}</small><span>${ACTS[a]}</span><span class="pc">${pc}%</span></button>`}).join('');
+}
+$('#acts').innerHTML=Object.entries(ACTS).map(([k,v])=>`<button class="chip" type="button" data-a="${k}">${v}</button>`).join('');
+$('#acts').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const i=plan.indexOf(null);if(i<0){$('#days-hint').textContent='All five days are full. Tap a day to clear it first.';return}plan[i]=b.dataset.a;drawDays()});
+$('#days').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;const i=+b.dataset.i;plan[i]=null;drawDays();$('#days [data-i="'+i+'"]')?.focus()});
+
+const QUOTES={
+ build:['cofounder-cto','Hana, your CTO','Building days. Plural. I could get used to this.'],
+ talk:['investor-friendly','Walt Pemberly','This is the right kind of slow. Keep going.'],
+ sell:['enterprise-customer','Gordon Pike, Pellbrook','Great call. Quick one: could it also do invoices?'],
+ raise:['cofounder-cto','Hana, your CTO','You were out pitching again. We shipped nothing. I am fine. It is fine.'],
+ market:['journalist','Dev Raman','Saw the campaign. Can we talk about the numbers behind it?'],
+ hire:['intern','Bea, the intern','I sat in on the interviews. Hire the one who asked about the database.'],
+ rest:['intern','Bea, the intern','Welcome back. I reorganised the fridge by valuation.']
+};
+function weight(a){let n=plan.filter(x=>x===a).length,w=0;for(let i=0;i<n;i++)w+=W[i];return[n,w]}
+function cont(){
+ const filled=plan.filter(Boolean).length;
+ const L=[];const s=S;
+ const [nt,wt]=weight('talk'),[nb,wb]=weight('build'),[ns,ws]=weight('sell'),[nr,wr]=weight('raise'),[nh,wh]=weight('hire'),[nm,wm]=weight('market'),[nz,wz]=weight('rest');
+ // fit
+ if(nt){const mid=(s.fitLo+s.fitHi)/2+wt*5;const half=Math.max(3,(s.fitHi-s.fitLo)/2-wt*6);s.fitLo=Math.round(mid-half);s.fitHi=Math.round(mid+half);L.push(['Fit',`${s.fitLo}–${s.fitHi}`,'up',`You talked to users on <em>${nt} day${nt>1?'s':''}</em>, so the range narrowed.`])}
+ else L.push(['Fit',`${s.fitLo}–${s.fitHi}`,'warn','Still a guess. <em>Nobody talked to a user</em> this week.']);
+ const fit=(s.fitLo+s.fitHi)/2;
+ // product
+ if(nb){const g=Math.round(wb*6);s.product+=g;s.debt+=Math.round(wb*2.5);L.push(['Product','+'+g,'up',`<em>${nb} day${nb>1?'s':''} of Build.</em> Tech debt is now ${s.debt}.`])}
+ else L.push(['Product','+0','warn','<em>Nobody built anything.</em> The bug list noticed.']);
+ // revenue
+ let add=0;
+ if(ns){add=Math.round(ws*9000*(fit/50)*(s.product/50)/100)*100;L.push(['ARR','+'+fmt(add),'up',`<em>${ns} day${ns>1?'s':''} selling</em>, helped by fit around ${Math.round(fit)} and product ${s.product}.`])}
+ else L.push(['ARR','+$0','warn','<em>Nobody sold anything.</em> Customers do not find you on their own yet.']);
+ if(nm){const m=Math.round(wm*2400/100)*100;add+=m;L.push(['ARR','+'+fmt(m),'up','<em>Marketing</em> brought in sign-ups, some of whom pay.'])}
+ const growth=add/s.arr;s.arr+=add;
+ // cash
+ const ad=Math.round(wm*3500);const inc=Math.round(s.arr/52);s.cash+=inc-s.burn-ad;
+ L.push(['Cash',(inc-s.burn-ad<0?'−':'+')+fmt(Math.abs(inc-s.burn-ad)),inc-s.burn-ad<0?'dn':'up',`Rent, servers and noodles cost ${fmt(s.burn)}${ad?`, ads ${fmt(ad)}`:''}. Customers paid ${fmt(inc)}.`]);
+ // raise
+ if(nr){const meet=Math.max(1,Math.round(wr*2));const g=Math.round(wr*12*(growth>.03?1.6:.7));s.interest+=g;L.push(['Investors','+'+g,growth>.03?'up':'warn',growth>.03?`<em>${meet} meetings</em> and the growth to back them up.`:`<em>${meet} meetings.</em> Growth was thin, so mostly "keep in touch".`]);if(growth<=.03){s.mo-=3}}
+ if(nh){const c=Math.ceil(wh*2);L.push(['Hiring',c+' found','up',`<em>${c} candidate${c>1?'s':''}</em>, shown as ranges. Coding somewhere between 8 and 16.`])}
+ // health & morale
+ let dh=nz?Math.round(wz*11):-4, dm=nz?Math.round(wz*6):0;
+ if(nr>=2)dh-=2;
+ if(add>=4000)dm+=3;
+ if(filled<5){dh+=2;dm-=2}
+ s.hp=cl(s.hp+dh,0,100);s.mo=cl(s.mo+dm,0,100);
+ L.push(['Health',(dh>=0?'+':'−')+Math.abs(dh),dh>=0?'up':'dn',nz?`You rested on <em>${nz} day${nz>1?'s':''}</em>.`:'<em>No rest</em> this week.'+(nr>=2?' Pitching is tiring.':'')]);
+ if(dm)L.push(['Morale',(dm>=0?'+':'−')+Math.abs(dm),dm>=0?'up':'dn',add>=4000?'A customer said yes, and the team heard about it.':filled<5?'An empty day felt like slacking. It was.':'Rest helps.']);
+ // diminishing note
+ const counts={};plan.forEach(a=>a&&(counts[a]=(counts[a]||0)+1));
+ const top=Object.entries(counts).sort((a,b)=>b[1]-a[1])[0];
+ s.wk++;
+ // ending checks
+ let end='';
+ if(s.cash<0)end='Out of cash. In the full game you get three clear warnings first, and lifelines that cost you something.';
+ else if(s.hp<=0)end='Health reached zero. You are out for two weeks while the company runs without you.';
+ S=s;hud(S,true);
+ const q=QUOTES[top?top[0]:'rest'];
+ $('#res').innerHTML=`<h3>Week ${s.wk-1} result</h3><ul>${L.map(l=>`<li><b class="${l[2]}">${l[1]}</b><span>${l[0]}: ${l[3]}</span></li>`).join('')}</ul>`+
+  (top&&top[1]>=2?`<p class="note">Day ${top[1]} of ${ACTS[top[0]]} was worth ${Math.round(W[top[1]-1]*100)}% of the first. Spreading out usually pays.</p>`:'')+
+  (end?`<p class="b" style="margin-top:14px"><strong>Run over</strong>${end}</p>`:`<div class="quote"><img src="art/${q[0]}.webp" alt=""><p><b>${q[1]}</b>${q[2]}</p></div>`);
+ if(end){$('#cont').disabled=true}
+}
+$('#cont').addEventListener('click',cont);
+$('#reset').addEventListener('click',()=>{S={...START};plan=[...DEFAULT_PLAN];drawDays();hud(S,false);$('#cont').disabled=false;$('#res').innerHTML='<h3>Week result</h3><p class="empty">Plan your five days and press Continue. You can keep going for as many weeks as the cash lasts.</p>'});
+drawDays();hud(S,false);
+
+/* ---------- share price chart ---------- */
+const svg=$('#px');
+function series(){
+ let seed=20260105;const r=()=>(seed=(seed*16807)%2147483647)/2147483647;
+ const d1=[],m6=[];
+ const D=[[0,2.47],[.2,2.71],[.45,2.54],[.7,2.68],[1,2.62]];
+ const M=[[0,2.62],[.12,2.70],[.3,2.49],[.5,2.55],[.75,2.36],[.92,2.27],[1,2.175]];
+ const interp=(A,t)=>{for(let i=1;i<A.length;i++)if(t<=A[i][0]){const[a,b]=[A[i-1],A[i]];const k=(t-a[0])/(b[0]-a[0]);return a[1]+(b[1]-a[1])*k}return A[A.length-1][1]};
+ for(let i=0;i<=40;i++){const t=i/40;d1.push(interp(D,t)+(i&&i<40?(r()-.5)*.07:0))}
+ for(let i=0;i<=126;i++){const t=i/126;m6.push(interp(M,t)+(i&&i<126?(r()-.5)*.085:0))}
+ return[d1,m6];
+}
+const [D1,M6]=series();
+function draw(){
+ const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
+ const padL=8,padR=8,top=26,bot=28,split=.22,gap=18;
+ const y=v=>top+(2.8-v)/(2.8-1.95)*(h-top-bot);
+ const x1=i=>padL+i/40*((w-padL-padR)*split-gap/2);
+ const x2=i=>padL+(w-padL-padR)*split+gap/2+i/126*((w-padL-padR)*(1-split)-gap/2);
+ const pts=D1.map((v,i)=>[x1(i),y(v)]).concat(M6.map((v,i)=>[x2(i),y(v)]));
+ const d='M'+pts.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join('L');
+ const xs=padL+(w-padL-padR)*split;
+ const cx=x1(40),cy=y(2.62),ex=x2(126),ey=y(2.175);
+ const narrow=w<520;
+ svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+ svg.innerHTML=`<title id="px-t">Sample company value: $2.10B at the offer price, $2.62B at the day-one close, $2.18B when the six-month lock-up ends.</title>
+ <line x1="${padL}" x2="${w-padR}" y1="${y(2.1)}" y2="${y(2.1)}" stroke="#8d7ad6" stroke-dasharray="4 5" stroke-width="1.5"/>
+ <text x="${padL}" y="${y(2.1)+18}">Offer $2.10B</text>
+ <line x1="${xs}" x2="${xs}" y1="${top-8}" y2="${h-bot+4}" stroke="#3b2e5c"/>
+ <text x="${padL}" y="${h-6}">Day one</text>
+ <text x="${xs+gap/2+4}" y="${h-6}">${narrow?'Next 6 months':'The next six months, to the end of the lock-up'}</text>
+ <path class="ln" pathLength="1" stroke-dasharray="1" d="${d}"/>
+ <circle cx="${cx}" cy="${cy}" r="4.5" fill="#45dcc6"/><circle cx="${ex}" cy="${ey}" r="4.5" fill="#45dcc6"/>
+ <text class="lab" x="${cx+8}" y="${top-8}">Close $2.62B</text>
+ <text class="lab" x="${ex}" y="${ey+22}" text-anchor="end">Six months $2.18B</text>`;
+ const ln=svg.querySelector('.ln');
+ ln.style.strokeDashoffset=(reduce||done)?'0':svg.classList.contains('go')?'':'1';
+}
+let done=false;
+const ro=new ResizeObserver(draw);ro.observe(svg);
+function play(){if(reduce){done=true;draw();return}done=false;svg.classList.remove('go');draw();void svg.getBoundingClientRect();svg.classList.add('go');setTimeout(()=>{done=true},7100)}
+const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){play();io.disconnect()}},{threshold:.4});io.observe(svg);
+$('#replay').addEventListener('click',play);
+}
+</script>
+</body>
+</html>

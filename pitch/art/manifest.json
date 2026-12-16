@@ -1,0 +1,338 @@
+{
+ "about": "Pictures used by the pitch page. Each is a copy or a smaller copy of the source file; the source carries its own provenance in art/v2/manifest.json.",
+ "files": {
+  "cofounder-cto-full-720.webp": {
+   "source": "art/v2/web/cofounder-cto-full.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 35238
+  },
+  "cofounder-cto-full.webp": {
+   "source": "art/v2/web/cofounder-cto-full.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 77116
+  },
+  "designer-720.webp": {
+   "source": "art/v2/web/designer.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 38884
+  },
+  "designer.webp": {
+   "source": "art/v2/web/designer.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 90782
+  },
+  "enterprise-customer-720.webp": {
+   "source": "art/v2/web/enterprise-customer.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 40710
+  },
+  "enterprise-customer.webp": {
+   "source": "art/v2/web/enterprise-customer.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 88526
+  },
+  "event-scandal-720.webp": {
+   "source": "art/v2/web/event-scandal.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 44024
+  },
+  "event-scandal.webp": {
+   "source": "art/v2/web/event-scandal.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 95436
+  },
+  "giant-ceo-720.webp": {
+   "source": "art/v2/web/giant-ceo.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 37388
+  },
+  "giant-ceo.webp": {
+   "source": "art/v2/web/giant-ceo.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 90330
+  },
+  "hero-tall-720.webp": {
+   "source": "art/v2/web/hero-tall.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 51380,
+   "note": "recopied 17 Dec 2026 after the source sky was softened"
+  },
+  "hero-tall.webp": {
+   "source": "art/v2/web/hero-tall.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 117452,
+   "note": "recopied 17 Dec 2026 after the source sky was softened"
+  },
+  "hero-wide-1280.webp": {
+   "source": "art/v2/web/hero-wide.webp",
+   "process": "resized to 1280 px wide, Lanczos, WebP q80-82",
+   "w": 1280,
+   "h": 720,
+   "bytes": 63134,
+   "note": "recopied 17 Dec 2026 after the source sky was softened"
+  },
+  "hero-wide.webp": {
+   "source": "art/v2/web/hero-wide.webp",
+   "process": "unchanged copy",
+   "w": 1920,
+   "h": 1080,
+   "bytes": 144238,
+   "note": "recopied 17 Dec 2026 after the source sky was softened"
+  },
+  "intern-720.webp": {
+   "source": "art/v2/web/intern.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 41404
+  },
+  "intern.webp": {
+   "source": "art/v2/web/intern.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 94000
+  },
+  "investor-friendly-720.webp": {
+   "source": "art/v2/web/investor-friendly.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 52336
+  },
+  "investor-friendly.webp": {
+   "source": "art/v2/web/investor-friendly.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 113768
+  },
+  "investor-shark-720.webp": {
+   "source": "art/v2/web/investor-shark.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 33794
+  },
+  "investor-shark.webp": {
+   "source": "art/v2/web/investor-shark.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 75120
+  },
+  "minor-mum-720.webp": {
+   "source": "art/v2/web/minor-mum.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 52666
+  },
+  "minor-mum.webp": {
+   "source": "art/v2/web/minor-mum.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 119610
+  },
+  "ml-engineer-720.webp": {
+   "source": "art/v2/web/ml-engineer.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 30696
+  },
+  "ml-engineer.webp": {
+   "source": "art/v2/web/ml-engineer.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 72630
+  },
+  "office-1-apartment-b-640.webp": {
+   "source": "art/v2/web/office-1-apartment-b.webp",
+   "process": "resized to 640 px wide, Lanczos, WebP q80-82",
+   "w": 640,
+   "h": 640,
+   "bytes": 71608
+  },
+  "office-1-apartment-b.webp": {
+   "source": "art/v2/web/office-1-apartment-b.webp",
+   "process": "unchanged copy",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 129840
+  },
+  "office-1-apartment-c-640.webp": {
+   "source": "art/v2/web/office-1-apartment-c.webp",
+   "process": "resized to 640 px wide, Lanczos, WebP q80-82",
+   "w": 640,
+   "h": 640,
+   "bytes": 72232
+  },
+  "office-1-apartment-c.webp": {
+   "source": "art/v2/web/office-1-apartment-c.webp",
+   "process": "unchanged copy",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 130920
+  },
+  "office-2-coworking-a-640.webp": {
+   "source": "art/v2/web/office-2-coworking-a.webp",
+   "process": "resized to 640 px wide, Lanczos, WebP q80-82",
+   "w": 640,
+   "h": 640,
+   "bytes": 71326
+  },
+  "office-2-coworking-a.webp": {
+   "source": "art/v2/web/office-2-coworking-a.webp",
+   "process": "unchanged copy",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 141372
+  },
+  "office-2-coworking-c-640.webp": {
+   "source": "art/v2/web/office-2-coworking-c.webp",
+   "process": "resized to 640 px wide, Lanczos, WebP q80-82",
+   "w": 640,
+   "h": 640,
+   "bytes": 73088
+  },
+  "office-2-coworking-c.webp": {
+   "source": "art/v2/web/office-2-coworking-c.webp",
+   "process": "unchanged copy",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 143518
+  },
+  "office-3-loft-a-640.webp": {
+   "source": "art/v2/web/office-3-loft-a.webp",
+   "process": "resized to 640 px wide, Lanczos, WebP q80-82",
+   "w": 640,
+   "h": 640,
+   "bytes": 65946
+  },
+  "office-3-loft-a.webp": {
+   "source": "art/v2/web/office-3-loft-a.webp",
+   "process": "unchanged copy",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 157746
+  },
+  "office-3-loft-c-640.webp": {
+   "source": "art/v2/web/office-3-loft-c.webp",
+   "process": "resized to 640 px wide, Lanczos, WebP q80-82",
+   "w": 640,
+   "h": 640,
+   "bytes": 66504
+  },
+  "office-3-loft-c.webp": {
+   "source": "art/v2/web/office-3-loft-c.webp",
+   "process": "unchanged copy",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 157538
+  },
+  "office-4-hq-a-640.webp": {
+   "source": "art/v2/web/office-4-hq-a.webp",
+   "process": "resized to 640 px wide, Lanczos, WebP q80-82",
+   "w": 640,
+   "h": 640,
+   "bytes": 86774
+  },
+  "office-4-hq-a.webp": {
+   "source": "art/v2/web/office-4-hq-a.webp",
+   "process": "unchanged copy",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 191712
+  },
+  "office-4-hq-c-640.webp": {
+   "source": "art/v2/web/office-4-hq-c.webp",
+   "process": "resized to 640 px wide, Lanczos, WebP q80-82",
+   "w": 640,
+   "h": 640,
+   "bytes": 86558
+  },
+  "office-4-hq-c.webp": {
+   "source": "art/v2/web/office-4-hq-c.webp",
+   "process": "unchanged copy",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 186830
+  },
+  "rival-ceo-720.webp": {
+   "source": "art/v2/web/rival-ceo.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 25140
+  },
+  "rival-ceo.webp": {
+   "source": "art/v2/web/rival-ceo.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 56762
+  },
+  "sales-lead-720.webp": {
+   "source": "art/v2/web/sales-lead.webp",
+   "process": "resized to 720 px wide, Lanczos, WebP q80-82",
+   "w": 720,
+   "h": 1280,
+   "bytes": 49354
+  },
+  "sales-lead.webp": {
+   "source": "art/v2/web/sales-lead.webp",
+   "process": "unchanged copy",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 122888
+  },
+  "trailer-a-table-1280.webp": {
+   "source": "art/v2/web/trailer-a-table.webp",
+   "process": "resized to 1280 px wide, Lanczos, WebP q80-82",
+   "w": 1280,
+   "h": 720,
+   "bytes": 34954
+  },
+  "trailer-a-table-tall.webp": {
+   "source": "art/v2/web/trailer-a-table.webp",
+   "process": "crop x 612-1220, full height, WebP q84",
+   "w": 608,
+   "h": 1080,
+   "bytes": 15736
+  },
+  "trailer-a-table.webp": {
+   "source": "art/v2/web/trailer-a-table.webp",
+   "process": "unchanged copy",
+   "w": 1920,
+   "h": 1080,
+   "bytes": 69668
+  }
+ }
+}

@@ -1,0 +1,321 @@
+{
+  "title": "Founder Mode artwork",
+  "count": 35,
+  "images": [
+    {
+      "name": "founder-first-timer",
+      "file": "web/founder-first-timer.webp",
+      "original": "originals/founder-first-timer.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated first-time founder, a young woman with a messy bun and dark hoodie, smiling hopefully over a laptop.",
+      "xayvia_id": "3da498e4-65e1-4590-a4f5-c9f4a4476847"
+    },
+    {
+      "name": "founder-repeat",
+      "file": "web/founder-repeat.webp",
+      "original": "originals/founder-repeat.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated second-time founder, a man in his forties with a greying beard and rolled sleeves, wearing a knowing half-smile.",
+      "xayvia_id": "095f693d-75c8-4d3d-aec4-42940e7b2eb4"
+    },
+    {
+      "name": "founder-bigtech",
+      "file": "web/founder-bigtech.webp",
+      "original": "originals/founder-bigtech.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated ex big tech founder in a fleece vest over a button-down shirt, with a polished, slightly nervous smile.",
+      "xayvia_id": "6498dd08-9aee-4fb8-872f-20c462a40408"
+    },
+    {
+      "name": "founder-researcher",
+      "file": "web/founder-researcher.webp",
+      "original": "originals/founder-researcher.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated PhD dropout founder with curly red hair, round glasses and a cardigan, lost in thought.",
+      "xayvia_id": "47b016ba-5b5f-468f-937e-2d943b1dd6b8"
+    },
+    {
+      "name": "founder-banker",
+      "file": "web/founder-banker.webp",
+      "original": "originals/founder-banker.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated ex-banker founder in a blue blazer with wavy brown hair, arms crossed, giving a sharp assessing look.",
+      "xayvia_id": "ebc0740e-c4f1-4f9a-919e-71c83480cd9b"
+    },
+    {
+      "name": "founder-dropout",
+      "file": "web/founder-dropout.webp",
+      "original": "originals/founder-dropout.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated college dropout hacker with shaggy hair, flannel shirt and earbuds round his neck, grinning mischievously.",
+      "xayvia_id": "86c476ce-d461-43c5-8c9c-3282a1c6b18e"
+    },
+    {
+      "name": "cofounder-cto",
+      "file": "web/cofounder-cto.webp",
+      "original": "originals/cofounder-cto.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated CTO co-founder with a black bob, black turtleneck and headphones round her neck, looking deadpan.",
+      "xayvia_id": "ce2f71d7-86c6-41c9-b20e-e502854eab0f"
+    },
+    {
+      "name": "investor-friendly",
+      "file": "web/investor-friendly.webp",
+      "original": "originals/investor-friendly.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated friendly angel investor, a silver-haired man in round glasses and a cream cable-knit sweater, smiling warmly.",
+      "xayvia_id": "99703adb-a4c0-4715-8fc1-1c5bd0b59710"
+    },
+    {
+      "name": "investor-shark",
+      "file": "web/investor-shark.webp",
+      "original": "originals/investor-shark.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated venture capitalist in a charcoal blazer and gold hoop earrings, with a cool, calculating smile.",
+      "xayvia_id": "0affcecd-7932-4d02-a786-89693f002611"
+    },
+    {
+      "name": "rival-ceo",
+      "file": "web/rival-ceo.webp",
+      "original": "originals/rival-ceo.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated rival startup CEO with slicked blond hair and a grey overshirt, smirking with his chin raised.",
+      "xayvia_id": "cedf9fca-c98a-4dfd-90b7-420101c83e85"
+    },
+    {
+      "name": "ml-engineer",
+      "file": "web/ml-engineer.webp",
+      "original": "originals/ml-engineer.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated machine learning engineer with twists, glasses and an olive hoodie, holding a mug of coffee.",
+      "xayvia_id": "5ba874e9-7450-411d-98bd-cc6699ddee89"
+    },
+    {
+      "name": "sales-lead",
+      "file": "web/sales-lead.webp",
+      "original": "originals/sales-lead.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated sales lead with a ginger beard and an earpiece, beaming and giving a thumbs-up.",
+      "xayvia_id": "c6c14dbc-f9b1-44d9-a5e5-7e6af963c518"
+    },
+    {
+      "name": "designer",
+      "file": "web/designer.webp",
+      "original": "originals/designer.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated product designer with bleached short hair, a mustard sweater and a pencil behind one ear, looking wryly amused.",
+      "xayvia_id": "753550f2-c90b-4108-bbb4-cbc6d199ceab"
+    },
+    {
+      "name": "growth-marketer",
+      "file": "web/growth-marketer.webp",
+      "original": "originals/growth-marketer.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated growth marketer with a blonde ponytail and pink jacket, filming on her phone with a huge smile.",
+      "xayvia_id": "697d18f5-b2e1-44c3-a946-616689f90796"
+    },
+    {
+      "name": "ops-lead",
+      "file": "web/ops-lead.webp",
+      "original": "originals/ops-lead.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated operations lead with salt-and-pepper hair and reading glasses on a beaded chain, calm and unflappable.",
+      "xayvia_id": "3acfc3fc-adfb-4e92-a618-fcd0b27df192"
+    },
+    {
+      "name": "intern",
+      "file": "web/intern.webp",
+      "original": "originals/intern.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated intern with long black hair and a fringe in a white hoodie, smiling knowingly.",
+      "xayvia_id": "e81516a2-8975-45cc-862e-fa64e54f6dd4"
+    },
+    {
+      "name": "journalist",
+      "file": "web/journalist.webp",
+      "original": "originals/journalist.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated tech journalist in a tweed jacket holding a notebook and pen, with a sceptical squint.",
+      "xayvia_id": "ac282926-f11e-4872-a7d4-39e371e16ce1"
+    },
+    {
+      "name": "enterprise-customer",
+      "file": "web/enterprise-customer.webp",
+      "original": "originals/enterprise-customer.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated enterprise customer, a bald older man with a white moustache in a grey suit, arms folded and unconvinced.",
+      "xayvia_id": "a1df6fb2-a086-4ba6-9331-257dfe09eb6f"
+    },
+    {
+      "name": "giant-ceo",
+      "file": "web/giant-ceo.webp",
+      "original": "originals/giant-ceo.png",
+      "width": 512,
+      "height": 512,
+      "alt": "Illustrated chief executive of a huge tech company with a silver bob and cream high-neck knit, serene and quietly menacing.",
+      "xayvia_id": "d075f130-48bb-478f-b807-924c8f90d3ad"
+    },
+    {
+      "name": "office-1-apartment",
+      "file": "web/office-1-apartment.webp",
+      "original": "originals/office-1-apartment.png",
+      "width": 1600,
+      "height": 900,
+      "alt": "A cramped apartment at night with a kitchen table holding a laptop, cables and a pizza box: the startup's first office.",
+      "xayvia_id": "f2809115-5f3e-40d8-9996-450404ef88a7"
+    },
+    {
+      "name": "office-2-coworking",
+      "file": "web/office-2-coworking.webp",
+      "original": "originals/office-2-coworking.png",
+      "width": 1600,
+      "height": 900,
+      "alt": "A dim coworking space at dusk with one rented desk, two laptops and a city skyline through tall windows.",
+      "xayvia_id": "1640e809-2e69-432d-a28e-4e4013862544"
+    },
+    {
+      "name": "office-3-loft",
+      "file": "web/office-3-loft.webp",
+      "original": "originals/office-3-loft.png",
+      "width": 1600,
+      "height": 900,
+      "alt": "A brick warehouse loft office at night with a long shared desk, a ping-pong table and arched factory windows.",
+      "xayvia_id": "f6ad8fbf-29ab-43e8-9cf8-57976d2ce45b"
+    },
+    {
+      "name": "office-4-hq",
+      "file": "web/office-4-hq.webp",
+      "original": "originals/office-4-hq.png",
+      "width": 1600,
+      "height": 900,
+      "alt": "A gleaming headquarters atrium at night with a glass conference table, a living plant wall and a bay view.",
+      "xayvia_id": "854ccced-7e24-4e80-8cde-6e23c618fcd8"
+    },
+    {
+      "name": "event-cofounder-fight",
+      "file": "web/event-cofounder-fight.webp",
+      "original": "originals/event-cofounder-fight.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "The founder pleads with open hands while the CTO stands with arms crossed across a cluttered kitchen table.",
+      "xayvia_id": "61021700-1767-4f76-8bd6-a2f8e21f638d"
+    },
+    {
+      "name": "event-scandal",
+      "file": "web/event-scandal.webp",
+      "original": "originals/event-scandal.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "The founder stands among a dozen buzzing phones while press photographers flash cameras outside the window.",
+      "xayvia_id": "666f72d4-2fd1-40b2-88f8-24c76a277b1d"
+    },
+    {
+      "name": "event-demo-day",
+      "file": "web/event-demo-day.webp",
+      "original": "originals/event-demo-day.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "The founder pitches on a spotlit stage in front of a blank violet screen as two investors watch from the audience.",
+      "xayvia_id": "7d285d7e-b6f3-43f1-a097-6c4869d53bdc"
+    },
+    {
+      "name": "event-boardroom",
+      "file": "web/event-boardroom.webp",
+      "original": "originals/event-boardroom.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "A tense board meeting: the founder sits between a predatory-smiling investor and a sympathetic one.",
+      "xayvia_id": "87ef8e6d-6c6f-483c-ac51-621d557b1aa6"
+    },
+    {
+      "name": "event-burnout",
+      "file": "web/event-burnout.webp",
+      "original": "originals/event-burnout.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "The founder asleep on her folded arms at a desk at 3am under a blanket, beside a laptop and a cold mug.",
+      "xayvia_id": "ddb6588a-24ab-4c47-85c9-06160a18a44c"
+    },
+    {
+      "name": "event-gpu-bill",
+      "file": "web/event-gpu-bill.webp",
+      "original": "originals/event-gpu-bill.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "The ML engineer holds up an absurdly long invoice that unrolls out the door while the founder covers her mouth in horror.",
+      "xayvia_id": "8d6f51e0-a48d-41df-a8f3-c5f4c673d70d"
+    },
+    {
+      "name": "event-giant-offer",
+      "file": "web/event-giant-offer.webp",
+      "original": "originals/event-giant-offer.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "Across an enormous empty table, the big tech chief executive slides a blank folder towards the small founder.",
+      "xayvia_id": "1af6f30f-8d5d-4771-ba13-e5b07275f1c8"
+    },
+    {
+      "name": "event-launch-crash",
+      "file": "web/event-launch-crash.webp",
+      "original": "originals/event-launch-crash.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "The team pops sparkling wine to celebrate launch, oblivious to the red warning screens behind them.",
+      "xayvia_id": "8288852f-a86e-4f2c-90f3-d6461383a1e2"
+    },
+    {
+      "name": "ending-ipo",
+      "file": "web/ending-ipo.webp",
+      "original": "originals/ending-ipo.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "The founder throws an arm up as confetti rains on a trading floor, with the CTO and ML engineer celebrating beside her.",
+      "xayvia_id": "2b99a73f-a170-4564-bbda-758352fc70f3"
+    },
+    {
+      "name": "ending-acquired",
+      "file": "web/ending-acquired.webp",
+      "original": "originals/ending-acquired.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "The founder shakes hands with the big tech chief executive over a signed folder at dusk.",
+      "xayvia_id": "f6cc57d4-e4c4-439c-96bc-976a5b8bf944"
+    },
+    {
+      "name": "ending-bankrupt",
+      "file": "web/ending-bankrupt.webp",
+      "original": "originals/ending-bankrupt.png",
+      "width": 800,
+      "height": 1000,
+      "alt": "The founder packs a plant, a mug and hoodies into a box in an empty office, with a rueful half-smile.",
+      "xayvia_id": "f2373bad-1c47-467a-a890-65843037d519"
+    },
+    {
+      "name": "hero",
+      "file": "web/hero.webp",
+      "original": "originals/hero.png",
+      "width": 1600,
+      "height": 900,
+      "alt": "The first-time founder holds a laptop in the foreground with her team and investors behind her and the San Francisco skyline at dusk; empty space on the left.",
+      "xayvia_id": "3278543a-c15a-4c31-afb7-506268af035b"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+.DS_Store
+node_modules/
+.vercel/
+.env*
+.impeccable/
+# Rebuilt by build-release.sh
+release/
+# Large working files, kept on the owner's computer only
+art/originals/
+art/v2/originals/
+art/v2/work/
+archive/v1/art/
+archive/v1/release/
+demo/screenshots/
+trailer/landscape/
+trailer/clips/
+trailer/captures/
+trailer/build/**/*.mp4
+trailer/build/**/*.mov
+trailer/build/**/*.png
+trailer/build/**/*.jpg
+trailer/build/**/*.webp
+trailer/build/**/*.wav
+trailer/build/**/frames/

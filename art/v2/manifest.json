@@ -1,0 +1,2925 @@
+{
+ "version": 2,
+ "coords": "All x,y,w,h are fractions 0..1 of the image width and height. focal=[x,y]. face=[x,y,w,h] box round the face (or the pair of faces). faceSquare=[x,y,w,h] suggested square crop round the face. calm=[x,y,w,h] even-tone area for text; text says which ink reads on it (dark = #16261F, white = #FAFBF8); textContrast is the WCAG ratio.",
+ "assets": {
+  "founder-first-timer": {
+   "src": "art/v2/web/founder-first-timer.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 111450,
+   "webpQuality": 86,
+   "use": "founder",
+   "alt": "Maya, a young founder in an oversized denim jacket, sits on a pale yellow wall outside an Oakland laundromat, a closed laptop on her knees, looking off with anxious concentration.",
+   "original": "art/v2/originals/founder-first-timer.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "01f0318a-ee33-4289-a268-f07953150b4a",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Three-quarter figure: Maya, a Mexican-American woman of about 26, round face, thick dark eyebrows, dark hair in a low ponytail, an oversized faded denim jacket over a grey t-shirt, black jeans, canvas shoes. She sits on a low pale yellow stucco wall outside a small laundromat in Oakland, a tote bag of library books beside her, a closed laptop on her knees, leaning forward, looking off to the right with earnest, slightly anxious concentration, not smiling. Behind her: plain laundromat glass, a green pepper tree, deep blue sky. Head about one ninth of the picture height, left half, upper 55 percent. The lower 40 percent is the flat sunlit pale yellow stucco of the wall close to the viewer, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.379,
+    0.145,
+    0.097,
+    0.055
+   ],
+   "focal": [
+    0.427,
+    0.172
+   ],
+   "faceSquare": [
+    0.3004,
+    0.101,
+    0.2542,
+    0.143
+   ],
+   "calm": [
+    0,
+    0.544,
+    1,
+    0.456
+   ],
+   "calmColour": "#F7DFA1",
+   "text": "dark",
+   "textContrast": 12.04
+  },
+  "founder-repeat": {
+   "src": "art/v2/web/founder-repeat.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 73554,
+   "webpQuality": 86,
+   "use": "founder",
+   "alt": "Marcus, a grey-bearded founder in a chambray shirt, sits on a pickup tailgate above the ocean at Half Moon Bay with a coffee, giving a rueful half-smile.",
+   "original": "art/v2/originals/founder-repeat.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "79246421-456b-4b8e-afd8-1b05fff5eee3",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Three-quarter figure: Marcus, a Black man of about 44, close-cropped greying hair and a short grey beard, sleeves of a chambray shirt rolled up, an expensive old watch, worn boots. He sits on the open tailgate of a dusty pickup in a pull-out above the ocean at Half Moon Bay, a paper coffee cup in one hand, looking at us sideways with a knowing, rueful half-smile. Head about one ninth of the picture height, right half, upper 55 percent. The lower 40 percent is the flat slate-blue side panel of the pickup truck, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.632,
+    0.119,
+    0.115,
+    0.065
+   ],
+   "focal": [
+    0.69,
+    0.151
+   ],
+   "faceSquare": [
+    0.5393,
+    0.067,
+    0.3004,
+    0.169
+   ],
+   "calm": [
+    0,
+    0.542,
+    1,
+    0.458
+   ],
+   "calmColour": "#4D6A8C",
+   "text": "white",
+   "textContrast": 5.38
+  },
+  "founder-bigtech": {
+   "src": "art/v2/web/founder-bigtech.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 103392,
+   "webpQuality": 86,
+   "use": "founder",
+   "alt": "Daniel, in a fleece vest and chinos, stands by an empty bike rack on a tech campus lawn holding a lunch box, looking politely lost.",
+   "original": "art/v2/originals/founder-bigtech.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "284ae753-e546-41c1-8027-9d4f4737ac2c",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Three-quarter figure: Daniel, a Korean-American man of about 34, neat short hair, a fleece vest over a pale button-down shirt, chinos, a reusable lunch box in one hand. He stands alone beside an empty rack of plain campus bicycles at the edge of a big tech campus in Mountain View, looking at us with a polite, slightly lost expression. Clipped lawn, distant low glass buildings. Head about one ninth of the picture height, centre, upper 55 percent. The lower 40 percent is a flat primary-blue painted bike lane, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.462,
+    0.125,
+    0.091,
+    0.051
+   ],
+   "focal": [
+    0.508,
+    0.15
+   ],
+   "faceSquare": [
+    0.3892,
+    0.084,
+    0.2366,
+    0.1331
+   ],
+   "calm": [
+    0,
+    0.635,
+    1,
+    0.365
+   ],
+   "calmColour": "#3F95E0",
+   "text": "dark",
+   "textContrast": 4.95
+  },
+  "founder-researcher": {
+   "src": "art/v2/web/founder-researcher.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 125286,
+   "webpQuality": 86,
+   "use": "founder",
+   "alt": "Elsa, with curly red hair and round glasses, stands on concrete lab steps in the Berkeley hills holding a thick printout to her chest, lost in thought.",
+   "original": "art/v2/originals/founder-researcher.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "f70c44c3-d444-4a3d-b512-977379758ba4",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Three-quarter figure: Elsa, a German-born white woman of about 31, curly red hair tied up loosely, round glasses, a long oatmeal cardigan over a black t-shirt. She stands on the steps of an old concrete lab building in the Berkeley hills, eucalyptus behind, holding a thick stapled printout to her chest, lost in thought, looking past us. Head about one ninth of the picture height, left third, upper 55 percent. The lower 40 percent is a flat ochre-yellow painted wall, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.221,
+    0.122,
+    0.219,
+    0.123
+   ],
+   "focal": [
+    0.331,
+    0.183
+   ],
+   "faceSquare": [
+    0.0458,
+    0.0234,
+    0.5694,
+    0.3203
+   ],
+   "calm": [
+    0,
+    0.583,
+    1,
+    0.417
+   ],
+   "calmColour": "#EAB953",
+   "text": "dark",
+   "textContrast": 8.69
+  },
+  "founder-banker": {
+   "src": "art/v2/web/founder-banker.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 112718,
+   "webpQuality": 86,
+   "use": "founder",
+   "alt": "Sofia, in a tailored navy suit, stands with arms crossed at the top of a steep San Francisco stair street, the bay far below, giving a sharp look.",
+   "original": "art/v2/originals/founder-banker.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "83e6420e-56bd-4ce6-8738-b3f54bab4c62",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Three-quarter figure: Sofia, an Italian-American woman of about 36, shoulder-length wavy brown hair, a tailored navy blazer over a white shirt, slim trousers, arms crossed. She stands at the top of a steep stair street in Pacific Heights, the bay far below behind her, giving us a sharp assessing look, chin slightly down. Head about one ninth of the picture height, right third, upper 55 percent. The lower 40 percent is a flat navy-blue painted garage door, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.628,
+    0.097,
+    0.191,
+    0.107
+   ],
+   "focal": [
+    0.724,
+    0.15
+   ],
+   "faceSquare": [
+    0.4752,
+    0.0108,
+    0.4966,
+    0.2793
+   ],
+   "calm": [
+    0,
+    0.596,
+    1,
+    0.404
+   ],
+   "calmColour": "#274164",
+   "text": "white",
+   "textContrast": 9.98
+  },
+  "founder-dropout": {
+   "src": "art/v2/web/founder-dropout.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 89404,
+   "webpQuality": 86,
+   "use": "founder",
+   "alt": "Jesse, a teenager in an oversized flannel shirt, sits on the lip of an empty skate bowl in Santa Cruz typing on a laptop, glancing up mischievously.",
+   "original": "art/v2/originals/founder-dropout.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "d6716ff6-9eab-4c8f-a62c-1cc43c11525e",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Seen from slightly above: Jesse, a Korean-American man of about 19, shaggy black hair, an oversized checked flannel shirt over a t-shirt, wired earbuds round his neck, a laptop open on his knees. He sits on the lip of an empty concrete skate bowl at a skatepark in Santa Cruz, typing, glancing up at us with a quick, mischievous look, mouth closed. Head about one eighth of the picture height, left half, upper 55 percent. The lower 40 percent is the flat sunlit orange-painted side of a skate ramp, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.26,
+    0.1,
+    0.16,
+    0.1
+   ],
+   "focal": [
+    0.34,
+    0.15
+   ],
+   "faceSquare": [
+    0.1089,
+    0.02,
+    0.4622,
+    0.26
+   ],
+   "calm": [
+    0,
+    0.549,
+    1,
+    0.451
+   ],
+   "calmColour": "#F57E2F",
+   "text": "dark",
+   "textContrast": 5.94
+  },
+  "cofounder-cto": {
+   "src": "art/v2/web/cofounder-cto.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 69876,
+   "webpQuality": 86,
+   "use": "cast portrait (Hana Vos, CTO)",
+   "alt": "Hana, short black hair, black rollneck, headphones round her neck, sits on a pink stucco ledge above a turquoise pool hugging a laptop, looking at you.",
+   "original": "art/v2/originals/cofounder-cto.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "8072ef26-e4f4-4438-8113-05cf45d8378d",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Hana, the same woman as the first reference: East Asian, early thirties, short straight black hair cut at the jaw, black rollneck, black over-ear headphones round her neck. She sits sideways on the low pale pink wall beside the pool of a rented house in Palo Alto, a closed plain grey laptop under one arm, turned three-quarters toward us, level dry look, mouth closed. Cypress and blue sky behind. Her head is about one sixth of the picture height, on the left third, upper 55 percent. The lower 40 percent is the flat turquoise surface of the pool in shade, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.227,
+    0.141,
+    0.2,
+    0.113
+   ],
+   "focal": [
+    0.327,
+    0.197
+   ],
+   "faceSquare": [
+    0.0658,
+    0.0506,
+    0.5223,
+    0.2938
+   ],
+   "calm": [
+    0,
+    0.706,
+    1,
+    0.294
+   ],
+   "calmColour": "#4AC1CE",
+   "text": "dark",
+   "textContrast": 7.37
+  },
+  "cofounder-cto-full": {
+   "src": "art/v2/web/cofounder-cto-full.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 77116,
+   "webpQuality": 86,
+   "use": "cast extra (Hana full figure, approved frame)",
+   "alt": "Hana stands full length on a pool terrace by a pink house, arms folded, black rollneck and headphones, cypresses behind.",
+   "original": "art/v2/originals/cofounder-cto-full.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "db6ab185-37d3-4251-9885-63aad5ca68e5",
+   "prompt": "Contemporary painting of California at noon in the style of the reference: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise, no outlines. A woman in her early thirties, East Asian, short straight black hair cut at the jaw, black rollneck sweater, black over-ear headphones resting round her neck, wide black trousers, white trainers. She leans against the edge of an open garage door of a pale pink stucco house, arms folded, weight on one leg, looking slightly off to the side with a dry, level expression, not smiling. Inside the shaded garage: a folding table with a closed plain grey laptop with no logo, metal shelving. Outside: deep blue sky, one tall cypress. Figure occupies the upper 55 percent, full figure. The lower 40 percent is an empty, calm, flat area of pale sunlit concrete driveway with one long diagonal shadow, nothing else. No text, no letters, no logos anywhere. No purple, no neon, no glow.",
+   "face": [
+    0.299,
+    0.176,
+    0.08,
+    0.045
+   ],
+   "focal": [
+    0.339,
+    0.198
+   ],
+   "faceSquare": [
+    0.235,
+    0.14,
+    0.208,
+    0.117
+   ],
+   "calm": [
+    0.0,
+    0.62,
+    1.0,
+    0.38
+   ],
+   "calmSetByHand": true,
+   "calmColour": "#ECE0D2",
+   "text": "dark",
+   "textContrast": 12.14,
+   "calmIsBeige": true
+  },
+  "cofounder-cto-hurt": {
+   "src": "art/v2/web/cofounder-cto-hurt.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 72406,
+   "webpQuality": 86,
+   "use": "cast mood (Hana hurt)",
+   "alt": "Hana on the pink ledge above the pool, looking away with lowered eyes, lips pressed together.",
+   "original": "art/v2/originals/cofounder-cto-hurt.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "00e628bb-f155-47e2-8127-77fc5f430f3a",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical framing, camera, pose, body, hands, laptop, clothes, headphones, hair, wall, pool, cypress, sky, light and colours. Only change Hana's facial expression and the tilt of her head very slightly: she looks hurt and withdrawn, eyes lowered and turned away from us, lips pressed together, a small tightness at the jaw. Understated, no tears. No text, no letters, no logos.",
+   "face": [
+    0.227,
+    0.154,
+    0.197,
+    0.111
+   ],
+   "focal": [
+    0.326,
+    0.209
+   ],
+   "faceSquare": [
+    0.069,
+    0.0652,
+    0.5131,
+    0.2886
+   ],
+   "calm": [
+    0,
+    0.706,
+    1,
+    0.294
+   ],
+   "calmColour": "#46C0CC",
+   "text": "dark",
+   "textContrast": 7.27
+  },
+  "cofounder-cto-pleased": {
+   "src": "art/v2/web/cofounder-cto-pleased.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 70614,
+   "webpQuality": 86,
+   "use": "cast mood (Hana pleased)",
+   "alt": "Hana on the pink ledge above the pool, a small closed-mouth smile, eyes on you.",
+   "original": "art/v2/originals/cofounder-cto-pleased.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "caaa4114-1df9-4790-a64c-1a446a226096",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical framing, camera, pose, body, hands, laptop, clothes, headphones, hair, wall, pool, cypress, sky, light and colours. Only change Hana's facial expression and the tilt of her head very slightly: she is quietly pleased, a small genuine closed-mouth smile at one corner, eyes on us, eyebrows relaxed. Understated, not a grin. No text, no letters, no logos.",
+   "face": [
+    0.208,
+    0.144,
+    0.206,
+    0.116
+   ],
+   "focal": [
+    0.311,
+    0.202
+   ],
+   "faceSquare": [
+    0.0429,
+    0.0512,
+    0.5362,
+    0.3016
+   ],
+   "calm": [
+    0,
+    0.706,
+    1,
+    0.294
+   ],
+   "calmColour": "#4CC0CB",
+   "text": "dark",
+   "textContrast": 7.29
+  },
+  "investor-friendly": {
+   "src": "art/v2/web/investor-friendly.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 113768,
+   "webpQuality": 86,
+   "use": "cast portrait (Walt Pemberly, angel)",
+   "alt": "Walt, an older man in a cream cable sweater, sits on a wooden bench under an oak, leaning forward kindly.",
+   "original": "art/v2/originals/investor-friendly.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "0594543f-762a-4ba2-9de3-8216d16b9443",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Walt, a white man of about 68, soft build, silver hair, round tortoiseshell glasses, cream cable-knit sweater, gardening gloves tucked in a pocket. He sits on a weathered teak bench under a big oak in his Los Altos Hills garden, elbows on knees, leaning toward us, kind and slightly tired, a small honest half-smile, not grinning. Dry golden hills far behind. Head about one sixth of the picture height, centred, upper 55 percent. The lower 40 percent is the flat green lawn in full sun, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.376,
+    0.167,
+    0.216,
+    0.122
+   ],
+   "focal": [
+    0.484,
+    0.228
+   ],
+   "faceSquare": [
+    0.202,
+    0.0694,
+    0.5639,
+    0.3172
+   ],
+   "calm": [
+    0,
+    0.617,
+    1,
+    0.383
+   ],
+   "calmColour": "#8AA25C",
+   "text": "dark",
+   "textContrast": 5.56
+  },
+  "investor-shark": {
+   "src": "art/v2/web/investor-shark.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 75120,
+   "webpQuality": 86,
+   "use": "cast portrait (Della Strand, Kilnworth)",
+   "alt": "Della, short natural hair, charcoal blazer, sits at a white poolside table with a glass of water and one sheet of paper, unimpressed.",
+   "original": "art/v2/originals/investor-shark.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "f1777e29-2b58-4559-8214-4a506f2a4fc5",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Della, a Black woman of about 45, close-cropped natural hair, sharp charcoal blazer over a white top, small gold hoops, sunglasses pushed up. She sits at a round white poolside table at a Woodside house, one hand resting flat on a single sheet of paper, the other holding a glass of water, cool appraising look straight at us, no smile. Hard cypress shadows, blue pool edge behind her. Head about one sixth of the picture height, right third, upper 55 percent. The lower 40 percent is the flat white tabletop close to the viewer, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.623,
+    0.145,
+    0.215,
+    0.121
+   ],
+   "focal": [
+    0.731,
+    0.205
+   ],
+   "faceSquare": [
+    0.4407,
+    0.0482,
+    0.5593,
+    0.3146
+   ],
+   "calm": [
+    0,
+    0.583,
+    1,
+    0.417
+   ],
+   "calmColour": "#F2E8DB",
+   "text": "dark",
+   "textContrast": 13.03,
+   "calmIsBeige": true
+  },
+  "rival-ceo": {
+   "src": "art/v2/web/rival-ceo.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 56762,
+   "webpQuality": 86,
+   "use": "cast portrait (Tate Wexler, Firstly)",
+   "alt": "Tate, a confident man in a grey overshirt, holds a phone on a rooftop parapet against a blue sky, looking off to the side.",
+   "original": "art/v2/originals/rival-ceo.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "83dd4808-49c3-4c9d-b92a-dec7d8138ed9",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close, seen from a low eye level: Tate, a white man of about 29, lean, slicked-back blond hair, grey overshirt open over a white t-shirt, phone held loosely in one hand. He stands on a rooftop deck in San Francisco's SoMa, chin raised, posing for an unseen photographer, a confident closed-mouth smirk, eyes not quite on us. Only flat blue sky and the top of one low brick building behind him, no towers, no bridge. Head about one sixth of the picture height, left third, upper 55 percent. The lower 40 percent is the flat pale grey concrete parapet of the roof close to the viewer, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.186,
+    0.114,
+    0.24,
+    0.135
+   ],
+   "focal": [
+    0.306,
+    0.181
+   ],
+   "faceSquare": [
+    0.0,
+    0.006,
+    0.624,
+    0.351
+   ],
+   "calm": [
+    0,
+    0.638,
+    1,
+    0.362
+   ],
+   "calmColour": "#BEBCB8",
+   "text": "dark",
+   "textContrast": 8.32,
+   "calmIsBeige": true
+  },
+  "giant-ceo": {
+   "src": "art/v2/web/giant-ceo.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 90330,
+   "webpQuality": 86,
+   "use": "cast portrait (Ingrid Halloway, Omnilith)",
+   "alt": "Ingrid, silver bob, cream rollneck, sits in a glass pavilion with hands folded, calm and certain.",
+   "original": "art/v2/originals/giant-ceo.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "b010d63e-15b9-4ee2-87e5-af9243a1f093",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Ingrid, a woman of about 60, precise silver bob, cream high-neck knit, small gold earrings, hands clasped in front. She stands very still on a high open walkway inside a vast white campus building in Mountain View, a wall of glass and a single olive tree behind her, serene, unreadable, looking down at us. Head about one sixth of the picture height, centred, upper 55 percent. The lower 40 percent is a flat dark cool grey stone wall, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.421,
+    0.178,
+    0.156,
+    0.088
+   ],
+   "focal": [
+    0.499,
+    0.222
+   ],
+   "faceSquare": [
+    0.2956,
+    0.1076,
+    0.4068,
+    0.2288
+   ],
+   "calm": [
+    0,
+    0.51,
+    1,
+    0.49
+   ],
+   "calmColour": "#515459",
+   "text": "white",
+   "textContrast": 7.32
+  },
+  "journalist": {
+   "src": "art/v2/web/journalist.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 133228,
+   "webpQuality": 86,
+   "use": "cast portrait (Dev Raman, The Weekly Burn)",
+   "alt": "Dev, bearded, in a cream shirt, writes in a notebook at a red cafe table on a leafy Mission street.",
+   "original": "art/v2/originals/journalist.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "5405095e-5a88-4d20-a344-2666e62c696f",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Seated, seen from the side at eye level: Dev, an Indian-American man of about 38, trimmed beard, rumpled linen shirt, a canvas tote, a small notebook and pen. He sits at a small outdoor cafe table on a street in Oakland's Temescal, head turned toward us, eyebrows slightly raised, sceptical, patient. Plane tree shadows, a parked bicycle. Head about one sixth of the picture height, right half, upper 55 percent. The lower 40 percent is the flat faded red painted top of the cafe table close to the viewer, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.562,
+    0.12,
+    0.249,
+    0.14
+   ],
+   "focal": [
+    0.687,
+    0.19
+   ],
+   "faceSquare": [
+    0.3526,
+    0.0079,
+    0.6474,
+    0.3642
+   ],
+   "calm": [
+    0,
+    0.594,
+    1,
+    0.406
+   ],
+   "calmColour": "#CA5843",
+   "text": "white",
+   "textContrast": 4.05
+  },
+  "enterprise-customer": {
+   "src": "art/v2/web/enterprise-customer.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 88526,
+   "webpQuality": 86,
+   "use": "cast portrait (Gordon Pike, Pellbrook)",
+   "alt": "Gordon, bald with a grey fringe and glasses, grey suit and lanyard, stands outside an office park with coffee and a printed agenda.",
+   "original": "art/v2/originals/enterprise-customer.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "9fc50ea4-c299-4b38-940e-26e05295ce6e",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Gordon, a white man of about 60, bald, neat white moustache, grey suit, lanyard with a blank card, a paper coffee cup in one hand, a printed agenda with only grey lines tucked under his arm. He stands outside the glass entrance of a business park in Pleasanton, early, polite and immovable, looking at us. Clipped hedges, flagless pole. Head about one sixth of the picture height, left third, upper 55 percent. The lower 40 percent is a flat pale sky-blue painted wall, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.169,
+    0.113,
+    0.229,
+    0.129
+   ],
+   "focal": [
+    0.284,
+    0.177
+   ],
+   "faceSquare": [
+    0.0,
+    0.0098,
+    0.5963,
+    0.3354
+   ],
+   "calm": [
+    0,
+    0.57,
+    1,
+    0.43
+   ],
+   "calmColour": "#ACD8F3",
+   "text": "dark",
+   "textContrast": 10.42
+  },
+  "intern": {
+   "src": "art/v2/web/intern.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 94000,
+   "webpQuality": 86,
+   "use": "cast portrait (Bea Ishikawa, intern)",
+   "alt": "Bea, long black hair, white hoodie, sits on a teal bench at a train platform with a laptop, palms and a passing train behind.",
+   "original": "art/v2/originals/intern.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "886270b4-a842-4bac-9f63-1d5c27e3ce2c",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Bea, a Japanese-American woman of about 20, long black hair with a fringe, oversized white hoodie, a backpack beside her, laptop open on her knees. She sits on a teal-painted wooden bench on a Caltrain platform in Palo Alto, looking up at us hopefully, small polite closed smile. Palm trees and a pale sky behind. Head about one sixth of the picture height, centred, upper 55 percent. The lower 40 percent is the flat teal-painted backrest of the bench close to the viewer, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.416,
+    0.144,
+    0.177,
+    0.1
+   ],
+   "focal": [
+    0.504,
+    0.194
+   ],
+   "faceSquare": [
+    0.2734,
+    0.064,
+    0.4622,
+    0.26
+   ],
+   "calm": [
+    0,
+    0.565,
+    1,
+    0.435
+   ],
+   "calmColour": "#447A7B",
+   "text": "white",
+   "textContrast": 4.69
+  },
+  "ml-engineer": {
+   "src": "art/v2/web/ml-engineer.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 72630,
+   "webpQuality": 86,
+   "use": "cast portrait (Ezra Okoye, ML)",
+   "alt": "Ezra, short locs and glasses, olive hoodie, holds a mug by an office window with the city behind.",
+   "original": "art/v2/originals/ml-engineer.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "59dad09d-d461-4c73-9517-3a883d54258d",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Ezra, a Nigerian-American man of about 30, short twists, black rectangular glasses, olive hoodie, holding a plain white mug in both hands. He leans against the frame of a tall steel window inside a white-brick loft office in Oakland, morning light falling across him, looking at us calmly, faintly amused. Head about one sixth of the picture height, right third, upper 55 percent. The lower 40 percent is the flat white-painted wall below the window, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.633,
+    0.132,
+    0.193,
+    0.108
+   ],
+   "focal": [
+    0.73,
+    0.186
+   ],
+   "faceSquare": [
+    0.4786,
+    0.0449,
+    0.5018,
+    0.2823
+   ],
+   "calm": [
+    0,
+    0.536,
+    1,
+    0.464
+   ],
+   "calmColour": "#EBE9E0",
+   "text": "dark",
+   "textContrast": 12.97,
+   "calmIsBeige": true
+  },
+  "sales-lead": {
+   "src": "art/v2/web/sales-lead.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 122888,
+   "webpQuality": 86,
+   "use": "cast portrait (Callum Brodie, sales)",
+   "alt": "Callum, red-haired in a navy sweater, talks on the phone mid-sentence outside a glass office, one hand gesturing.",
+   "original": "art/v2/originals/sales-lead.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "8ce2342c-6d79-4141-85c2-df3b61fe17e3",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Callum, a Scottish man of about 35, broad, ginger beard, navy quarter-zip over a collared shirt, a small earpiece, phone in one hand. He strides out of a glass office lobby in San Jose mid phone call, the other hand raised with fingers spread as he makes a point, mouth mid-word, eyebrows up, eager and persuasive, not smiling at the camera. Hard shadows of a canopy. Head about one sixth of the picture height, centre-right, upper 55 percent. The lower 40 percent is a flat dark green-black granite plinth close to the viewer, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.515,
+    0.129,
+    0.223,
+    0.126
+   ],
+   "focal": [
+    0.627,
+    0.192
+   ],
+   "faceSquare": [
+    0.3353,
+    0.0282,
+    0.5824,
+    0.3276
+   ],
+   "calm": [
+    0,
+    0.604,
+    1,
+    0.396
+   ],
+   "calmColour": "#202825",
+   "text": "white",
+   "textContrast": 14.53
+  },
+  "designer": {
+   "src": "art/v2/web/designer.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 90782,
+   "webpQuality": 86,
+   "use": "cast portrait (Noor Castell, design)",
+   "alt": "Noor, in a mustard sweater with pencils tucked behind her ear, sits at a sketchbook on a pink terrace with a lemon tree.",
+   "original": "art/v2/originals/designer.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "88f1a8f1-5306-4d2b-811d-da344e16d64b",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Noor, a Lebanese-American woman of about 33, bleached cropped hair, mustard sweater, a pencil behind one ear, a sketchbook. She sits at a small drafting table on a sunny back balcony in the Mission, pink stucco walls, a potted lemon tree, glancing up at us with wry amusement. Head about one sixth of the picture height, left third, upper 55 percent. The lower 40 percent is a flat dusty pink stucco wall, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.174,
+    0.132,
+    0.227,
+    0.128
+   ],
+   "focal": [
+    0.287,
+    0.196
+   ],
+   "faceSquare": [
+    0.0,
+    0.0296,
+    0.5916,
+    0.3328
+   ],
+   "calm": [
+    0,
+    0.508,
+    1,
+    0.492
+   ],
+   "calmColour": "#DF9987",
+   "text": "dark",
+   "textContrast": 6.79
+  },
+  "growth-marketer": {
+   "src": "art/v2/web/growth-marketer.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 79372,
+   "webpQuality": 86,
+   "use": "cast portrait (Tamsin Gale, growth)",
+   "alt": "Tamsin, blonde in a coral jacket, takes a selfie mid-sentence on a seaside boardwalk with gulls overhead.",
+   "original": "art/v2/originals/growth-marketer.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "c6730c3d-a40f-457a-a7ae-3b6b96538a58",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Tamsin, a white woman of about 27, blonde high ponytail, cropped coral jacket, phone held up at arm's length filming herself, mid-sentence, bright and performing, mouth slightly open, not a stock smile. She stands at the rail of a pier in Santa Cruz, gulls, pale sky. Head about one sixth of the picture height, right third, upper 55 percent. The lower 40 percent is the flat cobalt blue ocean below the pier, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.592,
+    0.128,
+    0.25,
+    0.141
+   ],
+   "focal": [
+    0.717,
+    0.199
+   ],
+   "faceSquare": [
+    0.3483,
+    0.0152,
+    0.6517,
+    0.3666
+   ],
+   "calm": [
+    0,
+    0.581,
+    1,
+    0.419
+   ],
+   "calmColour": "#2069C2",
+   "text": "white",
+   "textContrast": 5.24
+  },
+  "ops-lead": {
+   "src": "art/v2/web/ops-lead.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 65280,
+   "webpQuality": 86,
+   "use": "cast portrait (Leela Varma, ops)",
+   "alt": "Leela, grey-streaked hair and glasses, holds a clipboard in a storeroom doorway, unflappable.",
+   "original": "art/v2/originals/ops-lead.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "8a522852-5d5d-4edc-b7f5-1b4fb2106be8",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Leela, an Indian-American woman of about 55, salt-and-pepper hair in a low bun, reading glasses on a beaded chain, sage cardigan, a clipboard held to her chest. She stands at the open roller door of a small warehouse in Fremont, steady, unflappable, a dry little look. Hard shadow of the door. Head about one sixth of the picture height, centre, upper 55 percent. The lower 40 percent is a flat rust-red painted dock wall, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.372,
+    0.134,
+    0.237,
+    0.133
+   ],
+   "focal": [
+    0.49,
+    0.201
+   ],
+   "faceSquare": [
+    0.1824,
+    0.0272,
+    0.6162,
+    0.3466
+   ],
+   "calm": [
+    0,
+    0.57,
+    1,
+    0.43
+   ],
+   "calmColour": "#B24931",
+   "text": "white",
+   "textContrast": 5.2
+  },
+  "minor-landlord": {
+   "src": "art/v2/web/minor-landlord.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 56076,
+   "webpQuality": 86,
+   "use": "minor sender (landlord)",
+   "alt": "The landlord, an older man in a checked shirt, stands in a stairwell doorway jingling keys.",
+   "original": "art/v2/originals/minor-landlord.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "20684d8d-2942-4554-8ecb-68458ca8779b",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up portrait, close: a Chinese-American man of about 70, thin, neat grey side parting, wire glasses, a pressed short-sleeved checked shirt, a heavy ring of keys in one hand. He stands in the doorway of his small 1950s apartment building in Daly City, framed on the right side of the picture, shoulder against the door frame, looking at us patiently over his glasses, mouth closed. Behind him a dim stairwell. His head is about one sixth of the picture height. Upper 55 percent holds him and the doorway. The lower 40 percent is the building's flat sun-bleached mint green stucco wall in even light, one tone, nothing on it. No text, no letters, no numbers, no logos. No purple, no neon.",
+   "face": [
+    0.657,
+    0.137,
+    0.184,
+    0.104
+   ],
+   "focal": [
+    0.749,
+    0.189
+   ],
+   "faceSquare": [
+    0.5086,
+    0.0538,
+    0.4807,
+    0.2704
+   ],
+   "calm": [
+    0,
+    0.526,
+    1,
+    0.474
+   ],
+   "calmColour": "#BED6C1",
+   "text": "dark",
+   "textContrast": 10.2
+  },
+  "minor-mum": {
+   "src": "art/v2/web/minor-mum.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 119610,
+   "webpQuality": 86,
+   "use": "minor sender (mum)",
+   "alt": "Your mum, in a floral apron, holds a phone to her ear in a sunny kitchen, one hand on her hip.",
+   "original": "art/v2/originals/minor-mum.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "cd0f3732-d759-4a24-aace-3bb1dc1829cb",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: Mum, a Mexican-American woman of about 60, soft build, short dark hair with grey roots, reading glasses pushed up, a floral apron over a navy cardigan. She stands at the window of her kitchen in Fresno holding a cordless phone to her ear with one hand, the other hand on her hip, waiting for an answer with patient scepticism. Lemons in a bowl, net curtain, bright yard outside. Head about one sixth of the picture height, right third, upper 55 percent. The lower 40 percent is the flat butter-yellow kitchen cabinet doors below the counter, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.66,
+    0.107,
+    0.199,
+    0.112
+   ],
+   "focal": [
+    0.76,
+    0.163
+   ],
+   "faceSquare": [
+    0.4823,
+    0.0174,
+    0.5177,
+    0.2912
+   ],
+   "calm": [
+    0,
+    0.581,
+    1,
+    0.419
+   ],
+   "calmColour": "#E9C975",
+   "text": "dark",
+   "textContrast": 9.82
+  },
+  "minor-friend": {
+   "src": "art/v2/web/minor-friend.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 80774,
+   "webpQuality": 86,
+   "use": "minor sender (friend Sam)",
+   "alt": "Sam, in a faded cap and grey t-shirt with a daypack, looks back fondly over his shoulder on a golden Mount Tamalpais hillside above the fog.",
+   "original": "art/v2/originals/minor-friend.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "d7cdc3cf-a925-4cdb-9e99-e836540c6f48",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Three-quarter figure, seen slightly from below: Sam, a Korean-American man of about 29, lanky, a faded baseball cap with no logo, an old grey t-shirt, a small daypack. He stands on a dry hillside trail on Mount Tamalpais, hands on his hips, catching his breath, looking back over his shoulder at us with a fond, teasing look. Fog over the ocean far below. Head about one sixth of the picture height, left third, upper 55 percent. The lower 40 percent is the flat dry golden grass of the hillside, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.23,
+    0.127,
+    0.248,
+    0.139
+   ],
+   "focal": [
+    0.354,
+    0.197
+   ],
+   "faceSquare": [
+    0.0316,
+    0.0151,
+    0.6448,
+    0.3627
+   ],
+   "calm": [
+    0,
+    0.732,
+    1,
+    0.268
+   ],
+   "calmColour": "#EDB666",
+   "text": "dark",
+   "textContrast": 8.63
+  },
+  "minor-accountant": {
+   "src": "art/v2/web/minor-accountant.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 79114,
+   "webpQuality": 86,
+   "use": "minor sender (accountant)",
+   "alt": "The accountant, a grey-bobbed woman in half-moon glasses, looks at you over steepled fingers across a dark walnut desk.",
+   "original": "art/v2/originals/minor-accountant.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "4a8e29d6-9b8d-484b-a11f-e8abb99b5809",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: the accountant, a Persian-American woman of about 52, sharp grey bob, half-moon glasses, a crisp white blouse, a slim gold watch. She sits behind a dark walnut desk in a small second-floor office in Walnut Creek, venetian blind shadows striping the wall, fingertips together, looking at us over her glasses as if the clock is running. Head about one sixth of the picture height, left third, upper 55 percent. The lower 40 percent is the flat dark walnut desktop close to the viewer, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.202,
+    0.149,
+    0.249,
+    0.14
+   ],
+   "focal": [
+    0.327,
+    0.219
+   ],
+   "faceSquare": [
+    0.0028,
+    0.0369,
+    0.6474,
+    0.3642
+   ],
+   "calm": [
+    0,
+    0.635,
+    1,
+    0.365
+   ],
+   "calmColour": "#432A1B",
+   "text": "white",
+   "textContrast": 12.75
+  },
+  "minor-bankers": {
+   "src": "art/v2/web/minor-bankers.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 63410,
+   "webpQuality": 86,
+   "use": "minor sender (bankers)",
+   "alt": "Three bankers in dark suits stand in a row behind glass in a Financial District meeting room, politely identical.",
+   "original": "art/v2/originals/minor-bankers.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "15075c2f-e627-46ee-9279-28556b80b0b4",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Seen from outside through a glass wall at eye level: the bankers, three people in dark tailored suits, two men and one woman of different ages and backgrounds, standing in a row in a high glass meeting room in San Francisco's Financial District, all turned toward us with identical polite expressions, one holding a slim folder. Pale sky and the edge of a stone tower behind them. Heads about one eighth of the picture height, centred, upper 55 percent. The lower 40 percent is a flat steel-blue tinted glass panel, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.451,
+    0.223,
+    0.136,
+    0.076
+   ],
+   "focal": [
+    0.519,
+    0.261
+   ],
+   "faceSquare": [
+    0.3422,
+    0.1615,
+    0.3536,
+    0.1989
+   ],
+   "calm": [
+    0,
+    0.529,
+    1,
+    0.471
+   ],
+   "calmColour": "#5E849F",
+   "text": "dark",
+   "textContrast": 3.96
+  },
+  "minor-conference": {
+   "src": "art/v2/web/minor-conference.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 95542,
+   "webpQuality": 86,
+   "use": "minor sender (conference)",
+   "alt": "A tired delegate with a blank lanyard, a coffee and a tote of free bags stands on the orange carpet of a skylit convention hall.",
+   "original": "art/v2/originals/minor-conference.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "c1b2b1ae-f5a3-4399-9944-73a262c72148",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Three-quarter view from slightly above: a conference in a vast convention hall in San Jose lit by skylights, a crowd of small figures with blank lanyards, and in front a single delegate, a tired Filipino-American man of about 40 in a blazer and sneakers, a blank lanyard round his neck, a tote of free bags, holding a paper cup, looking at us as if we promised to meet him here. Head about one sixth of the picture height, right third, upper 55 percent. The lower 40 percent is the flat burnt-orange carpet of the hall, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.679,
+    0.18,
+    0.095,
+    0.053
+   ],
+   "focal": [
+    0.727,
+    0.206
+   ],
+   "faceSquare": [
+    0.603,
+    0.137,
+    0.247,
+    0.1389
+   ],
+   "calm": [
+    0,
+    0.659,
+    1,
+    0.341
+   ],
+   "calmColour": "#CB5923",
+   "text": "white",
+   "textContrast": 4.05
+  },
+  "minor-doctor": {
+   "src": "art/v2/web/minor-doctor.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 68508,
+   "webpQuality": 86,
+   "use": "minor sender (doctor)",
+   "alt": "The doctor, short grey hair, round glasses, white coat and stethoscope, leans on a clinic counter with arms folded, kind and unimpressed.",
+   "original": "art/v2/originals/minor-doctor.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "dbf9053f-d027-4385-92de-856630f8a496",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: the doctor, a Black woman of about 50, short natural grey hair, round wire glasses, white coat over a teal blouse, a stethoscope round her neck, arms folded. She leans against the counter of a small clinic exam room in Oakland, sunlight through blinds, a calm, unimpressed, kind look, as if she has seen this before. Head about one sixth of the picture height, centre, upper 55 percent. The lower 40 percent is a flat pale sage-green painted wall, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.337,
+    0.109,
+    0.242,
+    0.136
+   ],
+   "focal": [
+    0.458,
+    0.177
+   ],
+   "faceSquare": [
+    0.1434,
+    0.0,
+    0.6292,
+    0.3539
+   ],
+   "calm": [
+    0,
+    0.544,
+    1,
+    0.456
+   ],
+   "calmColour": "#AFC5A4",
+   "text": "dark",
+   "textContrast": 8.52
+  },
+  "minor-regulator": {
+   "src": "art/v2/web/minor-regulator.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 84376,
+   "webpQuality": 86,
+   "use": "minor sender (regulator)",
+   "alt": "A state regulator with a grey moustache and short-sleeved shirt sits at a steel desk stacked with binders, the Capitol dome through the window.",
+   "original": "art/v2/originals/minor-regulator.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "ad758958-46a0-4c02-a814-60dd129a4e92",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: the state regulator, a Latino man of about 56, heavy-set, neat grey moustache, wire glasses, short-sleeved white shirt and a plain tie, a blank lanyard. He sits at a steel desk stacked with binders in a government office in Sacramento, palm trees outside a tall window, a polite, immovable, faintly sorry expression. Head about one sixth of the picture height, right third, upper 55 percent. The lower 40 percent is a flat mid-blue institutional carpet, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.707,
+    0.173,
+    0.104,
+    0.059
+   ],
+   "focal": [
+    0.759,
+    0.202
+   ],
+   "faceSquare": [
+    0.6226,
+    0.1258,
+    0.2727,
+    0.1534
+   ],
+   "calm": [
+    0,
+    0.547,
+    1,
+    0.453
+   ],
+   "calmColour": "#38689D",
+   "text": "white",
+   "textContrast": 5.56
+  },
+  "minor-uncle": {
+   "src": "art/v2/web/minor-uncle.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 126464,
+   "webpQuality": 86,
+   "use": "minor sender (uncle)",
+   "alt": "Your uncle, sunburnt, in a leaf-print shirt, turns from the barbecue with tongs in hand and a raised eyebrow, a lemon tree behind.",
+   "original": "art/v2/originals/minor-uncle.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "00edf726-dd33-453c-9268-61761a12e1e3",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Waist-up, close: your uncle, a white man of about 66, sunburnt, thinning sandy hair, a loud short-sleeved shirt with large leaf shapes, barbecue tongs in one hand. He stands at the grill on the back patio of a big suburban house in Elk Grove, turning to look at us with a generous, expectant raised eyebrow. Lawn chairs, a fence, a lemon tree. Head about one sixth of the picture height, left third, upper 55 percent. The lower 40 percent is the flat terracotta patio tiles in full sun, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.235,
+    0.075,
+    0.17,
+    0.12
+   ],
+   "focal": [
+    0.32,
+    0.135
+   ],
+   "faceSquare": [
+    0.0427,
+    0.0,
+    0.5547,
+    0.312
+   ],
+   "calm": [
+    0,
+    0.612,
+    1,
+    0.388
+   ],
+   "calmColour": "#E47F53",
+   "text": "dark",
+   "textContrast": 5.6
+  },
+  "event-launch-crash": {
+   "src": "art/v2/web/event-launch-crash.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 54192,
+   "webpQuality": 86,
+   "use": "event",
+   "alt": "Gordon sits alone, early, at a meeting table with a coffee and a printed agenda, waiting for the demo.",
+   "original": "art/v2/originals/event-launch-crash.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "3bd305f2-e640-495c-9092-8fff630e9343",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Our point of view across a glass-walled meeting room at 9am: Gordon, the man from the reference, bald with a grey fringe, dark-rimmed glasses, grey suit, navy tie, sits alone at the far side of a long table, early, one hand round a paper coffee cup, the other resting flat on a printed agenda, looking up at us with patient, polite expectation. Behind him floor-to-ceiling glass, a pale stone tower, deep blue sky. Head about one eighth of the picture height, centre, upper 50 percent. The lower 40 percent is the flat matte charcoal tabletop close to the viewer, no reflections, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.394,
+    0.235,
+    0.172,
+    0.097
+   ],
+   "focal": [
+    0.48,
+    0.283
+   ],
+   "faceSquare": [
+    0.2558,
+    0.1574,
+    0.4484,
+    0.2522
+   ],
+   "calm": [
+    0,
+    0.659,
+    1,
+    0.341
+   ],
+   "calmColour": "#353941",
+   "text": "white",
+   "textContrast": 11.15
+  },
+  "event-gpu-bill": {
+   "src": "art/v2/web/event-gpu-bill.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 56980,
+   "webpQuality": 86,
+   "use": "event",
+   "alt": "Ezra stands in a long office corridor holding an invoice so long it trails away behind him along the floor, looking apologetic.",
+   "original": "art/v2/originals/event-gpu-bill.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "1f542764-1677-4119-8ba1-c26f724fd30e",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Seen from slightly above, looking down a long plain office corridor: Ezra, the man from the reference, short locs, dark-rimmed glasses, olive hoodie, stands in the upper middle of the picture facing us, holding the top of a very long printed invoice in both hands, sheepish and apologetic, eyebrows raised. The paper falls behind him and runs away from us along the corridor floor into the distance in one long white ribbon, so nothing lies in front of him. The paper shows only faint grey lines, no readable text. Head about one tenth of the picture height, centre, upper 50 percent. The lower 40 percent is the flat sage-green linoleum floor in front of him, clear and empty, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.465,
+    0.105,
+    0.1,
+    0.065
+   ],
+   "focal": [
+    0.515,
+    0.138
+   ],
+   "faceSquare": [
+    0.3648,
+    0.053,
+    0.3004,
+    0.169
+   ],
+   "calm": [
+    0,
+    0.583,
+    1,
+    0.417
+   ],
+   "calmColour": "#B1C5B1",
+   "text": "dark",
+   "textContrast": 8.63
+  },
+  "event-scandal": {
+   "src": "art/v2/web/event-scandal.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 95436,
+   "webpQuality": 86,
+   "use": "event",
+   "alt": "Seen through an office window: a journalist on the pavement across the street raises his phone toward you.",
+   "original": "art/v2/originals/event-scandal.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "5744c408-d85a-457b-9247-4ccfea36f36c",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Seen from inside a quiet office, looking out through a large window at street level: across a sunny street in the Mission, Dev, the man from the reference, stands on the pavement by a red-painted shopfront, one hand raising a phone toward us as if to take a picture, the other in his pocket, a mild, patient, knowing look. A parked bicycle, a palm, a parking meter. Head about one tenth of the picture height, right third, upper 50 percent. The lower 40 percent is the flat warm grey asphalt of the street in shade, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.704,
+    0.152,
+    0.108,
+    0.061
+   ],
+   "focal": [
+    0.758,
+    0.182
+   ],
+   "faceSquare": [
+    0.617,
+    0.1032,
+    0.282,
+    0.1586
+   ],
+   "calm": [
+    0,
+    0.654,
+    1,
+    0.346
+   ],
+   "calmColour": "#4C4A43",
+   "text": "white",
+   "textContrast": 8.54
+  },
+  "event-burnout": {
+   "src": "art/v2/web/event-burnout.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 68018,
+   "webpQuality": 86,
+   "use": "event",
+   "alt": "Early light through blinds: Hana stands in the doorway with two coffees, a blanket over an empty desk chair.",
+   "original": "art/v2/originals/event-burnout.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "c874c739-6494-4ac1-8663-a82279e8731b",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Three in the morning but painted at first light, in the soft cool light of dawn through the blinds: Hana, the woman from the reference, short black hair, black rollneck, headphones round her neck, stands in an office doorway holding two paper cups of coffee, looking at us with tired, firm concern. In the foreground an empty desk chair with a grey blanket over its back, and yesterday's paper cup. Head about one eighth of the picture height, right half, upper 55 percent. The lower 40 percent is a flat pale blue-grey painted wall, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.65,
+    0.106,
+    0.14,
+    0.079
+   ],
+   "focal": [
+    0.72,
+    0.145
+   ],
+   "faceSquare": [
+    0.5374,
+    0.0428,
+    0.3652,
+    0.2054
+   ],
+   "calm": [
+    0,
+    0.513,
+    1,
+    0.487
+   ],
+   "calmColour": "#9DB2C6",
+   "text": "dark",
+   "textContrast": 7.22
+  },
+  "event-boardroom": {
+   "src": "art/v2/web/event-boardroom.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 98038,
+   "webpQuality": 86,
+   "use": "event",
+   "alt": "Della sits at the board table looking straight at you while Walt, on a wall screen, raises a finger to speak.",
+   "original": "art/v2/originals/event-boardroom.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "c5c5e10a-3799-44a7-b881-eaa194152f7f",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Our point of view at the end of a long board table in a bright room with tall windows onto a eucalyptus grove: Della, the woman from the reference, sits at the side of the table, hands folded on it, looking straight at us, unimpressed. On a large flat screen on the far wall, a video call shows Walt, the older man from the reference, in a cream sweater, leaning back, finger raised to say something. No text on the screen. Della's head about one ninth of the picture height, left half, upper 50 percent. The lower 40 percent is the flat warm walnut tabletop close to the viewer, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.139,
+    0.205,
+    0.193,
+    0.109
+   ],
+   "focal": [
+    0.236,
+    0.26
+   ],
+   "faceSquare": [
+    0.0,
+    0.1178,
+    0.5038,
+    0.2834
+   ],
+   "calm": [
+    0,
+    0.568,
+    1,
+    0.432
+   ],
+   "calmColour": "#7A4A30",
+   "text": "white",
+   "textContrast": 7.1
+  },
+  "event-cofounder-fight": {
+   "src": "art/v2/web/event-cofounder-fight.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 76872,
+   "webpQuality": 86,
+   "use": "event",
+   "alt": "Hana leans on the kitchen counter with arms crossed, chin up, an open laptop beside her.",
+   "original": "art/v2/originals/event-cofounder-fight.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "1a0133dd-7219-470d-a905-36bce2b77984",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. In a small apartment kitchen at noon: Hana, the woman from the reference, short black hair, black rollneck, headphones round her neck, leans back against the counter with her arms crossed, looking at us with level, stubborn disagreement, chin slightly raised. An open laptop on the counter beside her faces away from us. A window with a lemon tree outside, a kettle. Head about one seventh of the picture height, centre, upper 55 percent. The lower 40 percent is the flat faded coral-red laminate of the kitchen counter close to the viewer, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.407,
+    0.113,
+    0.198,
+    0.112
+   ],
+   "focal": [
+    0.506,
+    0.169
+   ],
+   "faceSquare": [
+    0.2472,
+    0.0234,
+    0.5177,
+    0.2912
+   ],
+   "calm": [
+    0,
+    0.643,
+    1,
+    0.357
+   ],
+   "calmColour": "#E17661",
+   "text": "dark",
+   "textContrast": 5.23
+  },
+  "event-demo-day": {
+   "src": "art/v2/web/event-demo-day.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 76352,
+   "webpQuality": 86,
+   "use": "event",
+   "alt": "In the wings of a sunlit hangar stage, Hana holds up the backup clicker; rows of investors wait beyond.",
+   "original": "art/v2/originals/event-demo-day.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "fd5fe030-ceaf-4c00-a210-d3483b328ecb",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. In the dim wings of a stage inside a sunlit converted airplane hangar, seen from beside her: Hana, the woman from the reference, short black hair, black rollneck, headphones round her neck, stands just behind the edge of a black curtain, holding up a small plain backup presentation clicker toward us with a steady, wry look that says she has it. Beyond her, a strip of bright stage light and rows of seated silhouettes under tall hangar windows. Head about one seventh of the picture height, left half, upper 55 percent. The lower 40 percent is the flat matt black stage floor, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.195,
+    0.112,
+    0.207,
+    0.116
+   ],
+   "focal": [
+    0.298,
+    0.17
+   ],
+   "faceSquare": [
+    0.0294,
+    0.0186,
+    0.5382,
+    0.3027
+   ],
+   "calm": [
+    0,
+    0.602,
+    1,
+    0.398
+   ],
+   "calmColour": "#131416",
+   "text": "white",
+   "textContrast": 17.75
+  },
+  "event-giant-offer": {
+   "src": "art/v2/web/event-giant-offer.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 81216,
+   "webpQuality": 86,
+   "use": "event",
+   "alt": "Ingrid sits at the far end of a long pale table in a glass pavilion, a single folder in front of her.",
+   "original": "art/v2/originals/event-giant-offer.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "b6b0c961-92cd-4d0d-9042-792411acfa26",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Seen from the viewer's seat at one end of an extremely long pale travertine table inside a vast minimalist glass pavilion on a corporate campus in the Santa Clara Valley hills. At the far end sits Ingrid, a woman of about 60 with a precise silver bob, cream high-neck knit, small gold earrings, hands folded, calm unreadable expression, looking down the table at us. Halfway along the table lies one closed plain white folder. Through the glass: dry golden hills, a row of cypress, pale sky. Hard mullion shadows fall across the table. Ingrid and the pavilion fill the upper 55 percent. The lower 40 percent is the near end of the table: calm, empty, flat pale stone with one clean shadow. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.462,
+    0.219,
+    0.069,
+    0.039
+   ],
+   "focal": [
+    0.497,
+    0.238
+   ],
+   "faceSquare": [
+    0.4064,
+    0.1878,
+    0.1803,
+    0.1014
+   ],
+   "calm": [
+    0.0,
+    0.52,
+    1.0,
+    0.48
+   ],
+   "calmSetByHand": true,
+   "calmColour": "#ECE0D1",
+   "text": "dark",
+   "textContrast": 12.13,
+   "calmIsBeige": true
+  },
+  "ending-ipo": {
+   "src": "art/v2/web/ending-ipo.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 72834,
+   "webpQuality": 86,
+   "use": "ending",
+   "alt": "Maya and Hana, seen from behind, stand on a sunny rooftop above the bay; Maya holds a small brass bell at her side.",
+   "original": "art/v2/originals/ending-ipo.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "340c5ae6-f35b-4627-90b3-5d1dc6066cf4",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. On a sunny rooftop terrace of a low brick building in South Park, San Francisco, at noon: Maya, the young woman from the reference, dark ponytail, a plain dark blazer, stands beside Hana, the woman from the second reference, short black hair, black rollneck, headphones round her neck. Maya holds a small brass hand bell loosely at her side, not ringing it. They look out over low rooftops to the bay and the hills, quiet, a little stunned. Seen from behind and to one side, faces in three-quarter. Heads about one twelfth of the picture height, upper 50 percent. All shadows warm brown-grey. The lower 40 percent is the flat sunlit pale terracotta tiles of the terrace, one even tone, nothing on it. No text, no letters, no logos. No purple, no violet, no neon.",
+   "face": [
+    0.17,
+    0.125,
+    0.37,
+    0.09
+   ],
+   "focal": [
+    0.355,
+    0.17
+   ],
+   "faceSquare": [
+    0.0,
+    0.0,
+    0.962,
+    0.5411
+   ],
+   "calm": [
+    0,
+    0.609,
+    1,
+    0.391
+   ],
+   "calmColour": "#F4BC97",
+   "text": "dark",
+   "textContrast": 9.38
+  },
+  "ending-acquired": {
+   "src": "art/v2/web/ending-acquired.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 85326,
+   "webpQuality": 86,
+   "use": "ending",
+   "alt": "In a glass pavilion on a campus lawn, Ingrid slides a dark folder across a table to Maya.",
+   "original": "art/v2/originals/ending-acquired.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "d2d24b88-54e9-4138-a3d5-68d99e0bb0a8",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. A glass pavilion on a sweeping lawn at a big tech campus in the South Bay at noon: through the open glass wall, Ingrid, the tall woman from the second reference, stands at a plain table and slides a closed dark leather folder toward Maya, the young woman from the first reference, who stands across from her, one hand reaching for it, back mostly to us. Polite, final. Heads about one twelfth of the picture height, upper 50 percent. The lower 40 percent is the flat clipped green lawn in full sun, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.269,
+    0.142,
+    0.083,
+    0.047
+   ],
+   "focal": [
+    0.31,
+    0.165
+   ],
+   "faceSquare": [
+    0.2019,
+    0.1044,
+    0.2172,
+    0.1222
+   ],
+   "calm": [
+    0,
+    0.57,
+    1,
+    0.43
+   ],
+   "calmColour": "#A1AE54",
+   "text": "dark",
+   "textContrast": 6.53
+  },
+  "ending-bankrupt": {
+   "src": "art/v2/web/ending-bankrupt.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 116228,
+   "webpQuality": 86,
+   "use": "ending",
+   "alt": "Maya walks down apartment steps carrying a cardboard box with a plant and a desk lamp in it.",
+   "original": "art/v2/originals/ending-bankrupt.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "b1da7055-2f74-4f3a-9e5a-b1c6bf8d84da",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. A quiet Oakland street at noon: Maya, the young woman from the reference, dark hair in a low ponytail, oversized faded denim jacket, walks down the concrete steps of a small stucco apartment building carrying a cardboard box in both arms, a potted plant and a desk lamp sticking out of the top. She looks ahead, tired but steady, not crying. A parked car, a lemon tree, a blue sky. Head about one tenth of the picture height, left half, upper 55 percent. The lower 40 percent is the flat faded yellow-painted kerb and gutter close to the viewer, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.266,
+    0.106,
+    0.072,
+    0.041
+   ],
+   "focal": [
+    0.302,
+    0.127
+   ],
+   "faceSquare": [
+    0.2072,
+    0.0732,
+    0.1895,
+    0.1066
+   ],
+   "calm": [
+    0,
+    0.669,
+    1,
+    0.331
+   ],
+   "calmColour": "#F8D783",
+   "text": "dark",
+   "textContrast": 11.3
+  },
+  "ending-private": {
+   "src": "art/v2/web/ending-private.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 61130,
+   "webpQuality": 86,
+   "use": "ending",
+   "alt": "Early morning: Maya, coffee in hand, opens a teal warehouse door and glances back with a small smile.",
+   "original": "art/v2/originals/ending-private.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "c5093bdc-ce7b-451f-9df2-5d3d4c512e4c",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Early morning, low sun, a quiet street in the Dogpatch: Maya, the young woman from the reference, a few years older, dark hair in a low ponytail, a canvas jacket, arrives alone at the tall teal-painted steel door of a converted brick warehouse, a paper cup of coffee in one hand, the other reaching for the handle, glancing back at us with a small private smile. Long shadows. Head about one ninth of the picture height, right half, upper 55 percent. The lower 40 percent is the flat teal-painted lower panel of the steel door, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.615,
+    0.085,
+    0.128,
+    0.072
+   ],
+   "focal": [
+    0.679,
+    0.121
+   ],
+   "faceSquare": [
+    0.5126,
+    0.0274,
+    0.3328,
+    0.1872
+   ],
+   "calm": [
+    0,
+    0.505,
+    1,
+    0.495
+   ],
+   "calmColour": "#96B9AF",
+   "text": "dark",
+   "textContrast": 7.4
+  },
+  "ending-walked": {
+   "src": "art/v2/web/ending-walked.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 59496,
+   "webpQuality": 86,
+   "use": "ending",
+   "alt": "From high on a bluff at Pacifica, a small figure walks alone along the beach by the surf.",
+   "original": "art/v2/originals/ending-walked.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "f92290f0-3a73-4ea1-a8a6-ec98ec2a4694",
+   "prompt": "Contemporary painting of California at noon in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. The coast at Pacifica at noon, seen from high on a bluff: far below, a small figure, Maya, the young woman from the reference, denim jacket, walks alone along the edge of the wide pale beach near the surf, shoes in one hand. Green-gold bluffs, a pier in the far distance, a huge calm sky. She is small in the picture, about one twentieth of its height, lower middle of the upper 55 percent. The lower 40 percent is the flat deep blue-green of the Pacific seen from above, one even tone, nothing on it. No text, no letters, no logos. No purple, no neon.",
+   "face": [
+    0.462,
+    0.345,
+    0.03,
+    0.02
+   ],
+   "focal": [
+    0.477,
+    0.355
+   ],
+   "faceSquare": [
+    0.4308,
+    0.329,
+    0.0924,
+    0.052
+   ],
+   "calm": [
+    0,
+    0.505,
+    1,
+    0.495
+   ],
+   "calmColour": "#0D5970",
+   "text": "white",
+   "textContrast": 7.54
+  },
+  "hero-tall": {
+   "src": "art/v2/web/hero-tall.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 104836,
+   "webpQuality": 86,
+   "use": "hero (tall)",
+   "alt": "Maya and Hana at the open door of a pink stucco garage in Oakland under a huge blue sky, a folding table and laptop inside.",
+   "original": "art/v2/originals/hero-tall.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "bd4a740d-e309-4f54-8179-53489027c7bc",
+   "prompt": "Contemporary painting of California in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Noon, tall view from low on the street: the open roll-up door of a pink stucco garage in Oakland, Maya, the young woman from the first reference, faded denim jacket, sits on a folding table with a laptop; Hana, the woman from the second reference, black rollneck, headphones round her neck, leans in the doorway; both look out, easy and hopeful. A cypress and a lemon tree. The garage and figures fill the lower 40 percent; the upper 60 percent is a huge clean deep blue sky, one even tone. No text, no letters, no logos. No purple, no violet, no neon.",
+   "face": [
+    0.55,
+    0.555,
+    0.32,
+    0.09
+   ],
+   "focal": [
+    0.71,
+    0.6
+   ],
+   "faceSquare": [
+    0.168,
+    0.366,
+    0.832,
+    0.468
+   ],
+   "calm": [
+    0.0,
+    0.0,
+    1.0,
+    0.42
+   ],
+   "calmSetByHand": true,
+   "calmColour": "#3398E2",
+   "text": "dark",
+   "textContrast": 5.06
+  },
+  "hero-wide": {
+   "src": "art/v2/web/hero-wide.webp",
+   "w": 1920,
+   "h": 1080,
+   "bytes": 128172,
+   "webpQuality": 86,
+   "use": "hero (wide)",
+   "alt": "Maya on a folding table with a laptop and Hana leaning in the doorway of a pink stucco garage, a lemon tree, a cypress and a big blue sky over the bay.",
+   "original": "art/v2/originals/hero-wide.png",
+   "originalSize": [
+    1536,
+    864
+   ],
+   "libraryId": "edad1bf1-50c5-4e79-8923-7a80f230039b",
+   "prompt": "Contemporary painting of California in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Noon, wide landscape view, low eye level: the open roll-up door of a pink stucco garage on a quiet street in Oakland, a folding table and two chairs inside the doorway. Maya, the young woman from the first reference, dark hair in a low ponytail, faded denim jacket, sits on the folding table with a laptop; Hana, the woman from the second reference, short black hair, black rollneck, headphones round her neck, leans against the door frame, both looking out at the street, easy and hopeful. One cypress, a lemon tree, a parked bicycle. The garage and figures sit in the lower right third; the upper 60 percent is a huge clean deep blue sky, one even tone. No text, no letters, no logos. No purple, no violet, no neon.",
+   "frame1920": "art/v2/trailer/hero-wide-1920x1080.png",
+   "face": [
+    0.72,
+    0.38,
+    0.2,
+    0.16
+   ],
+   "focal": [
+    0.82,
+    0.46
+   ],
+   "faceSquare": [
+    0.48,
+    0.0,
+    0.52,
+    0.9244
+   ],
+   "calm": [
+    0.0,
+    0.0,
+    0.55,
+    0.55
+   ],
+   "calmSetByHand": true,
+   "calmColour": "#409FE8",
+   "text": "dark",
+   "textContrast": 5.52
+  },
+  "trailer-a-table": {
+   "src": "art/v2/web/trailer-a-table.webp",
+   "w": 1920,
+   "h": 1080,
+   "bytes": 69668,
+   "webpQuality": 86,
+   "use": "trailer shot A first frame",
+   "alt": "First light across an empty kitchen table: a steaming mug, a closed laptop, a notebook and a phone, a curtain at the window.",
+   "original": "art/v2/originals/trailer-a-table.png",
+   "originalSize": [
+    1536,
+    864
+   ],
+   "libraryId": "d932f947-8d28-4832-b00f-f30db66e8f9e",
+   "prompt": "Contemporary painting of California in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. First light, a few minutes after sunrise, warm gold and pale blue, wide landscape view: a small apartment kitchen table by a window, nobody there. On the table: a white mug of coffee with a thread of steam, a closed laptop, a spiral notebook with a pen, a phone face down. A thin white curtain at the open window, a jade plant on the sill and a pale sky outside. Long low warm light falls across the table top. Calm, early, before anything happens. Locked camera framing, table in the lower middle, generous empty wall. No text, no letters, no logos. No purple, no violet, no neon.",
+   "frame1920": "art/v2/trailer/trailer-a-table-1920x1080.png",
+   "focal": [
+    0.42,
+    0.66
+   ]
+  },
+  "trailer-b-invoice-1": {
+   "src": "art/v2/web/trailer-b-invoice-1.webp",
+   "w": 1920,
+   "h": 1080,
+   "bytes": 94256,
+   "webpQuality": 86,
+   "use": "trailer shot B first frame",
+   "alt": "Ezra stands by a tall window holding a folded stack of printout to his chest, looking apologetic.",
+   "original": "art/v2/originals/trailer-b-invoice-1.png",
+   "originalSize": [
+    1536,
+    864
+   ],
+   "libraryId": "5ac0521d-3c6c-4660-b743-2cc290a8f12c",
+   "prompt": "Contemporary painting of California in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Noon, wide landscape view, locked camera at chest height: Ezra, the man from the reference, short locs, dark-rimmed glasses, olive hoodie, stands still beside a tall office window, facing us, holding a thick folded stack of printed paper against his chest with both hands, fingers simple and clearly drawn. A sheepish, apologetic look, eyebrows raised, mouth closed. He stands in the left third. Plenty of plain pale sage floor in front of him and to the right, empty. City and hills through the window. The paper shows only faint grey lines, no readable text. No text, no letters, no logos. No purple, no violet, no neon.",
+   "frame1920": "art/v2/trailer/trailer-b-invoice-1-1920x1080.png",
+   "face": [
+    0.17,
+    0.04,
+    0.075,
+    0.1
+   ],
+   "focal": [
+    0.208,
+    0.09
+   ],
+   "faceSquare": [
+    0.11,
+    0.0,
+    0.195,
+    0.3467
+   ],
+   "calm": [
+    0.45,
+    0.759,
+    0.55,
+    0.241
+   ],
+   "calmColour": "#B4C8B2",
+   "text": "dark",
+   "textContrast": 8.9
+  },
+  "trailer-b-invoice-2": {
+   "src": "art/v2/web/trailer-b-invoice-2.webp",
+   "w": 1920,
+   "h": 1080,
+   "bytes": 99536,
+   "webpQuality": 86,
+   "use": "trailer shot B last frame",
+   "alt": "Same frame: the printout has unfolded into a ribbon that falls from Ezra's hands to the floor.",
+   "original": "art/v2/originals/trailer-b-invoice-2.png",
+   "originalSize": [
+    1536,
+    864
+   ],
+   "libraryId": "eed3a8d7-760b-4fb3-bf19-2e71064f6549",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical framing, camera, window, city, light, floor, Ezra's face, expression, glasses, hair, hoodie, trousers, shoes, pose and the position of his hands. Change only the paper: the printout in his hands has now unfolded into one long continuous ribbon of paper that falls straight down from his hands to the floor and lies in loose folds on the sage floor in front of his feet, curling a little toward the right. The paper shows only faint grey lines, no readable text. No text, no letters, no logos. No purple, no violet, no neon.",
+   "frame1920": "art/v2/trailer/trailer-b-invoice-2-1920x1080.png",
+   "face": [
+    0.17,
+    0.04,
+    0.075,
+    0.1
+   ],
+   "focal": [
+    0.208,
+    0.09
+   ],
+   "faceSquare": [
+    0.11,
+    0.0,
+    0.195,
+    0.3467
+   ],
+   "calm": [
+    0.45,
+    0.759,
+    0.55,
+    0.241
+   ],
+   "calmColour": "#B3C7AF",
+   "text": "dark",
+   "textContrast": 8.79
+  },
+  "trailer-c-della": {
+   "src": "art/v2/web/trailer-c-della.webp",
+   "w": 1920,
+   "h": 1080,
+   "bytes": 94422,
+   "webpQuality": 86,
+   "use": "trailer shot C first frame",
+   "alt": "Della at the far end of a long white poolside table, one hand by a single sheet of paper, the empty table stretching toward you.",
+   "original": "art/v2/originals/trailer-c-della.png",
+   "originalSize": [
+    1536,
+    864
+   ],
+   "libraryId": "23d9ac89-e4b2-47a0-b20a-219a0bb8d21b",
+   "prompt": "Contemporary painting of California in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Noon, wide landscape view, locked camera at table height: a long white outdoor table beside a turquoise pool, pink stucco wall, tall cypresses, deep blue sky. Della, the woman from the reference, short natural hair, sunglasses pushed up, charcoal blazer over a white top, sits at the far end of the table on the left, looking straight at us, composed and unimpressed, one hand resting flat on a single sheet of paper on the table, the other near a glass of water. The empty white tabletop stretches toward us across the lower middle of the picture, clear, room for the sheet to slide toward camera. Hands simple and clearly drawn. The paper shows only faint grey lines. No text, no letters, no logos. No purple, no violet, no neon.",
+   "frame1920": "art/v2/trailer/trailer-c-della-1920x1080.png",
+   "face": [
+    0.22,
+    0.17,
+    0.1,
+    0.14
+   ],
+   "focal": [
+    0.27,
+    0.24
+   ],
+   "faceSquare": [
+    0.14,
+    0.0089,
+    0.26,
+    0.4622
+   ],
+   "calm": [
+    0,
+    0.829,
+    1,
+    0.171
+   ],
+   "calmColour": "#F4EEE4",
+   "text": "dark",
+   "textContrast": 13.67,
+   "calmIsBeige": true
+  },
+  "trailer-d-bell": {
+   "src": "art/v2/web/trailer-d-bell.webp",
+   "w": 1920,
+   "h": 1080,
+   "bytes": 80078,
+   "webpQuality": 86,
+   "use": "trailer shot D first frame",
+   "alt": "Dusk on a terrace above the city: Maya, seen from behind, looks out at the bay; a small brass bell sits on a round table beside her.",
+   "original": "art/v2/originals/trailer-d-bell.png",
+   "originalSize": [
+    1536,
+    864
+   ],
+   "libraryId": "a6343b5d-50b2-4b83-905b-ee354e2cf9d2",
+   "prompt": "Contemporary painting of California in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Dusk, wide landscape view: the last warm light of sunset, soft amber and apricot sky fading to pale clear blue overhead, warm shadows in brown and deep green, never violet. A terrace of a low building above the city, a few warm lit windows far below, the bay and dark hills on the horizon. Maya, the young woman from the reference, dark hair in a low ponytail with loose strands, a dark blazer, stands alone at the parapet, seen from behind and slightly to one side, looking out, still. Beside her on a small round table, a small brass hand bell catching the last light. She is in the left third, about a third of the picture height. Simple, quiet, large calm sky. No text, no letters, no logos. No purple, no violet, no neon.",
+   "frame1920": "art/v2/trailer/trailer-d-bell-1920x1080.png",
+   "face": [
+    0.15,
+    0.3,
+    0.09,
+    0.13
+   ],
+   "focal": [
+    0.195,
+    0.365
+   ],
+   "faceSquare": [
+    0.078,
+    0.157,
+    0.234,
+    0.416
+   ]
+  },
+  "trailer-e-box": {
+   "src": "art/v2/web/trailer-e-box.webp",
+   "w": 1920,
+   "h": 1080,
+   "bytes": 146090,
+   "webpQuality": 86,
+   "use": "trailer shot 11 (bankruptcy ending, wide)",
+   "alt": "Maya carries a cardboard box with a plant and lamp down the steps of a yellow apartment building on a quiet Oakland street.",
+   "original": "art/v2/originals/trailer-e-box.png",
+   "originalSize": [
+    1536,
+    864
+   ],
+   "libraryId": "b65dea94-17f3-4bc4-9ac1-b81da70c0fc8",
+   "prompt": "Contemporary painting of California in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Noon, wide landscape view, eye level from across the street: a quiet Oakland street, a small pale yellow stucco apartment building with concrete steps on the left, a lemon tree, a parked grey car, blue sky. Maya, the young woman from the reference, dark hair in a low ponytail, oversized faded denim jacket, black trousers, walks down the steps carrying a cardboard box in both arms, a potted plant and a desk lamp sticking out of the top, looking ahead, tired but steady. A faded yellow-painted kerb runs along the bottom of the picture. Generous sky and empty pavement to the right. No text, no letters, no logos. No purple, no violet, no neon.",
+   "frame1920": "art/v2/trailer/trailer-e-box-1920x1080.png",
+   "face": [
+    0.13,
+    0.18,
+    0.07,
+    0.1
+   ],
+   "focal": [
+    0.165,
+    0.23
+   ],
+   "faceSquare": [
+    0.074,
+    0.0682,
+    0.182,
+    0.3236
+   ]
+  },
+  "office-1-apartment-a": {
+   "src": "art/v2/web/office-1-apartment-a.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 131236,
+   "webpQuality": 86,
+   "use": "office stage 1 (One-room apartment office), state a: few people",
+   "alt": "One-room apartment office, seen as a small cut-out model, state a.",
+   "transparent": true,
+   "alignedWith": [
+    "office-1-apartment-b",
+    "office-1-apartment-c"
+   ],
+   "anchors": {
+    "you": [
+     0.495,
+     0.415
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people.",
+   "original": "art/v2/originals/office-1-apartment-a.png",
+   "cutout": "art/v2/originals/office-1-apartment-a-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "a06ebe23-75b3-4a96-a000-9a29f414452f",
+   "prompt": "Edit of the reference image. Keep exactly the same isometric camera, framing, scale and position of the model on the canvas, the same walls, window, kitchen, lighting, plain light grey background and contact shadow. Change only the contents so the apartment looks broke and improvised: the green chair becomes a grey metal folding chair, a clothes drying rack with a few shirts stands by the window, two plain cardboard moving boxes, one open, sit by the sofa, the coffee table holds a laptop charger, takeaway containers and a stack of papers, the bed is unmade, a power strip with tangled cables runs across the floor to the table, a second-hand desk lamp clamps to the table edge. Fewer decorative plants: keep two. The founder in the navy overshirt stays exactly where he is, alone, typing. No text, no letters, no logos."
+  },
+  "office-1-apartment-b": {
+   "src": "art/v2/web/office-1-apartment-b.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 129840,
+   "webpQuality": 86,
+   "use": "office stage 1 (One-room apartment office), state b: busier",
+   "alt": "One-room apartment office, seen as a small cut-out model, state b.",
+   "transparent": true,
+   "alignedWith": [
+    "office-1-apartment-a",
+    "office-1-apartment-c"
+   ],
+   "anchors": {
+    "you": [
+     0.495,
+     0.415
+    ],
+    "cto": [
+     0.619,
+     0.459
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people.",
+   "original": "art/v2/originals/office-1-apartment-b.png",
+   "cutout": "art/v2/originals/office-1-apartment-b-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "77e8fe94-b1dc-449f-bafe-f2fde60aea74",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical isometric camera, framing, scale and position of the model on the canvas, identical walls, window, kitchen, furniture, clutter, boxes, drying rack, lighting, colours, plain light grey background and contact shadow. Only change: add one more small person. Hana, a woman with short straight black hair cut at the jaw, black rollneck sweater and black trousers, black headphones round her neck, sits on the grey folding chair at the round table opposite the founder, working on a second laptop. The founder in the navy overshirt stays exactly where he is. Nothing else moves. No text, no letters, no logos."
+  },
+  "office-1-apartment-c": {
+   "src": "art/v2/web/office-1-apartment-c.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 130920,
+   "webpQuality": 86,
+   "use": "office stage 1 (One-room apartment office), state c: full",
+   "alt": "One-room apartment office, seen as a small cut-out model, state c.",
+   "transparent": true,
+   "alignedWith": [
+    "office-1-apartment-a",
+    "office-1-apartment-b"
+   ],
+   "anchors": {
+    "you": [
+     0.495,
+     0.415
+    ],
+    "cto": [
+     0.619,
+     0.459
+    ],
+    "p1": [
+     0.307,
+     0.438
+    ],
+    "p2": [
+     0.774,
+     0.379
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people.",
+   "original": "art/v2/originals/office-1-apartment-c.png",
+   "cutout": "art/v2/originals/office-1-apartment-c-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "667f749f-f321-40bb-bfab-0c396384405c",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical isometric camera, framing, scale and position of the model on the canvas, identical walls, window, kitchen, furniture, clutter, boxes, drying rack, lighting, colours, plain light grey background and contact shadow. Only change: the apartment is now crammed with four small people. The founder in the navy overshirt stays exactly where he is. Hana, short straight black hair at the jaw, black rollneck and black trousers, headphones round her neck, sits on the grey folding chair opposite him on a second laptop. A young woman with long black hair and a white hoodie sits cross-legged on the sofa with a laptop on her knees. A man with short twists and glasses in an olive hoodie sits on the edge of the bed with a laptop. More cables, a second power strip, an extra mug on the floor. No text, no letters, no logos."
+  },
+  "office-2-coworking-a": {
+   "src": "art/v2/web/office-2-coworking-a.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 141372,
+   "webpQuality": 86,
+   "use": "office stage 2 (Coworking corner), state a: few people",
+   "alt": "Coworking corner, seen as a small cut-out model, state a.",
+   "transparent": true,
+   "alignedWith": [
+    "office-2-coworking-b",
+    "office-2-coworking-c"
+   ],
+   "anchors": {
+    "you": [
+     0.311,
+     0.4
+    ],
+    "cto": [
+     0.405,
+     0.4
+    ],
+    "p1": [
+     0.558,
+     0.319
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people.",
+   "original": "art/v2/originals/office-2-coworking-a.png",
+   "cutout": "art/v2/originals/office-2-coworking-a-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "9a7f7198-f70d-4541-8122-6742925ebb1f",
+   "prompt": "Museum-grade isometric cutaway miniature, same camera angle, light, materials, rendering and plain light grey background as the first reference. The startup's rented corner of a California coworking space. Two back walls cut at equal height, floor slab with a clean thick edge. Pale oak floor, white plaster walls, a steel-framed window on the left wall, a row of four oak desks with simple chairs, a low shelf with plants, a small phone booth with a plain oak door, a standing whiteboard with blank marks, a couch corner, pendant lamps. Three small believable adults: a founder in a navy overshirt at a desk, Hana with short black hair and a black rollneck on a laptop beside him, a young woman in a white hoodie at the far desk. Soft daylight from upper left, one soft shadow. Model centred with generous margin on a perfectly flat uniform light grey background, soft contact shadow. No text, letters, logos or signs. No purple, no neon."
+  },
+  "office-2-coworking-b": {
+   "src": "art/v2/web/office-2-coworking-b.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 137626,
+   "webpQuality": 86,
+   "use": "office stage 2 (Coworking corner), state b: busier",
+   "alt": "Coworking corner, seen as a small cut-out model, state b.",
+   "transparent": true,
+   "alignedWith": [
+    "office-2-coworking-a",
+    "office-2-coworking-c"
+   ],
+   "anchors": {
+    "you": [
+     0.311,
+     0.4
+    ],
+    "cto": [
+     0.405,
+     0.4
+    ],
+    "p1": [
+     0.558,
+     0.319
+    ],
+    "p2": [
+     0.539,
+     0.396
+    ],
+    "p3": [
+     0.769,
+     0.541
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people.",
+   "original": "art/v2/originals/office-2-coworking-b.png",
+   "cutout": "art/v2/originals/office-2-coworking-b-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "e9392454-5ae7-405f-bb1c-7947a303e464",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical isometric camera, framing, scale and position of the model on the canvas, identical walls, windows, furniture, plants, lighting, colours, plain light grey background and contact shadow. Every person already there stays exactly where they are, including the founder in the navy overshirt and Hana in the black rollneck. Only change: two more small people join. A man with short twists and glasses in an olive hoodie works at the empty desk on the right of the long table, and a woman with bleached short hair in a mustard sweater sits on the sofa sketching in a notebook. A few more mugs and laptops. No text, no letters, no logos."
+  },
+  "office-2-coworking-c": {
+   "src": "art/v2/web/office-2-coworking-c.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 143518,
+   "webpQuality": 86,
+   "use": "office stage 2 (Coworking corner), state c: full",
+   "alt": "Coworking corner, seen as a small cut-out model, state c.",
+   "transparent": true,
+   "alignedWith": [
+    "office-2-coworking-a",
+    "office-2-coworking-b"
+   ],
+   "anchors": {
+    "you": [
+     0.311,
+     0.4
+    ],
+    "cto": [
+     0.405,
+     0.4
+    ],
+    "p1": [
+     0.47,
+     0.384
+    ],
+    "p2": [
+     0.558,
+     0.319
+    ],
+    "p3": [
+     0.641,
+     0.307
+    ],
+    "p4": [
+     0.759,
+     0.363
+    ],
+    "p5": [
+     0.543,
+     0.437
+    ],
+    "p6": [
+     0.729,
+     0.521
+    ],
+    "p7": [
+     0.539,
+     0.579
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people.",
+   "original": "art/v2/originals/office-2-coworking-c.png",
+   "cutout": "art/v2/originals/office-2-coworking-c-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "e84bb976-19cf-4203-975c-0069d852e2f8",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical isometric camera, framing, scale and position of the model on the canvas, identical walls, windows, furniture, plants, lighting, colours, plain light grey background and contact shadow. Every person already there stays exactly where they are, including the founder in the navy overshirt and Hana in the black rollneck. Only change: the space is now full and busy, eight small people in total. Add five people: a man with twists and glasses in an olive hoodie at the long table, a woman with bleached short hair in a mustard sweater and a ginger-bearded man on the sofa talking with laptops, a blonde woman in a pink jacket standing by the whiteboard, a man leaning on the wall on a phone call. Every chair at the long table is taken, extra laptop bags and a stack of plain cardboard boxes by the wall. No text, no letters, no logos."
+  },
+  "office-3-loft-a": {
+   "src": "art/v2/web/office-3-loft-a.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 157746,
+   "webpQuality": 86,
+   "use": "office stage 3 (Warehouse loft), state a: few people",
+   "alt": "Warehouse loft, seen as a small cut-out model, state a.",
+   "transparent": true,
+   "alignedWith": [
+    "office-3-loft-b",
+    "office-3-loft-c"
+   ],
+   "anchors": {
+    "you": [
+     0.404,
+     0.502
+    ],
+    "cto": [
+     0.504,
+     0.494
+    ],
+    "p1": [
+     0.253,
+     0.406
+    ],
+    "p2": [
+     0.692,
+     0.346
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people.",
+   "original": "art/v2/originals/office-3-loft-a.png",
+   "cutout": "art/v2/originals/office-3-loft-a-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "b12572da-748a-4260-979c-a2fa0aff0e2e",
+   "prompt": "Museum-grade isometric cutaway miniature, same camera angle, light, materials, rendering and plain light grey background as the first reference. The startup's own office in a converted warehouse loft in Oakland. Two back walls cut at equal height, floor slab with a clean thick edge. White-painted brick walls, tall steel factory windows on the left wall, pale concrete floor with an oak platform, two long shared oak tables with chairs and monitors facing away, a glass-walled meeting room in the back corner, a small kitchen bar with stools, potted fig trees and plants, steel shelving, pendant lamps. Five small believable adults working, including a founder in a navy overshirt and Hana with short black hair and a black rollneck. Soft daylight from upper left, one soft shadow. Model centred with generous margin on a perfectly flat uniform light grey background, soft contact shadow. No text, letters, logos or signs. No purple, no neon."
+  },
+  "office-3-loft-b": {
+   "src": "art/v2/web/office-3-loft-b.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 153704,
+   "webpQuality": 86,
+   "use": "office stage 3 (Warehouse loft), state b: busier",
+   "alt": "Warehouse loft, seen as a small cut-out model, state b.",
+   "transparent": true,
+   "alignedWith": [
+    "office-3-loft-a",
+    "office-3-loft-c"
+   ],
+   "anchors": {
+    "you": [
+     0.404,
+     0.502
+    ],
+    "cto": [
+     0.504,
+     0.494
+    ],
+    "p1": [
+     0.253,
+     0.406
+    ],
+    "p2": [
+     0.692,
+     0.346
+    ],
+    "p3": [
+     0.402,
+     0.286
+    ],
+    "p4": [
+     0.486,
+     0.272
+    ],
+    "p5": [
+     0.57,
+     0.551
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people.",
+   "original": "art/v2/originals/office-3-loft-b.png",
+   "cutout": "art/v2/originals/office-3-loft-b-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "95269eb3-3e88-4a38-9985-2ef58d868f61",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical isometric camera, framing, scale and position of the model on the canvas, identical walls, windows, furniture, plants, lighting, colours, plain light grey background and contact shadow. Every person already there stays exactly where they are, including the founder in the navy overshirt and Hana in the black rollneck. Only change: three more small people join, eight in total. Two people sit in the glass meeting room at the round table, one woman with salt-and-pepper hair works at a desk chair that was empty. A few more mugs, monitors and bags. No text, no letters, no logos."
+  },
+  "office-3-loft-c": {
+   "src": "art/v2/web/office-3-loft-c.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 157538,
+   "webpQuality": 86,
+   "use": "office stage 3 (Warehouse loft), state c: full",
+   "alt": "Warehouse loft, seen as a small cut-out model, state c.",
+   "transparent": true,
+   "alignedWith": [
+    "office-3-loft-a",
+    "office-3-loft-b"
+   ],
+   "anchors": {
+    "you": [
+     0.404,
+     0.502
+    ],
+    "cto": [
+     0.504,
+     0.494
+    ],
+    "p1": [
+     0.553,
+     0.551
+    ],
+    "p2": [
+     0.444,
+     0.585
+    ],
+    "p3": [
+     0.326,
+     0.459
+    ],
+    "p4": [
+     0.413,
+     0.41
+    ],
+    "p5": [
+     0.26,
+     0.422
+    ],
+    "p6": [
+     0.225,
+     0.404
+    ],
+    "p7": [
+     0.688,
+     0.346
+    ],
+    "p8": [
+     0.762,
+     0.381
+    ],
+    "p9": [
+     0.775,
+     0.587
+    ],
+    "p10": [
+     0.396,
+     0.267
+    ],
+    "p11": [
+     0.482,
+     0.267
+    ],
+    "p12": [
+     0.406,
+     0.311
+    ],
+    "p13": [
+     0.489,
+     0.302
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people.",
+   "original": "art/v2/originals/office-3-loft-c.png",
+   "cutout": "art/v2/originals/office-3-loft-c-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "ea178da0-6f27-4701-9897-c8ebc26f4f2d",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical isometric camera, framing, scale and position of the model on the canvas, identical walls, windows, furniture, plants, lighting, colours, plain light grey background and contact shadow. Every person already there stays exactly where they are, including the founder in the navy overshirt and Hana in the black rollneck. Only change: the loft is now full and busy, about twelve small people in total. Every desk chair at both long tables is taken, the glass meeting room has four people around the table, two people stand talking at the kitchen bar, one person sits in the armchair with a laptop. A few extra monitors, plain cardboard boxes and bags. No text, no letters, no logos."
+  },
+  "office-4-hq-a": {
+   "src": "art/v2/web/office-4-hq-a.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 191712,
+   "webpQuality": 86,
+   "use": "office stage 4 (Two-level headquarters), state a: few people",
+   "alt": "Two-level headquarters, seen as a small cut-out model, state a.",
+   "transparent": true,
+   "alignedWith": [
+    "office-4-hq-b",
+    "office-4-hq-c"
+   ],
+   "anchors": {
+    "you": [
+     0.325,
+     0.604
+    ],
+    "cto": [
+     0.396,
+     0.618
+    ],
+    "p1": [
+     0.492,
+     0.245
+    ],
+    "p2": [
+     0.412,
+     0.379
+    ],
+    "p3": [
+     0.543,
+     0.175
+    ],
+    "p4": [
+     0.668,
+     0.232
+    ],
+    "p5": [
+     0.781,
+     0.303
+    ],
+    "p6": [
+     0.75,
+     0.452
+    ],
+    "p7": [
+     0.59,
+     0.557
+    ],
+    "p8": [
+     0.42,
+     0.527
+    ],
+    "p9": [
+     0.472,
+     0.515
+    ],
+    "p10": [
+     0.237,
+     0.405
+    ],
+    "p11": [
+     0.187,
+     0.426
+    ],
+    "p12": [
+     0.251,
+     0.48
+    ],
+    "p13": [
+     0.314,
+     0.455
+    ],
+    "p14": [
+     0.233,
+     0.458
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people.",
+   "original": "art/v2/originals/office-4-hq-a.png",
+   "cutout": "art/v2/originals/office-4-hq-a-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "049a46f1-ae61-48f1-b628-a62fc859a575",
+   "prompt": "Museum-grade isometric cutaway miniature, same camera angle, light, materials, rendering and plain light grey background as the references, but a much bigger building: the company's two-level headquarters in Palo Alto. A large L-shaped floor slab with a clean thick edge, twice the footprint of the loft, plus an open mezzanine along the back with an oak balustrade, reached by a wide oak staircase. Pale oak floors, white plaster walls cut at equal height, tall steel windows on the left, clusters of oak desks on both levels, three glass-walled meeting rooms, a long kitchen counter with stools, a lounge with green sofas, olive trees in big planters. About twelve very small adults spread around, including a founder in a navy overshirt and Hana with short black hair and a black rollneck. The model fills most of the square. Soft daylight from upper left, one soft shadow. Perfectly flat uniform light grey background, soft contact shadow. No text, letters, logos or signs. No purple, no neon."
+  },
+  "office-4-hq-b": {
+   "src": "art/v2/web/office-4-hq-b.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 183554,
+   "webpQuality": 86,
+   "use": "office stage 4 (Two-level headquarters), state b: busier",
+   "alt": "Two-level headquarters, seen as a small cut-out model, state b.",
+   "transparent": true,
+   "alignedWith": [
+    "office-4-hq-a",
+    "office-4-hq-c"
+   ],
+   "anchors": {
+    "you": [
+     0.325,
+     0.604
+    ],
+    "cto": [
+     0.396,
+     0.618
+    ],
+    "p1": [
+     0.492,
+     0.245
+    ],
+    "p2": [
+     0.412,
+     0.379
+    ],
+    "p3": [
+     0.543,
+     0.175
+    ],
+    "p4": [
+     0.668,
+     0.232
+    ],
+    "p5": [
+     0.781,
+     0.303
+    ],
+    "p6": [
+     0.75,
+     0.452
+    ],
+    "p7": [
+     0.59,
+     0.557
+    ],
+    "p8": [
+     0.42,
+     0.527
+    ],
+    "p9": [
+     0.472,
+     0.515
+    ],
+    "p10": [
+     0.237,
+     0.405
+    ],
+    "p11": [
+     0.187,
+     0.426
+    ],
+    "p12": [
+     0.251,
+     0.48
+    ],
+    "p13": [
+     0.314,
+     0.455
+    ],
+    "p14": [
+     0.233,
+     0.458
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people. States b and c reuse the state a anchors; the extra people added in b and c are not anchored.",
+   "original": "art/v2/originals/office-4-hq-b.png",
+   "cutout": "art/v2/originals/office-4-hq-b-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "20df3e9a-8f97-4dc7-9e51-0751ac4ed48c",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical isometric camera, framing, scale and position of the model on the canvas, identical walls, mezzanine, staircase, windows, furniture, plants, lighting, colours, plain light grey background and contact shadow. Every person already there stays exactly where they are. Only change: more people, about twenty very small people in total. Most empty desk chairs on both levels now have people working, one glass meeting room has four people in a meeting, three people sit on stools at the kitchen counter, one person walks along the mezzanine. No text, no letters, no logos."
+  },
+  "office-4-hq-c": {
+   "src": "art/v2/web/office-4-hq-c.webp",
+   "w": 1024,
+   "h": 1024,
+   "bytes": 186830,
+   "webpQuality": 86,
+   "use": "office stage 4 (Two-level headquarters), state c: full",
+   "alt": "Two-level headquarters, seen as a small cut-out model, state c.",
+   "transparent": true,
+   "alignedWith": [
+    "office-4-hq-a",
+    "office-4-hq-b"
+   ],
+   "anchors": {
+    "you": [
+     0.325,
+     0.604
+    ],
+    "cto": [
+     0.396,
+     0.618
+    ],
+    "p1": [
+     0.492,
+     0.245
+    ],
+    "p2": [
+     0.412,
+     0.379
+    ],
+    "p3": [
+     0.543,
+     0.175
+    ],
+    "p4": [
+     0.668,
+     0.232
+    ],
+    "p5": [
+     0.781,
+     0.303
+    ],
+    "p6": [
+     0.75,
+     0.452
+    ],
+    "p7": [
+     0.59,
+     0.557
+    ],
+    "p8": [
+     0.42,
+     0.527
+    ],
+    "p9": [
+     0.472,
+     0.515
+    ],
+    "p10": [
+     0.237,
+     0.405
+    ],
+    "p11": [
+     0.187,
+     0.426
+    ],
+    "p12": [
+     0.251,
+     0.48
+    ],
+    "p13": [
+     0.314,
+     0.455
+    ],
+    "p14": [
+     0.233,
+     0.458
+    ]
+   },
+   "anchorNote": "Points just above each head. you = founder, cto = Hana, p1.. = other people. States b and c reuse the state a anchors; the extra people added in b and c are not anchored.",
+   "original": "art/v2/originals/office-4-hq-c.png",
+   "cutout": "art/v2/originals/office-4-hq-c-cutout.png",
+   "originalSize": [
+    1024,
+    1024
+   ],
+   "libraryId": "a46d1981-8bc8-454f-96b6-2be5cf1a3fc9",
+   "prompt": "Edit of the reference image. Keep everything exactly the same: identical isometric camera, framing, scale and position of the model on the canvas, identical walls, mezzanine, staircase, windows, furniture, plants, lighting, colours, plain light grey background and contact shadow. Every person already there stays exactly where they are. Only change: the headquarters is now full and busy, about thirty-five very small people in total. Every desk on both levels is taken, all three glass meeting rooms have meetings, every kitchen stool is taken, people walk up and down the staircase, a small group stands talking by an olive tree, people sit on the green sofas with laptops. No text, no letters, no logos."
+  },
+  "ending-ipo-any": {
+   "src": "art/v2/web/ending-ipo-any.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 59150,
+   "webpQuality": 86,
+   "use": "ending (any founder): IPO; also behind the \"Ring the bell\" screen",
+   "alt": "Golden hour on a brick rooftop terrace: a small brass bell and two empty glasses on a round table, the calm bay and hills beyond.",
+   "original": "art/v2/originals/ending-ipo-any.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "b066ab3c-ba44-4511-8c24-39764966ebbe",
+   "prompt": "Contemporary painting of California in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Nobody in the picture, no people at all. Golden hour on a brick rooftop terrace, the low sun behind the viewer so every shadow falls away from us toward the parapet. At the far right, just in front of the low brick parapet, a small round table, no chairs, holds a small brass hand bell and two empty glasses, its top at about 55 percent down the picture. Beyond the parapet, the calm bay and low hills under a wide clear apricot-to-pale-blue sky; the middle of the picture is open sky and still water. The pale terracotta tiles of the terrace come toward us and run right down to the bottom of the picture in perspective, one calm even sunlit tone, no shadows on them, no hard edge or band, nothing on them. No text, no letters, no logos, no tall towers. No purple, no violet, no neon.",
+   "focal": [
+    0.75,
+    0.535
+   ],
+   "noPeople": true,
+   "calm": [
+    0,
+    0.589,
+    0.55,
+    0.411
+   ],
+   "calmColour": "#FCA96E",
+   "text": "dark",
+   "textContrast": 8.29,
+   "middleCalm": [
+    0.0,
+    0.04,
+    1.0,
+    0.27
+   ],
+   "middleNote": "For the \"Ring the bell\" screen: the sky (y 0.04 to 0.31) is the calmest band, and the still bay (y 0.33 to 0.45) is calm too. The table with the bell sits at the right edge from y 0.5 to 0.85, so keep centred content left of x 0.55 below y 0.45."
+  },
+  "ending-bankrupt-any": {
+   "src": "art/v2/web/ending-bankrupt-any.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 106130,
+   "webpQuality": 86,
+   "use": "ending (any founder): bankrupt",
+   "alt": "Midday on a quiet street: a cardboard box with a plant and a desk lamp sits on the steps of a yellow apartment building, a car boot standing open at the kerb.",
+   "original": "art/v2/originals/ending-bankrupt-any.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "10e186b6-7ee7-4f14-bee6-a71bc1158103",
+   "prompt": "Contemporary painting of California in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Nobody in the picture, no people at all. Midday on a quiet Oakland street, seen from low across the pavement: on the left, the concrete steps of a small pale yellow stucco apartment building; a cardboard box with a potted plant and a desk lamp sticking out of it sits on the bottom step. Behind it at the kerb, a plain grey car with its boot standing open, empty. A lemon tree, deep blue sky. The wide sunlit pavement of pale warm yellow-cream concrete runs from the steps toward us and right down to the bottom of the picture in perspective, its faint joints receding, one calm even tone, no hard edge or band, nothing on it. No text, no letters, no logos, no tall towers. No purple, no violet, no neon.",
+   "focal": [
+    0.285,
+    0.42
+   ],
+   "noPeople": true,
+   "calm": [
+    0.0,
+    0.6,
+    1.0,
+    0.4
+   ],
+   "calmSetByHand": true,
+   "calmColour": "#F5DCB2",
+   "text": "dark",
+   "textContrast": 11.84
+  },
+  "ending-private-any": {
+   "src": "art/v2/web/ending-private-any.webp",
+   "w": 1080,
+   "h": 1920,
+   "bytes": 51348,
+   "webpQuality": 86,
+   "use": "ending (any founder): still private",
+   "alt": "Early morning: a mint-green warehouse door stands ajar with warm light inside, a takeaway coffee on the step.",
+   "original": "art/v2/originals/ending-private-any.png",
+   "originalSize": [
+    864,
+    1536
+   ],
+   "libraryId": "b2248c04-daf3-4965-af1d-241ce83a53b2",
+   "prompt": "Contemporary painting of California in exactly the style of the references: large calm flat shapes of colour, hard clean shadows, matte finish, very few details, no texture noise. Nobody in the picture, no people at all. Early morning, low gold sun, a quiet street of brick warehouses: a tall mint-green painted steel door stands ajar, warm light glowing inside. On the concrete step in front of it sits a single paper takeaway coffee cup with a lid. Long soft shadows. Above, a clear pale morning sky. The mint-green painted concrete of the loading apron continues down through the lower 40 percent of the picture in perspective as one calm, even surface, no hard edge or band, nothing on it. No text, no letters, no logos, no tall towers. No purple, no violet, no neon.",
+   "focal": [
+    0.645,
+    0.44
+   ],
+   "noPeople": true,
+   "calm": [
+    0,
+    0.542,
+    1,
+    0.458
+   ],
+   "calmColour": "#90B9AB",
+   "text": "dark",
+   "textContrast": 7.3
+  }
+ },
+ "notes": {
+  "keys": "Game keys match demo/js (founder-*, cast art keys, event-*, ending-*, hero-tall, hero-wide, office-N-name-a/b/c). cofounder-cto is the close portrait; cofounder-cto-full is the approved full-figure frame kept as an extra. Minor senders use minor-<id> (landlord, mum, friend, accountant, bankers, conference, doctor, regulator, uncle); content.js has art: null for them today.",
+  "trailer": "trailer-* and hero-wide also exist as lossless 1920x1080 PNG in art/v2/trailer/ for use as first frames. trailer-b-invoice-1 and -2 are pixel-aligned (best match at 0 px shift).",
+  "offices": "Office webp files are 1024x1024 RGBA cut-outs with a soft contact shadow, untrimmed so a, b and c line up exactly for cross-fades. Stage 4 b and c reuse the state a anchors (founder and Hana stay in place); the extra people added in b and c are not anchored.",
+  "anyFounderEndings": "ending-ipo-any, ending-bankrupt-any and ending-private-any have no people; use them for founders other than Maya. Their focal point is the key object (noPeople: true). ending-ipo-any has middleCalm for the \"Ring the bell\" screen.",
+  "lowContrastCalm": [
+   "journalist",
+   "minor-bankers",
+   "minor-conference"
+  ],
+  "beigeCalm": [
+   "cofounder-cto-full",
+   "investor-shark",
+   "rival-ceo",
+   "ml-engineer",
+   "event-giant-offer",
+   "trailer-c-della"
+  ]
+ }
+}

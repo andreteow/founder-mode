@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Founder Mode vertical trailer composition</title>
+<style>
+  @font-face { font-family: 'Figtree'; src: url('/trailer/build/fonts/figtree-latin.woff2') format('woff2'); font-weight: 300 900; font-style: normal; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #stage { position: absolute; inset: 0; overflow: hidden; background: #0B1510; }
+  .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; display: none; }
+  #matte { left: 0; top: 0; width: 1080px; }
+  #row { background: rgba(31, 111, 104, .16); }
+  #press { width: 150px; height: 150px; border-radius: 50%; background: rgba(11, 21, 16, .20); box-shadow: inset 0 0 0 4px rgba(250, 251, 248, .85); transform-origin: 50% 50%; }
+  #mark { height: auto; }
+  #mark svg { width: 100%; height: auto; display: block; }
+  #caps { display: block; }
+  .cap { position: absolute; left: 0; top: 0; margin: 0; font-family: 'Figtree', sans-serif; white-space: pre-line; text-align: center; -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; will-change: opacity, transform; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <img id="paint" class="layer" alt="">
+  <img id="screen" class="layer" alt="">
+  <div id="matte" class="layer"></div>
+  <div id="row" class="layer"></div>
+  <div id="press" class="layer"></div>
+  <div id="mark" class="layer"></div>
+  <div id="caps" class="layer"></div>
+</div>
+<script src="/trailer/build/edit.js"></script>
+<script>
+(function () {
+  'use strict';
+  var E = window.EDIT, W = 1080, H = 1920, VW = 360, VH = 640;
+  var stage = document.getElementById('stage'), paint = document.getElementById('paint'), screen = document.getElementById('screen');
+  var matte = document.getElementById('matte'), row = document.getElementById('row'), press = document.getElementById('press'), mark = document.getElementById('mark'), capsEl = document.getElementById('caps');
+  var COUNTS = {}, GROUND = {};
+
+  function clamp(x, a, b) { return Math.max(a, Math.min(b, x)); }
+  function lerp(a, b, k) { return a + (b - a) * k; }
+  function easeOut(k) { k = clamp(k, 0, 1); return 1 - Math.pow(1 - k, 3); }
+  function easeInOut(k) { k = clamp(k, 0, 1); return -(Math.cos(Math.PI * k) - 1) / 2; }
+  function frameFile(dir, i, n) { i = clamp(i, 0, n - 1); return '/cache/' + dir + '/f' + String(i).padStart(4, '0') + '.jpg'; }
+  // Keyed values: keys [[t, a, b, c...], ...], eased between keys, held outside them.
+  function keyed(keys, r) {
+    if (!keys || !keys.length) return null;
+    if (r <= keys[0][0]) return keys[0].slice(1);
+    for (var i = 0; i < keys.length - 1; i++) {
+      var a = keys[i], b = keys[i + 1];
+      if (r < b[0]) { var e = easeInOut((r - a[0]) / (b[0] - a[0])); return a.slice(1).map(function (v, j) { return lerp(v, b[j + 1], e); }); }
+    }
+    return keys[keys.length - 1].slice(1);
+  }
+  // A camera: scale s about the point (ox, oy) of the picture (fractions), which stays put in frame.
+  // An optional fifth value dy lifts the picture (px); used only on the game screen, whose bottom
+  // margin is plain card colour, so the stage ground (set to that colour) shows below it.
+  function cam(el, v) {
+    var s = v ? v[0] : 1, ox = (v ? v[1] : 0.5) * W, oy = (v ? v[2] : 0.5) * H, dy = v && v[3] != null ? v[3] : 0;
+    el.style.transform = 'translate(' + (ox - ox * s).toFixed(3) + 'px,' + (oy - oy * s - dy).toFixed(3) + 'px) scale(' + s.toFixed(5) + ')';
+    return { s: s, ox: ox, oy: oy, dy: dy };
+  }
+  function toFrame(cv, cssX, cssY) { return [cv.ox + (cssX * 3 - cv.ox) * cv.s, cv.oy + (cssY * 3 - cv.oy) * cv.s - cv.dy]; }
+
+  var pending = [];
+  function setSrc(img, src) {
+    if (img.getAttribute('src') !== src) img.setAttribute('src', src);
+    pending.push(img.decode ? img.decode().catch(function () {}) : Promise.resolve());
+  }
+
+  var COL = { deep: E.deep, ink: E.ink, paper: E.paper };
+  var capNodes = [];
+  E.shots.forEach(function (sh) {
+    (sh.caps || []).forEach(function (c) {
+      var d = document.createElement('div'); d.className = 'cap';
+      d.textContent = c.text;
+      d.style.fontSize = (c.size || E.caption.size) + 'px';
+      d.style.fontWeight = c.weight || E.caption.weight;
+      d.style.lineHeight = c.lead || E.caption.lead;
+      d.style.letterSpacing = (c.track != null ? c.track : E.caption.track) + 'em';
+      d.style.color = COL[c.color] || c.color || E.paper;
+      d.style.opacity = 0;
+      capsEl.appendChild(d);
+      capNodes.push({ el: d, c: c, sh: sh });
+    });
+  });
+
+  function placeCaps(t, sh) {
+    capNodes.forEach(function (n) {
+      var c = n.c, el = n.el;
+      if (n.sh !== sh || t < sh.t0 + c.t0 || t >= sh.t0 + c.t1) { el.style.opacity = 0; return; }
+      var r = t - sh.t0, w = el.offsetWidth, h = el.offsetHeight;
+      var x = (c.x != null ? c.x : 540) - w / 2;
+      var y = c.yc != null ? c.yc - h / 2 : c.y;
+      var kin = c.cut ? 1 : easeOut((r - c.t0) / 0.36);
+      var last = c.t1 >= (sh.t1 - sh.t0) - 0.01;
+      var kout = last || c.cut ? 1 : 1 - easeOut((r - (c.t1 - 0.2)) / 0.2);
+      var dy = c.cut ? 0 : (1 - kin) * 14;
+      el.style.opacity = (kin * kout).toFixed(4);
+      el.style.transform = 'translate(' + x.toFixed(2) + 'px,' + (y + dy).toFixed(2) + 'px)';
+    });
+  }
+
+  function shotAt(t) { for (var i = 0; i < E.shots.length; i++) if (t < E.shots[i].t1 - 1e-9) return E.shots[i]; return E.shots[E.shots.length - 1]; }
+
+  window.renderAt = function (t) {
+    pending = [];
+    var sh = shotAt(t), r = t - sh.t0;
+    var kind = sh.src.split(':')[0], name = sh.src.split(':')[1];
+    paint.style.display = 'none'; screen.style.display = 'none'; press.style.display = 'none'; row.style.display = 'none'; matte.style.display = 'none'; mark.style.display = 'none';
+    var ground = sh.ground || E.deep;
+
+    if (kind === 'clip' || kind === 'still') {
+      paint.style.display = 'block';
+      if (kind === 'clip') setSrc(paint, frameFile('clips/' + name, Math.floor((r + (sh.from || 0)) * (sh.fps || 24) + 1e-6), COUNTS['clips/' + name]));
+      else setSrc(paint, '/trailer/art/' + name);
+      cam(paint, keyed(sh.cam, r));
+    } else if (kind === 'cap') {
+      var ct = Math.max(0, r - (sh.hold || 0)) + (sh.from || 0), fi = Math.floor(ct * 30 + 1e-6);
+      screen.style.display = 'block';
+      setSrc(screen, frameFile(name, fi, COUNTS[name]));
+      var cv = cam(screen, keyed(sh.cam, r));
+      var g = GROUND[name] || [];
+      if (!sh.ground) ground = g[clamp(fi, 0, g.length - 1)] || ground;
+      // A plain band of the card colour over the top of the frame: frames the choices alone when the
+      // camera is close, so no line of the paragraph above is cut at the edge.
+      if (sh.matte) { matte.style.display = 'block'; matte.style.height = sh.matte + 'px'; matte.style.background = ground; }
+      var rv = keyed(sh.row, r); // [cssY of the row top, row height, alpha]: the choice the thumb rests on
+      if (rv && rv[2] > 0.001) {
+        var a = toFrame(cv, 0, rv[0]), b = toFrame(cv, 360, rv[0] + rv[1]); // the full row, edge to edge
+        row.style.display = 'block'; row.style.opacity = rv[2].toFixed(3);
+        row.style.width = (b[0] - a[0]).toFixed(1) + 'px'; row.style.height = (b[1] - a[1]).toFixed(1) + 'px';
+        row.style.transform = 'translate(' + a[0].toFixed(2) + 'px,' + a[1].toFixed(2) + 'px)';
+      }
+      var pv = keyed(sh.press, r); // [cssX, cssY, scale, alpha]
+      if (pv && pv[3] > 0.001) {
+        var fp = toFrame(cv, pv[0], pv[1]), fx = fp[0], fy = fp[1];
+        press.style.display = 'block';
+        press.style.opacity = pv[3].toFixed(3);
+        press.style.transform = 'translate(' + (fx - 75).toFixed(2) + 'px,' + (fy - 75).toFixed(2) + 'px) scale(' + pv[2].toFixed(4) + ')';
+      }
+    } else if (kind === 'end') {
+      mark.style.display = 'block';
+      var mw = sh.markW || 760, k2 = easeOut((r - (sh.markAt || 0)) / 0.5);
+      mark.style.width = mw + 'px';
+      mark.style.opacity = k2.toFixed(4);
+      mark.style.transform = 'translate(' + (540 - mw / 2) + 'px,' + ((sh.markY || 800) + (1 - k2) * 12).toFixed(2) + 'px)';
+    }
+    stage.style.background = ground;
+    placeCaps(t, sh);
+    return Promise.all(pending).then(function () { return document.fonts.ready; }).then(function () { return sh.n; });
+  };
+
+  window.setup = function (counts, grounds) {
+    COUNTS = counts; GROUND = grounds;
+    return fetch('/demo/wordmark.svg').then(function (r) { return r.text(); }).then(function (svg) {
+      mark.innerHTML = svg.replace(/<\?xml[^>]*>/, '').replace(/#16261F/g, E.paper);
+      return document.fonts.load('600 100px Figtree');
+    }).then(function () { return document.fonts.ready; });
+  };
+})();
+</script>
+</body>
+</html>
